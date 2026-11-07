@@ -19,8 +19,8 @@ The user confirmed that Yacine, Zeyd and Amine have already been contacted. Amin
 |---|---|---|---|---|---|---|---|
 | @af.coder | Friend; Amine | Not recorded separately | Not recorded separately | Not recorded separately | **Contacted — Amine; conversation already done** | **Fit (provisional)** | Do not recontact; use Amine's existing Telegram workflow evidence |
 | @yacine.off.dev | Friend | Unknown | Unknown | Unknown | **Contacted — user-confirmed** | Unreviewed | Do not recontact as a new lead; update fit only from actual evidence |
-| @dynamis_sphere | Not a friend | Unknown | Unknown | Unknown | Not yet contacted (per current tracker) | Unreviewed | Review public profile before outreach |
-| @truecode_space | Not a friend | Unknown | Unknown | Unknown | Not yet contacted (per current tracker) | Unreviewed | Review public profile before outreach |
+| @dynamis_sphere | Not a friend | Unknown | Unknown | Unknown | **Contacted Thursday, 5 November 2026; no response; follow-up sent Saturday, 7 November 2026** | Unreviewed | Wait for response; do not send another follow-up yet |
+| @truecode_space | Not a friend | Unknown | Unknown | Unknown | **Contacted Thursday, 5 November 2026; no response; follow-up sent Saturday, 7 November 2026** | Unreviewed | Wait for response; do not send another follow-up yet |
 | @zeyd.ferhat | Friend | Unknown | Unknown | Unknown | **Contacted — user-confirmed** | Unreviewed | Do not recontact as a new lead; do not assume this is Zaid |
 
 **Identity note:** Amine and @af.coder are confirmed to be the same person. Zaid and @zeyd.ferhat are **not** confirmed to be the same person. Keep the latter identities separate unless the user verifies a match.
@@ -29,7 +29,7 @@ The user confirmed that Yacine, Zeyd and Amine have already been contacted. Amin
 
 | Lead | Confirmed details | Contact status | ICP status | Next action |
 |---|---|---|---|---|
-| M.A. Productions / M.A. Academy | Names mentioned for investigation; online course offer, delivery workflow and platform not established | Not recorded | Unreviewed | Verify whether they actively sell online courses and whether they already use a dedicated course platform |
+| M.A. Productions / M.A. Academy | Names mentioned for investigation; online course offer, delivery workflow and platform not established | Not yet contacted | Unreviewed | Verify whether they actively sell online courses and whether they already use a dedicated course platform before outreach |
 
 ## Qualification rules
 
