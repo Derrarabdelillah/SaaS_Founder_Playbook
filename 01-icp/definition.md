@@ -10,8 +10,8 @@ Independent Algerian trainers and small training academies that:
 - Already sell courses online.
 - Sell their own training or educational programs to learners.
 - Personally manage, or directly supervise, enrollment, payment confirmation, course access or learner delivery.
-- Use a combination of messaging apps, social platforms, forms, spreadsheets, payment methods and third-party tools.
-- Do not operate their own proprietary course platform.
+- Use a combination of messaging apps, social platforms, forms, spreadsheets, payment methods and lightweight tools.
+- **Do not already operate on a dedicated course or learning-community platform**, whether proprietary or third-party.
 
 The buyer is expected to be the trainer, founder or owner, but confirm who makes decisions and pays.
 
@@ -23,7 +23,6 @@ These are research segments, not separate ICP decisions:
 - Solo trainers running live cohorts or group programs.
 - Small academies with multiple trainers or courses.
 - Trainers selling through Telegram or WhatsApp communities.
-- Trainers using third-party course platforms or international SaaS.
 - Trainers selling through social media and manually handling fulfillment.
 
 Record delivery model, learner volume, payment methods and tools for every interview. Do not assume that businesses in these groups share the same problem.
@@ -36,24 +35,17 @@ A lead is **Fit (provisional)** only when public evidence or an initial conversa
 - [ ] Sells its own online course(s), not only unrelated services.
 - [ ] Has an identifiable trainer/owner or responsible operator.
 - [ ] Appears to manage at least one relevant operational workflow.
-- [ ] Does not have its own proprietary course platform.
+- [ ] Does not already use a dedicated course or learning-community platform.
 
 Upgrade to **Fit (workflow verified)** only after a conversation confirms the business model, tools and actual workflow.
 
 ## 4. Exclusions
 
 **Not a fit**
-- Businesses that already have and operate their own proprietary course platform.
+- Businesses already operating on a dedicated course/learning-community platform, including third-party platforms such as Mighty Networks.
 - Businesses that only sell physical products or unrelated services.
 - Course creators who do not manage learners or course delivery.
 - Businesses with no online course sales.
-
-**Not automatically excluded**
-- Businesses using an international SaaS subscription.
-- Businesses using third-party platforms such as Skool or other hosted course tools.
-- Businesses using Telegram, WhatsApp, Google Forms, spreadsheets or social media.
-
-The exclusion is an owned proprietary platform, not the use of an external platform.
 
 ## 5. Lead status definitions
 

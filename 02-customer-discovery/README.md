@@ -21,6 +21,7 @@
 - How do people discover and purchase them?
 - Is the offer recorded, live, cohort-based or mixed?
 - Who handles sales, payments, delivery and support?
+- Do you already use a dedicated course/community platform? If yes, which one?
 
 ### B. Reconstruct the last learner journey
 - Take me through the last learner who enrolled, from first contact to receiving access.
@@ -61,6 +62,7 @@ Include:
 - Date, channel, participant role and consent notes.
 - ICP status and evidence.
 - Business model, course type and learner segment.
+- Existing dedicated platform status.
 - Tools used at each workflow step.
 - A reconstructed recent incident.
 - Frequency, impact and workaround.
@@ -80,9 +82,7 @@ Template: [interviews/README.md](interviews/README.md).
 - Count only ICP-qualified interviews toward the 10–15 target.
 - Keep the number of leads, replies, interviews, workflow-verified ICPs and problem-evidence cases separate.
 
-## Known conversations
-
-### Amine — Telegram learner-access workflow
+## Known conversation — Amine
 
 Amine reported that he manages learners through a Telegram channel. After a learner pays via CCP or another method, he sends an access link and later revokes the link/access.
 
@@ -90,26 +90,10 @@ Amine reported that he manages learners through a Telegram channel. After a lear
 
 **Unknown:** Course format, location, number of learners, frequency of access changes, how payment is reconciled, how revocation is performed, failure cases, time spent, disputes, financial impact, current satisfaction and willingness to pay.
 
-**Pain status:** No specific pain point has been reported yet. This is a workflow observation, not a validated problem.
-
-**Next discovery:** Reconstruct the most recent payment-to-access event and the most recent access-revocation event. Ask for a real example, volume, exceptions and consequences.
-
-### Zaid — Mighty Networks migration
-
-Zaid reported having approximately **150 students** and using **Mighty Networks** (not Skool). He wants to migrate everything and make future migrations easier. He is conditionally willing to pay if the migration/switching problem is solved. The user explicitly noted that switching risk makes Zaid a prospect not to over-prioritize.
-
-**Known:** Approximate student count (reported), current third-party platform (Mighty Networks), desire to migrate the existing setup/data/content and reduce future migration difficulty, conditional willingness to pay.
-
-**Unknown:** Exact scope of “everything”, technical/data export limitations, what has already been attempted, migration cost/time, current platform cost, urgency, decision timeline, target destination, exact budget and whether a paid pilot would be accepted.
-
-**Pain status:** A specific migration concern has been reported by one person. It is not evidence that this is a common problem across the selected ICP.
-
-**Identity caution:** Do not assume Zaid is the Instagram account @zeyd.ferhat. No identity match was established in the conversation.
-
-**Next discovery:** Clarify exactly what must be migrated, what prevents it today, what the consequences of staying are, and what a paid migration pilot would need to include.
+**Problem status:** The workflow-level problem is validated as an observed operational setup. Amine may be comfortable with his current process; his personal urgency is not established. The next task is to find other ICP trainers with similar workflows and determine which ones experience meaningful consequences and would pay to improve them.
 
 ## Interview count integrity
 
-Zaid and Amine have both been discussed directly. However, do not automatically count both toward the 10–15 qualified-interview target until their records establish ICP fit and meaningful discovery depth. The five Instagram handles in the leads tracker are separate unverified prospects; no contact or interview should be inferred from friendship or profile mention alone.
+Do not automatically count a discussed person toward the 10–15 qualified-interview target until their record establishes ICP fit and meaningful discovery depth. Keep disqualified conversations separate from qualified interviews.
 
 Maintain exact counts only from completed interview records.
