@@ -80,22 +80,36 @@ Template: [interviews/README.md](interviews/README.md).
 - Count only ICP-qualified interviews toward the 10–15 target.
 - Keep the number of leads, replies, interviews, workflow-verified ICPs and problem-evidence cases separate.
 
-## Current known conversation notes
+## Known conversations
 
-### Amine — Telegram learner access workflow
+### Amine — Telegram learner-access workflow
 
 Amine reported that he manages learners through a Telegram channel. After a learner pays via CCP or another method, he sends an access link and later revokes the link/access.
 
-**Known:** Telegram channel, payment precedes link sharing, later revocation is part of the described workflow.
+**Known:** Telegram channel, payment precedes link sharing, and later revocation is part of the described workflow.
 
-**Unknown:** Course format, number of learners, frequency of access changes, how payment is reconciled, how revocation is performed, failure cases, time spent, disputes, financial impact, current satisfaction and willingness to pay.
+**Unknown:** Course format, location, number of learners, frequency of access changes, how payment is reconciled, how revocation is performed, failure cases, time spent, disputes, financial impact, current satisfaction and willingness to pay.
 
-**Next discovery:** Reconstruct the most recent payment-to-access event and the most recent access-revocation event. Ask for a real example, volume, exceptions and consequences. Do not assume the process is painful merely because it is manual.
+**Pain status:** No specific pain point has been reported yet. This is a workflow observation, not a validated problem.
 
-### Zaid
+**Next discovery:** Reconstruct the most recent payment-to-access event and the most recent access-revocation event. Ask for a real example, volume, exceptions and consequences.
 
-A previous conversation with Zaid was discussed in chat, but the full evidence record is not yet present in this repository. Import the original notes or transcript before counting it as a qualified interview or using it as problem evidence.
+### Zaid — Mighty Networks migration
 
-## Conversation tracker
+Zaid reported having approximately **150 students** and using **Mighty Networks** (not Skool). He wants to migrate everything and make future migrations easier. He is conditionally willing to pay if the migration/switching problem is solved. The user explicitly noted that switching risk makes Zaid a prospect not to over-prioritize.
 
-Maintain exact counts in a separate tracker file or table. Do not fill totals from memory when source notes are missing.
+**Known:** Approximate student count (reported), current third-party platform (Mighty Networks), desire to migrate the existing setup/data/content and reduce future migration difficulty, conditional willingness to pay.
+
+**Unknown:** Exact scope of “everything”, technical/data export limitations, what has already been attempted, migration cost/time, current platform cost, urgency, decision timeline, target destination, exact budget and whether a paid pilot would be accepted.
+
+**Pain status:** A specific migration concern has been reported by one person. It is not evidence that this is a common problem across the selected ICP.
+
+**Identity caution:** Do not assume Zaid is the Instagram account @zeyd.ferhat. No identity match was established in the conversation.
+
+**Next discovery:** Clarify exactly what must be migrated, what prevents it today, what the consequences of staying are, and what a paid migration pilot would need to include.
+
+## Interview count integrity
+
+Zaid and Amine have both been discussed directly. However, do not automatically count both toward the 10–15 qualified-interview target until their records establish ICP fit and meaningful discovery depth. The five Instagram handles in the leads tracker are separate unverified prospects; no contact or interview should be inferred from friendship or profile mention alone.
+
+Maintain exact counts only from completed interview records.
