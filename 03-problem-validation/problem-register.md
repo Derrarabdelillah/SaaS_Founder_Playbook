@@ -6,11 +6,14 @@ Use one row per distinct problem pattern. Link each row to interview notes and e
 
 ## Candidate register
 
-| ID | Problem statement | ICP segment | Independent businesses reporting it | Frequency | Consequence | Workaround | Evidence strength | Status |
+| ID | Problem statement | ICP segment | Independent businesses reporting it | Frequency | Consequence | Workaround / current tool | Evidence strength | Status |
 |---|---|---|---:|---|---|---|---|---|
-| P-001 | Payment-to-course-access workflow may require manual confirmation and link sharing/revocation | Online trainers using Telegram | 1 reported workflow (Amine); pain not established | Unknown | Unknown | CCP/other payment, Telegram link | Early observation only | Hypothesis |
+| P-001 | Payment-to-course-access workflow may require manual confirmation and link sharing/revocation | Online trainers using Telegram | 1 reported workflow (Amine); pain not established | Unknown | Unknown | CCP/other payment, Telegram link | Early workflow observation only | Hypothesis |
+| P-002 | Migrating an established online training community/course operation away from a third-party platform, while preserving its content, students and setup and reducing future switching friction | Online trainer using Mighty Networks | 1 reported case (Zaid; approximately 150 students reported) | Unknown | Unknown; migration scope, time/cost and consequences not quantified | Mighty Networks; desired migration destination not established | Specific customer-reported concern; conditional willingness to pay if migration is solved | Early problem signal; not validated |
 
 P-001 is not yet a validated problem. One reported workflow does not establish that it is painful, common or commercially important.
+
+P-002 is also not validated. Zaid's conditional willingness to pay is not a paid commitment, and a single case cannot establish market demand. The user has specifically cautioned against over-prioritizing this prospect because platform switching/migration is a significant barrier.
 
 ## Problem evidence required
 
