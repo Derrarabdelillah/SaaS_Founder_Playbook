@@ -9,7 +9,6 @@ Use one row per distinct problem pattern. Link each row to interview notes and e
 | ID | Problem statement | ICP segment | Evidence / businesses | Frequency | Consequence | Current workflow / workaround | Evidence strength | Status |
 |---|---|---|---|---|---|---|---|---|
 | P-001 | Independent online trainers may have to manage student information, payment status and course delivery/access across disconnected channels and manual steps, rather than through one coherent operational workflow. | Independent online trainers and small academies selling courses online, especially those using Telegram | Amine described managing students, payments and course access through Telegram channels. After payment via CCP or another method, he sends an access link and later revokes access. | Not yet quantified | Not yet quantified. Amine may be comfortable with his current process; his personal urgency is not established. | Telegram channels and access links, with payments made through CCP or other methods | **Direct customer-reported workflow; demonstrates that this operational setup exists in a real course business.** | **Validated problem — workflow existence. Market prevalence, severity and commercial demand still unvalidated.** |
-| P-002 | Migrating an established online training community/course operation away from a third-party platform, while preserving its content, students and setup and reducing future switching friction. | Online trainer using Mighty Networks | Zaid reported approximately 150 students and a desire to migrate everything and make future migrations easier. He is conditionally willing to pay if migration is solved. | Unknown | Migration scope, time/cost and consequences not quantified | Mighty Networks; destination not established | Specific customer-reported concern; conditional willingness to pay | Early problem signal; not validated as a repeated market problem |
 
 ## P-001 — What exactly is validated?
 
@@ -24,10 +23,6 @@ What is validated is that a real online trainer's operational workflow involves 
 This is evidence of a real operational setup that may become difficult as learner volume, course count or administrative complexity increases. The hypothesis to test with other trainers is whether this fragmented workflow causes enough effort, mistakes, payment/access disputes or loss of control that they want to change it and will pay for a better process.
 
 **Important distinction:** A problem can be validated as an existing workflow or customer problem without proving that every person experiencing it cares enough to buy. Amine may tolerate it. Other trainers may experience the same workflow with greater volume, friction or consequences.
-
-## P-002 — Migration
-
-Zaid's case is a specific customer-reported concern, not evidence of a common market problem. His conditional willingness to pay is not a paid commitment. The user has cautioned against over-prioritizing this prospect because switching platforms is a significant barrier.
 
 ## Next validation questions for P-001
 
