@@ -29,7 +29,7 @@ The user confirmed that Yacine, Zeyd and Amine have already been contacted. Amin
 
 | Lead | Confirmed details | Contact status | ICP status | Next action |
 |---|---|---|---|---|
-| M.A. Productions / M.A. Academy | Names mentioned for investigation; online course offer, delivery workflow and platform not established | Not yet contacted | Unreviewed | Verify whether they actively sell online courses and whether they already use a dedicated course platform before outreach |
+| M.A. Productions / M.A. Academy | User replied casually to a funny story, then asked about their formations/courses to explore whether they offer courses. No course offer, online delivery, workflow or platform is verified yet. | **Initial message sent; awaiting response** | Unreviewed | Continue naturally if they respond; clarify what courses they offer and how they deliver/manage them before asking about operational workflow |
 
 ## Qualification rules
 
