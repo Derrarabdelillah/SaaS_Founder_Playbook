@@ -1,122 +1,121 @@
 # Market Value — Algeria
 
-**Scope:** Algerian independent trainers and small academies selling their own courses online, managing learner operations themselves, and **not already using a dedicated course or learning-community platform**.  
+**Scope:** Algerian independent trainers and small training academies selling their own courses online, managing learner operations themselves, and **not already using a dedicated course or learning-community platform**.  
 **Last updated:** 2026-11-07  
-**FX assumption:** **$1 = 239 DA**, using the user's requested parallel-market conversion rate. This is a calculation assumption, not an official bank exchange rate.
+**FX assumption:** **$1 = 239 DA**, using the user's requested parallel-market conversion rate. This is a modelling rate, not an official bank rate.
 
-## Executive estimate
+## Executive summary
 
-There is not currently a reliable public count of Algerian independent online trainers and small academies that meet every ICP condition. Therefore, a precise nationwide TAM cannot honestly be stated yet.
+There is no reliable public national count of Algerian independent online trainers and small academies that meet every ICP condition. We therefore separate:
 
-The most usable public count found is **754 accredited private vocational-training centres** in a dataset sourced from the Ministry of Vocational Training and Education's Takwin data. This is a proxy population, not a count of online course sellers and not a count of ICP-qualified buyers. It excludes independent trainers who are not registered as accredited centres, while many of the 754 centres may not sell online courses or may already use a dedicated platform.
+1. The **broad online-education industry value** (a context benchmark, not our SaaS TAM).
+2. A **narrow, provisional SaaS revenue model** using accredited private vocational centres as an imperfect institutional proxy.
+3. The independent-trainer segment, whose national count remains unknown.
 
-For a first numerical planning model, this report applies explicit **10% / 20% / 30% qualification scenarios** to those 754 private centres, then applies assumed SaaS subscription prices. These percentages are assumptions to test, not observed adoption rates.
+### Broad online-education market benchmark
 
-**Institutional-centre scenario range:** approximately **75–226 potentially eligible centres**.  
-**Base planning case:** approximately **151 centres**.  
-This is a scenario for the accredited-centre subset only. The total market including independent trainers remains unknown and could be larger.
+6Wresearch estimates Algeria's broad online-education market at **USD 380 million in 2025** and forecasts USD 530 million by 2032. At the requested rate:
 
-## 1. Public market-count evidence
+- **USD 380M × 239 = 90.82 billion DA** (2025 estimate).
+- **USD 530M × 239 = 126.67 billion DA** (2032 forecast).
 
-| Evidence | Count | How to interpret it |
-|---|---:|---|
-| Accredited private vocational-training centres | **754** | Public dataset sourced from MFEP / Takwin; useful as an institutional proxy, not all are online sellers or ICP-qualified |
-| All vocational-training establishments in the same dataset | **1,963** | Includes public and private establishment types; do not use as the private-centre ICP denominator |
-| Training institutions shown on the Ministry website | **1,613** | Official ministry headline statistic; definition/date is not sufficiently detailed on the page to reconcile directly with the 1,963 dataset count |
+Source: [6Wresearch — Algeria Online Education Market](https://www.6wresearch.com/industry-report/algeria-online-education-market-outlook).
+
+**Critical scope warning:** This is a third-party estimate of the broad online-education market. It is not revenue earned only by independent Algerian course creators, and it is not the market size for our B2B SaaS. The report's scope includes components/software and learning types. Treat it as background context only; do not present 90.82B DA as our addressable market.
+
+## 1. Public count evidence for a narrower proxy
+
+A public GeoAlgeria dataset sourced from MFEP/Takwin has been indexed with different snapshots/counts:
+
+- **754 accredited private centres** in one dataset listing.
+- **723 accredited private centres** in a later/current listing.
+- **1,963 total establishments** in one listing, including public and other establishment types.
+
+The count discrepancy (723–754) may reflect dataset revisions or snapshots. Use **723–754** as the visible range until the underlying source snapshot is reconciled.
 
 Sources:
-- GeoAlgeria dataset documentation, which states 1,963 establishments and breaks out 754 accredited private centres, sourced from MFEP via Takwin: https://www.npmjs.com/package/@geoalgeria/formation-professionnelle
-- GeoAlgeria dataset overview: https://geoalgeria.com/ar/data/docs/formation-professionnelle
-- Ministry of Vocational Training and Education statistics page: https://mvet.gov.dz/en/ministry-of-vocational-training-and-education/
+- [GeoAlgeria dataset on npm](https://www.npmjs.com/package/@geoalgeria/formation-professionnelle)
+- [GeoAlgeria dataset documentation](https://geoalgeria.com/ar/data/docs/formation-professionnelle)
+- [Ministry of Vocational Training and Education statistics page](https://mvet.gov.dz/en/ministry-of-vocational-training-and-education/)
 
-**Important:** These are vocational-training establishment counts. They are not a verified count of independent online course sellers. The official ministry page's 1,613 headline and the dataset's 1,963 total have different/unclear definitions or snapshots; they should not be silently combined.
+The Ministry website separately displays **1,613 training institutions**, but the page does not provide enough detail to reconcile its definition and date with the GeoAlgeria/Takwin dataset. Do not combine these counts.
 
-## 2. Addressable-centre scenarios
+**This proxy is not the ICP count:** some private centres may not sell online courses; some may use a dedicated platform and must be excluded; independent trainers are not included in the centre register.
 
-Starting denominator: **754 accredited private centres**.
+## 2. Provisional addressable-centre scenarios
 
-| Scenario | Assumed share meeting online-sales + no-dedicated-platform ICP | Estimated eligible centres |
+Starting proxy: **723–754 accredited private centres**.
+
+| Scenario | Assumed share that sells courses online and has no dedicated platform | Potentially eligible centres (scenario) |
 |---|---:|---:|
-| Low | 10% | **75** |
-| Base | 20% | **151** |
-| High | 30% | **226** |
+| Low | 10% | **72–75** |
+| Base | 20% | **145–151** |
+| High | 30% | **217–226** |
 
-Formula: 754 × assumed qualification share, rounded to the nearest whole centre.
+The 10% / 20% / 30% qualification rates are **assumptions**, not measured market penetration. They must be replaced with evidence from interviews and a larger lead sample.
 
-The qualification shares are **assumptions only**. We do not yet have a representative survey proving that 10%, 20% or 30% of private centres sell courses online without an existing dedicated platform.
+Independent solo trainers and unaccredited creators are not counted. The total national ICP remains unknown and could be larger.
 
-Independent solo trainers and unaccredited course creators are not included because no reliable national register/count was found. Do not treat 75–226 as the total ICP count.
+## 3. Modelled SaaS subscription market value
 
-## 3. Estimated SaaS market value
+This section estimates possible subscription revenue from the proxy-centre subset. It is not current market revenue or a forecast.
 
-The product's market value here means potential **SaaS subscription revenue**, not the value of all courses sold by Algerian educators and not the wider online-education industry.
+Assumed monthly SaaS prices:
+- Low: **3,000 DA = USD 12.55**
+- Base: **5,000 DA = USD 20.92**
+- High: **8,000 DA = USD 33.47**
 
-Monthly subscription price assumptions:
-- Low: **3,000 DA/month** = **$12.55/month**
-- Base: **5,000 DA/month** = **$20.92/month**
-- High: **8,000 DA/month** = **$33.47/month**
-
-These are pricing scenarios for modelling only. They are not validated competitor prices or confirmed willingness-to-pay. The interviews must test whether buyers would pay and at what price.
-
-| Scenario | Eligible centres (assumed) | Monthly price (assumed) | Potential MRR (DA) | Potential MRR (USD) | Annual value (DA) | Annual value (USD) |
+| Scenario | Eligible centres | Price/month | Potential MRR (DA) | Potential MRR (USD) | Annual value (DA) | Annual value (USD) |
 |---|---:|---:|---:|---:|---:|---:|
-| Low | 75 | 3,000 DA | **225,000 DA** | **$941** | **2,700,000 DA** | **$11,297** |
-| Base | 151 | 5,000 DA | **755,000 DA** | **$3,159** | **9,060,000 DA** | **$37,908** |
-| High | 226 | 8,000 DA | **1,808,000 DA** | **$7,565** | **21,696,000 DA** | **$90,778** |
+| Low | 72–75 | 3,000 DA | **216,000–225,000** | **$904–$941** | **2.592M–2.700M** | **$10,845–$11,297** |
+| Base | 145–151 | 5,000 DA | **725,000–755,000** | **$3,033–$3,159** | **8.700M–9.060M** | **$36,402–$37,908** |
+| High | 217–226 | 8,000 DA | **1.736M–1.808M** | **$7,263–$7,565** | **20.832M–21.696M** | **$87,163–$90,778** |
 
-Formula:
-- Potential MRR = eligible centres × assumed monthly subscription.
-- Annual value = potential MRR × 12.
-- USD value = DA value ÷ 239.
+Formulas:
+- MRR = assumed eligible customers × assumed monthly price.
+- Annual recurring value = MRR × 12.
+- USD = DA ÷ 239.
 
-**Interpretation:** The base planning scenario is about **755,000 DA/month ($3,159/month)** or **9.06M DA/year ($37,908/year)** across the assumed 151-centre subset. This is not a forecast, current market revenue, or proof that 151 buyers exist. It is a sensitivity model built from an imperfect public proxy.
+**Base planning case:** approximately **725,000–755,000 DA MRR ($3,033–$3,159)** or **8.70M–9.06M DA annually ($36,402–$37,908)** across 145–151 assumed eligible accredited centres.
 
-## 4. Initial obtainable revenue scenarios
+This is only a sensitivity model. It excludes independent trainers and does not prove that these centres fit, need a solution, or will pay.
 
-These are founder execution targets, not estimates of current market share.
+## 4. Early customer-count revenue scenarios
 
-At the base assumed price of **5,000 DA/month ($20.92)**:
+At the assumed base price of **5,000 DA/month (USD 20.92)**:
 
 | Paying customers | MRR (DA) | MRR (USD) | Annual recurring revenue (DA) | Annual recurring revenue (USD) |
 |---:|---:|---:|---:|---:|
-| 10 | **50,000 DA** | **$209** | **600,000 DA** | **$2,510** |
-| 25 | **125,000 DA** | **$523** | **1,500,000 DA** | **$6,276** |
-| 50 | **250,000 DA** | **$1,046** | **3,000,000 DA** | **$12,552** |
+| 10 | **50,000** | **$209** | **600,000** | **$2,510** |
+| 25 | **125,000** | **$523** | **1,500,000** | **$6,276** |
+| 50 | **250,000** | **$1,046** | **3,000,000** | **$12,552** |
 
-These figures assume every customer remains subscribed for 12 months and exclude churn, discounts, taxes, payment fees, hosting, support and acquisition costs.
+Assumes 12 months of subscription per customer; excludes churn, discounts, taxes, payment fees, hosting, support and acquisition costs.
 
-## 5. What is not included
+## 5. What remains unknown
 
-Do **not** use broad online-education market reports as this SaaS's TAM. For example, third-party reports estimate Algeria's broad online-education market at hundreds of millions of USD, but their scope includes consumer course purchases, university education, certificates or other B2C activity. That is a different market from subscription software sold to independent trainers.
-
-References for scope comparison:
-- Statista, Algeria Online Education market definition and methodology: https://www.statista.com/outlook/emo/online-education/algeria/
-- 6Wresearch, Algeria Online Education market estimate: https://www.6wresearch.com/industry-report/algeria-online-education-market
-
-Those broad figures are **not used** in the calculations above.
-
-## 6. Confidence and what must be validated
-
-| Item | Current status |
+| Metric | Status |
 |---|---|
-| 754 accredited private training-centre proxy | Public dataset count; medium confidence as a proxy, not as ICP count |
-| Number of those centres selling courses online | Unknown |
-| Number without a dedicated platform | Unknown |
-| Number of independent solo trainers selling online without a dedicated platform | Unknown |
-| 10% / 20% / 30% qualification shares | Assumptions for sensitivity analysis |
-| 3,000 / 5,000 / 8,000 DA monthly price | Assumptions; willingness-to-pay unvalidated |
-| Total national ICP TAM | **Unknown** |
-| Commercial demand / paid adoption | **Not validated** |
+| Broad online-education market value | Third-party estimate: USD 380M (2025), converted to 90.82B DA; scope is broader than our ICP |
+| Accredited private-centre proxy | 723–754 across public dataset snapshots; count needs reconciliation |
+| Centres that sell their own courses online | Unknown |
+| Those without a dedicated course/community platform | Unknown |
+| Independent trainers selling online without a dedicated platform | Unknown |
+| 10% / 20% / 30% qualification shares | Assumptions only |
+| 3,000 / 5,000 / 8,000 DA SaaS prices | Assumptions; willingness-to-pay not validated |
+| True national ICP TAM / SAM | **Unknown** |
+| Paid demand | **Not validated** |
 
-## 7. Next evidence needed
+## 6. Evidence required next
 
-During the next 10–15 qualified customer conversations, record:
-1. Whether the business sells its own courses online.
-2. Whether it already uses a dedicated course/community platform (if yes, exclude it from this ICP).
-3. Whether it is a solo trainer, small academy or accredited private centre.
-4. Approximate number of active learners and courses.
-5. Current tools and operational workflow.
-6. The monthly amount it already spends on tools or administration, if any.
-7. Its response to concrete price ranges only after a real problem and consequence have been established.
+For each qualified discovery conversation, record:
+1. Whether they sell their own courses online.
+2. Whether they already use a dedicated course/community platform (if yes, exclude).
+3. Business type: solo trainer, small academy or accredited centre.
+4. Active learners and courses.
+5. Current tools and the actual learner/payment/access workflow.
+6. Time spent, errors, disputes and consequences.
+7. Existing spend on tools or administration.
+8. Willingness to pay, tested only after a concrete problem is established.
 
-After building a verified sample, replace the assumed 10% / 20% / 30% qualification shares with observed evidence and estimate the independent-trainer segment separately.
+After 10–15 qualified conversations, use the observed segment mix and workflow evidence to revise the model. Do not turn a small convenience sample into a national prevalence estimate.
