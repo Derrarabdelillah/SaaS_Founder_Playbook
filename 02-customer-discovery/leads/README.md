@@ -1,50 +1,92 @@
-# Lead Qualification Tracker
+# Lead Qualification CRM
 
-This tracker separates confirmed evidence from unverified profile leads. A name or friendship is not proof of ICP fit.
+**Purpose:** One source of truth for discovering, qualifying, batching and manually contacting new prospects.
 
-**Current ICP:** Independent Algerian trainers and small training academies already selling courses online who manage course operations without an existing dedicated course/community platform.
+**Current ICP:** Independent Algerian trainers and small training academies that sell their own paid courses online, manage course operations themselves or with a small team, and do not use a dedicated LMS/course-community platform.
 
-## A. People already discussed
+## How this CRM works
 
-| Person / handle | Relationship / source | Confirmed details | Platform / workflow | ICP status | Contact status / next action |
-|---|---|---|---|---|---|
-| Zaid (not confirmed as @zeyd.ferhat) | Prior direct conversation | Approximately 150 students (reported) | Already uses Mighty Networks | **Not a fit** | Excluded. Do not pursue or include migration in discovery. |
-| Amine (@af.coder) | Prior direct conversation; user confirmed this Instagram identity | Course details and learner volume not recorded | Telegram channel; after CCP or another payment, sends a link and later revokes access | **Fit (provisional)** | **Contacted / conversation already done.** Do not include in new outreach or contact again as a new lead. |
+- Every lead-generation run creates a new numbered batch under [batches](./batches/).
+- Each batch targets **50 new, fully qualified prospects**. Fewer are saved if fewer pass every gate; qualification standards are never weakened.
+- Global Lead IDs are permanent and sequential (L-001, L-002, ...). Never recycle an ID.
+- Previous batches, contacted leads, excluded prospects and do-not-contact records are checked before every run.
+- New leads start as **Not contacted**. The user performs all outreach manually.
+- Reported contact activity must be recorded in the relevant batch tracker and appended to [outreach history](./outreach-history.md).
+- Unverified candidates are kept in the [research queue](./research-queue.md), not counted as qualified.
+- Confirmed exclusions are kept in [excluded leads](./excluded-leads.md).
+- Do not include city/wilaya in lead records.
 
-## B. Instagram profiles mentioned for review
+## Batch index
 
-The user confirmed that Yacine, Zeyd and Amine have already been contacted. Amine is the person behind @af.coder, so these are not separate leads.
+| Batch | Date | Qualified leads | Lead IDs | Status |
+|---|---|---:|---|---|
+| No generated batches yet | — | 0 | — | Awaiting first automated batch |
 
-| Instagram handle | Relationship to user | Course offer verified? | Online delivery verified? | Existing dedicated platform? | Contact status | ICP status | Next action |
-|---|---|---|---|---|---|---|---|
-| @af.coder | Friend; Amine | Not recorded separately | Not recorded separately | Not recorded separately | **Contacted — Amine; conversation already done** | **Fit (provisional)** | Do not recontact; use Amine's existing Telegram workflow evidence |
-| @yacine.off.dev | Friend | Unknown | Unknown | Unknown | **Contacted — user-confirmed** | Unreviewed | Do not recontact as a new lead; update fit only from actual evidence |
-| @dynamis_sphere | Not a friend | Unknown | Unknown | Unknown | **Contacted Thursday, 5 November 2026; no response; follow-up sent Saturday, 7 November 2026** | Unreviewed | Wait for response; do not send another follow-up yet |
-| @truecode_space | Not a friend | Unknown | Unknown | Unknown | **Contacted Thursday, 5 November 2026; no response; follow-up sent Saturday, 7 November 2026** | Unreviewed | Wait for response; do not send another follow-up yet |
-| @zeyd.ferhat | Friend | Unknown | Unknown | Unknown | **Contacted — user-confirmed** | Unreviewed | Do not recontact as a new lead; do not assume this is Zaid |
+## Global pipeline
 
-**Identity note:** Amine and @af.coder are confirmed to be the same person. Zaid and @zeyd.ferhat are **not** confirmed to be the same person. Keep the latter identities separate unless the user verifies a match.
+| Metric | Count |
+|---|---:|
+| Qualified leads generated | 0 |
+| Not contacted | 0 |
+| Contacted — awaiting response | 0 |
+| Follow-up due | 0 |
+| Replied | 0 |
+| Interviews booked | 0 |
+| Interviews completed | 0 |
+| Not interested / Not a fit | 0 |
+| Do not contact | 0 |
+| Problem-evidence cases | 0 |
+| Paid pilots | 0 |
 
-## C. Other businesses mentioned
+Update these totals from batch trackers and outreach history on every run. Do not treat a generated lead as contacted.
 
-| Lead | Confirmed details | Contact status | ICP status | Next action |
-|---|---|---|---|---|
-| M.A. Productions / M.A. Academy | User replied casually to a funny story, then asked about their formations/courses to explore whether they offer courses. No course offer, online delivery, workflow or platform is verified yet. | **Initial message sent; awaiting response** | Unreviewed | Continue naturally if they respond; clarify what courses they offer and how they deliver/manage them before asking about operational workflow |
+## Existing records and suppression list
 
-## Qualification rules
+These records predate the batch CRM. Preserve their history and never include them as new cold-outreach prospects:
 
-See [ICP definition](../../01-icp/definition.md).
+| Person / business | Existing status | Suppression reason |
+|---|---|---|
+| Amine / @af.coder | Contacted; conversation done | Previously contacted; Telegram payment/access workflow already discussed |
+| @yacine.off.dev | Contacted | Previously contacted |
+| @zeyd.ferhat | Contacted | Previously contacted; identity is not confirmed to be Zaid |
+| @dynamis_sphere | Contacted; follow-up sent; awaiting response | Existing outreach |
+| @truecode_space | Contacted; follow-up sent; awaiting response | Existing outreach |
+| M.A. Productions / M.A. Academy | Initial message sent; awaiting response | Existing outreach |
+| Zaid | Not a fit; uses Mighty Networks | Dedicated platform; exclude, no migration pitch |
 
-- **Fit (provisional):** Available evidence suggests the person/business may fit, but key criteria remain unverified.
-- **Fit (workflow verified):** A conversation confirms the course business, absence of an existing dedicated course platform, and actual workflow.
-- **Not a fit:** Evidence confirms an exclusion, including already operating on a dedicated course/community platform (whether proprietary or third-party).
-- **Unreviewed:** Not enough evidence to classify.
+**Identity rules:** Amine and @af.coder are the same person. Zaid and @zeyd.ferhat are not confirmed to be the same person.
 
-## Evidence and counting rules
+## Qualification definitions
 
-- Keep public profile URLs, screenshots or source links and review dates when available.
-- Do not infer tools or pain from promotional bios.
-- A friend is not automatically a qualified lead.
-- A platform user is not automatically a validated problem.
-- Track leads, contacted people, completed interviews, workflow-verified ICPs, problem-evidence cases and paid pilots separately.
-- Do not count an interview as qualified until its notes establish meaningful workflow discovery and ICP fit.
+A lead is counted as **Qualified** only when evidence establishes all mandatory gates: Algeria relevance, own paid course, online selling/delivery, small/independent owner-led operation, identified decision-maker, no dedicated LMS/community platform, public business contact route, and current activity.
+
+- **Qualified:** Every mandatory gate passes with source-backed evidence.
+- **Unverified:** One or more mandatory gates remain unknown. Not counted in a batch target.
+- **Excluded:** A mandatory gate fails or the business is a confirmed duplicate / suppression.
+- **Contact statuses:** Not contacted; Contacted — awaiting response; Follow-up due; Replied; Interview booked; Interview completed; Not interested; Not a fit; Do not contact.
+
+A qualified ICP is not automatically a validated problem. Track interviews, workflow evidence, problem evidence and paid pilots separately.
+
+## Run protocol
+
+Before every batch:
+1. Read this index, all previous batch records, exclusions, research queue and outreach history.
+2. Read the ICP and evidence quality rules.
+3. Deduplicate against all old and new records by brand, founder, domain, phone, email and social identities.
+4. Suppress all previously contacted/excluded/do-not-contact prospects.
+5. Research, verify, and save a new batch without overwriting prior records.
+
+After every batch:
+1. Reconcile CSV, qualification audit, sources and outreach tracker.
+2. Update this global index and pipeline totals.
+3. Append new contact events to outreach history only when the user reports them.
+4. Show the user the batch links and manual contact tasks.
+
+## Related files
+
+- [ICP definition](../../../01-icp/definition.md)
+- [Evidence quality rules](../../../14-evidence/quality-rules.md)
+- [Excluded leads](./excluded-leads.md)
+- [Research queue](./research-queue.md)
+- [Outreach history](./outreach-history.md)
+- [Batch directory](./batches/)
