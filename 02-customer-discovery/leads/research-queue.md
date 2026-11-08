@@ -199,3 +199,26 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Listing dated December 2025; current offer/activity unknown; owner-led scale and no-platform workflow unverified.
 - Next action: Verify current cohort and seller profile before qualification.
 
+
+
+### Digital Campus Dz
+- Evidence: First-party site markets paid online courses in Python, web development, algorithmics, SQL, cybersecurity, C and digital marketing; live sessions via Google Meet, recordings, exercises and Telegram community.
+- Sources: https://www.digitalcampus-dz.com/ ; https://www.digitalcampus-dz.com/formations ; https://www.digitalcampus-dz.com/comment-ca-marche
+- Public contact: contact@digitalcampusdz.com; site currently displays an incomplete phone placeholder (+213 XX XX XX XX).
+- Unresolved: Exact course prices/payment; named founder/decision-maker and team size; the site says replays are available in a personal space, so confirm whether this is a dedicated learner portal or simple file access; current cohort status.
+- Next action: Identify the founder and inspect the post-payment learner account/access flow.
+
+### Syllabus Learning Center
+- Evidence: LinkedIn describes a self-owned Oran language school with 2–10 employees; first-party page advertises 100% online adult English learning with monthly/term subscriptions; recent LinkedIn partnership update.
+- Sources: https://syllabuslearning.com/apprendre-langlais/ ; https://online.syllabuslearning.com/ ; https://www.linkedin.com/company/syllabus-learning-center
+- Public contacts: +213 42 05 38 19; +213 770 06 10 16; contact@syllabuslearning.com.
+- Unresolved: Published prices show 00.00 DZA placeholders; exact online delivery tools and whether online.syllabuslearning.com is a dedicated learner portal; named owner/decision-maker.
+- Next action: Verify current paid online cohort pricing and whether learners use a dedicated course platform.
+
+### TEFLers Academy
+- Evidence: First-party site advertises a 120-hour self-paced online TEFL/TESOL course for novice/experienced teachers; founder/director Mohamed Amine Alliche identified; public contacts.
+- Sources: https://teflersacademy.com/ ; https://teflersacademy.com/about_the_founder__director
+- Public contacts: 0779 64 41 53; 0559 90 80 79; teflersacademy@gmail.com.
+- Unresolved: Current price, team size/owner-led operating scale, exact learner-access platform for the self-paced course; whether the online course uses a dedicated LMS.
+- Next action: Inspect online course enrollment and learner access before qualification.
+
