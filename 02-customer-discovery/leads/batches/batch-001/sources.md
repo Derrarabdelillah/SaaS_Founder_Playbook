@@ -339,3 +339,24 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **HELLO English Center — HEC:** first-party contact page confirms online courses, but LinkedIn company page lists 51–200 employees and multiple teachers; excluded from the small owner-led ICP. Sources: https://helloenglishcenter.com/contact-us/ ; https://dz.linkedin.com/company/helloenglishcenterdz
 
 **Latest accounting:** 113 distinct businesses screened; 4 qualified; 40 unverified; 69 excluded; shortfall 96.
+
+
+## E-commerce educator niche screening — 2026-11-08
+
+**Scope:** Algerian e-commerce/dropshipping educators selling paid courses or cohorts. The existing ICP gates remain unchanged: current paid offer, online delivery, identifiable decision-maker, small owner-led operation, and no proprietary learner platform. Existing L-001 (ZN Digital Coaching) was reconfirmed, not duplicated.
+
+### Unverified candidates retained
+- **Oussama Mesloub:** paid 12-hour e-commerce course at 25,000 DA listed on Zimou School; course page shows 215/400 learners and creation date 22 February 2026. Instagram identity @oussamaxmesloub and Annaba location surfaced, but current sales activity, owner-led operation and direct business contact are unverified. Zimou is a third-party Algerian course platform, not proven to be Oussama's own platform. Sources: https://www.zimou.school/course/FORMATION-ECOMMERCE-PRO ; https://socialveins.com/influencer/instagram/oussamaxmesloub
+- **CirrusSign Academy:** paid 34-hour, three-month digital marketing/e-commerce course at 26,900 DA, cohort size stated as 8–15, contact 0699 438 478. Online delivery, owner identity, small owner-led status and current cohort date are not established. Source: https://academy.cirrussign.com/digital-marketing-and-ecommerce/
+
+### Excluded from this strict online owner-led ICP
+- **DGP Academy / Abdou Samahi:** paid digital-products/e-commerce course at 62,000 DA and year-long coaching, but its own website issues learner accounts after payment. Source: https://dgpacademy.com/
+- **E-COMM Academy:** 18,000 DA, four-day in-person Algiers masterclass; no online delivery evidenced. Source: https://www.e-commerce-academy.site/
+- **BSA Academy / Badreddine:** 35,000 DA and 129,000 DA e-commerce programmes explicitly in-person in Hydra, Algiers; not an online course operator. Source: https://bsa-academy.coach/
+- **Digital Ways Academy / Synapse Bootcamp:** 96,000 DA bootcamp operated by a digital agency/academy; not a small independent trainer. Source: https://www.digitalways.net/synapse-ecommerce/
+- **EVACT Algérie:** 29,000 DA HT e-commerce course explicitly in-person in Constantine. Source: https://www.evact.net/fr/formation/formation-ecommerce-algerie
+- **Skript Technology:** 30,000 DA four-day masterclass in Blida; no online delivery evidenced. Source: https://www.skripttechnology.com/formation/e-commerce
+- **Ilyes Derdadji:** 99,000 DA, 50-hour course sold through Stork Community; creator describes an ecosystem for Algerian merchants and has a very large audience, so not a small independent trainer fit. Source: https://ilyesderradji.com/free-courses/ecommerce-full-premium/
+- **Flown Marketing / Abdellatif:** widely shared e-commerce course is explicitly free, not a paid course offer; not qualified. Source: https://t.me/s/dz1001tech?before=5159
+
+**Result of this pass:** 0 new qualified leads; 2 candidates retained as unverified; 7 providers excluded. Existing qualified count remains 4/100, with 96 still required. Do not count the two unverified candidates until every mandatory gate is verified.
