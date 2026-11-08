@@ -468,3 +468,13 @@ These are not assigned qualified lead IDs. They can be reconsidered if remote de
 - **L-024 Learning Academy / Learning Solution Academy:** 22,000 DA Become Trainer 4.0 programme, four days, delivered with Google Meet/Zoom and one-year platform integration; lsacademy.team@gmail.com / +213 676 934 318. https://dz.linkedin.com/in/learning-academy-680ab9375
 
 **Current qualified total: 24/100. Remaining: 76.** Six new records qualified in this pass. Four direct e-commerce/Shopify prospects (MMG, GOMYCODE, OXYCLUB and, as a direct e-commerce adjacent? Spira is marketing, not direct) — use the detailed category in CSV; Spira, NextStep and Learning Academy are adjacent. Existing LMS/platforms and organization size remain non-disqualifying. No lead contacted; no SaaS pain validated.
+
+
+## Instagram marketing creator batch — 2026-11-08 (L-025–L-026)
+
+Scope: individual Instagram content creators who personally sell online marketing courses. No academies or training centres are counted as prospects. Existing LMS/marketplace hosting is not an exclusion.
+
+- **L-025 Ramzi Ikouirene (@marketingramzi):** paid 8-hour Facebook Ads course listed at 8,000 DZD on IZIroad; course page lists 68 ratings. His personal website lists 443K Instagram followers. Sources: https://iziroad.com/fr/formations-en-ligne/formation-facebook-ads/ ; https://iziroad.com/fr/profile/ramzi-i/?view=instructor ; https://ramzi.digital/ ; Instagram: https://www.instagram.com/marketingramzi/ .
+- **L-026 Anis Hamidi (@anis-hamidii):** paid Personal Brand 2026 course listed at 9,000 DZD; teaches content strategy, storytelling, lead generation, funnels and practical Instagram formats; course page lists 12 reviews and February 2026 update. Creator identity and 500K+ cross-platform audience stated on course page; Instagram influencer directory reports 338K. Sources: https://iziroad.com/fr/formations-en-ligne/personal-brand-2026-comment-transformer-ton-contenu-en-business-rentable/ ; https://linktr.ee/AnisHamidi ; https://keepface.com/anis-hamidii ; Instagram: https://www.instagram.com/anis-hamidii/ .
+
+**Only two leads met all current criteria in this pass.** Other discovered trainers were not added because their Instagram creator identity, independent course-selling status, or marketing-course relevance could not be verified. Do not pad the batch with academies or ordinary trainers. Neither lead has been contacted; no SaaS pain is validated. Both use IZIroad for course hosting, so interview for operational gaps rather than pitch a basic LMS.
