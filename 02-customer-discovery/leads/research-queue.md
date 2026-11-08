@@ -2,26 +2,102 @@
 
 Candidates with useful discovery signals but at least one unresolved mandatory ICP gate. **None of these count toward the 100 qualified leads** until all gates are evidenced.
 
-| Candidate | Known public evidence | Unresolved gates | Last checked | Next verification action | Status |
-|---|---|---|---|---|---|
-| Abdellatif Ben Kaida — Molecular Docking | LinkedIn post advertises a 100% online live 20–24h course at 10,000 DA; registration form and WhatsApp/phone 0675546618. https://fr.linkedin.com/posts/abdellatif-ben-kaida-062838224_ouverture-des-inscriptions-formation-activity-7486532706529431552-SGzw | Small/independent business status; dedicated-platform absence; current course status | 2026-11-08 | Identify business/owner operations and confirm exactly where enrolled learners access materials and replays |
-| CorePath Academy | Ouedkniss ads advertise CCNA 1/2 at 8,000 DA, 100% online, WhatsApp support; contact 0561 16 27 80 and corepathacademy@gmail.com. https://www.ouedkniss.com/schools-training-formation-ccna-1-2-le-13-septembre-alger-centre-algeria-d55921777 | Founder/instructor identity; small owner-led operation; platform status; current November offer | 2026-11-08 | Identify the Cisco instructor and owner; verify whether course materials are managed in WhatsApp/Meet or a dedicated portal |
-| Medical Training in DZ | Paid medical training advertised via Telegram and Zoom, with recorded lessons, PDFs and Q&A; June 2026 price signal 5,500 DA; public phone 0554 39 77 42. https://www.schoolandcollegelistings.com/DZ/Algiers/112037355204807/Medical-training-in-DZ---formations-et-conduites-a-tenir | Owner/decision-maker; small/independent scale; dedicated-platform absence | 2026-11-08 | Identify the page operator and verify whether Telegram/Zoom are the complete learner-delivery workflow |
-| Practice Science Academy | Public listing describes courses in quality control, cosmetics and soap-making; one soap course via Zoom/Telegram; phone 0676849736. https://www.schoolandcollegelistings.com/DZ/Bou-Isma%C3%AFl/109706621762880/Practice-Science-Academy | Current paid online offer and price; owner/founder; small scale; platform status | 2026-11-08 | Verify a current paid online course and identify the owner; inspect whether the Odoo site provides a dedicated course portal |
-| Rich Digital DZ | First-party site advertises five paid courses, 53+ videos, lifetime access, VIP group and three-month personal follow-up at 7,900 DA; WhatsApp 0797 22 24 96. https://richdigitaldz.com/ | Real trainer/founder identity; course access location; dedicated-platform status; small owner-led operation | 2026-11-08 | Identify the trainer behind the brand and establish whether videos are hosted in a proprietary LMS, Telegram, Drive or another tool |
-| FuturesDZ / @WeSel3aa | Ouedkniss listing advertised a paid online trading programme with live/replay and private Telegram group at 150,000 DA/month. https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-trading-exclusive-10-places-uniquement-%D8%AD%D9%8A%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d49032164?lang=ar | Current activity; owner identity; dedicated-platform status | 2026-11-08 | Search for a current 2026/2027 course launch and identify the trainer behind @WeSel3aa |
-| ABC School Ettafawok | Historical paid Zoom courses in COMSOL and data analysis; public contacts 0667363553 / 0541079233. https://www.schoolandcollegelistings.com/DZ/Oran/113240071143093/ABC-School-Ettafawok | Current offer/activity; owner/decision-maker; small scale; platform status | 2026-11-08 | Recheck only if a current paid online course is announced; otherwise archive as inactive |
-| Union of Education | September 2026 posts advertise live online courses via Telegram; public WhatsApp/phone 0770 80 07 65 and 0550 08 08 85. https://www.schoolandcollegelistings.com/DZ/Algiers/101995451204675/ | Small/owner-led operation; decision-maker; dedicated-platform absence; likely larger accredited school | 2026-11-08 | Verify scale, owner and platform; business listing also describes an LMS, so resolve before reconsideration |
-| DEEP ALGERIA / deep algeria academy | LinkedIn page advertises a 10-hour online course with a teacher via Zoom, flash drive, exercise book and certificate; recent recruitment post; public phone 0662895350 and deepalgeria.academy@gmail.com. https://dz.linkedin.com/in/deep-algeria-330a073aa | Current paid offer and price; founder/decision-maker; small owner-led operation; dedicated-platform status | 2026-11-08 | Identify the owner and verify whether the course is paid and how learners receive access/materials |
-| Smart Skill | LinkedIn company page describes an online training center in Algeria; public phone 0770966352, email contact@smartskilldz.com and site http://smartskilldz.com/. https://www.linkedin.com/company/smart-skilldz | Current own paid online offer; owner/decision-maker; dedicated-platform status; operating scale | 2026-11-08 | Inspect current course offers and learner access flow; identify founder/manager before considering qualification |
+## Candidates from Batch 001
+
+### Abdellatif Ben Kaida — Molecular Docking
+- Evidence: LinkedIn post advertises a 100% online live 20–24h course at 10,000 DA; registration form and WhatsApp/phone 0675546618.
+- Source: https://fr.linkedin.com/posts/abdellatif-ben-kaida-062838224_ouverture-des-inscriptions-formation-activity-7486532706529431552-SGzw
+- Unresolved: Small/independent business status; dedicated-platform absence; current course status.
+- Next action: Identify business/owner operations and confirm exactly where enrolled learners access materials and replays.
+
+### CorePath Academy
+- Evidence: Ouedkniss ads advertise CCNA 1/2 at 8,000 DA, 100% online, WhatsApp support; phone 0561 16 27 80 and email corepathacademy@gmail.com.
+- Source: https://www.ouedkniss.com/schools-training-formation-ccna-1-2-le-13-septembre-alger-centre-algeria-d55921777
+- Unresolved: Founder/instructor identity; small owner-led operation; platform status; current November offer.
+- Next action: Identify the Cisco instructor and owner; verify whether course materials are managed in WhatsApp/Meet or a dedicated portal.
+
+### Medical Training in DZ
+- Evidence: Paid medical training advertised via Telegram and Zoom, with recorded lessons, PDFs and Q&A; June 2026 price signal 5,500 DA; phone 0554 39 77 42.
+- Source: https://www.schoolandcollegelistings.com/DZ/Algiers/112037355204807/Medical-training-in-DZ---formations-et-conduites-a-tenir
+- Unresolved: Owner/decision-maker; small/independent scale; dedicated-platform absence.
+- Next action: Identify the page operator and verify whether Telegram/Zoom are the complete learner-delivery workflow.
+
+### Practice Science Academy
+- Evidence: Public listing describes courses in quality control, cosmetics and soap-making; one soap course via Zoom/Telegram; phone 0676849736.
+- Source: https://www.schoolandcollegelistings.com/DZ/Bou-Isma%C3%AFl/109706621762880/Practice-Science-Academy
+- Unresolved: Current paid online offer and price; owner/founder; small scale; platform status.
+- Next action: Verify a current paid online course and identify the owner; inspect whether the Odoo site provides a dedicated course portal.
+
+### Rich Digital DZ
+- Evidence: First-party site advertises five paid courses, 53+ videos, lifetime access, VIP group and three-month personal follow-up at 7,900 DA; WhatsApp 0797 22 24 96.
+- Source: https://richdigitaldz.com/
+- Unresolved: Real trainer/founder identity; course access location; dedicated-platform status; small owner-led operation.
+- Next action: Identify the trainer behind the brand and establish whether videos are hosted in a proprietary LMS, Telegram, Drive or another tool.
+
+### FuturesDZ / @WeSel3aa
+- Evidence: Ouedkniss listing advertised a paid online trading programme with live/replay and private Telegram group at 150,000 DA/month.
+- Source: https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-trading-exclusive-10-places-uniquement-%D8%AD%D9%8A%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d49032164?lang=ar
+- Unresolved: Current activity; owner identity; dedicated-platform status.
+- Next action: Search for a current 2026/2027 course launch and identify the trainer behind @WeSel3aa.
+
+### ABC School Ettafawok
+- Evidence: Historical paid Zoom courses in COMSOL and data analysis; contacts 0667363553 / 0541079233.
+- Source: https://www.schoolandcollegelistings.com/DZ/Oran/113240071143093/ABC-School-Ettafawok
+- Unresolved: Current offer/activity; owner/decision-maker; small scale; platform status.
+- Next action: Recheck only if a current paid online course is announced; otherwise archive as inactive.
+
+### Union of Education
+- Evidence: September 2026 posts advertise live online courses via Telegram; WhatsApp/phone 0770 80 07 65 and 0550 08 08 85.
+- Source: https://www.schoolandcollegelistings.com/DZ/Algiers/101995451204675/
+- Unresolved: Small/owner-led operation; decision-maker; dedicated-platform absence. A business listing also describes an LMS.
+- Next action: Verify scale, owner and current platform before reconsideration.
+
+### DEEP ALGERIA / deep algeria academy
+- Evidence: LinkedIn page advertises a 10-hour online course with a teacher via Zoom, flash drive, exercise book and certificate; recent recruitment post; phone 0662895350 and deepalgeria.academy@gmail.com.
+- Source: https://dz.linkedin.com/in/deep-algeria-330a073aa
+- Unresolved: Current paid offer and price; founder/decision-maker; small owner-led operation; dedicated-platform status.
+- Next action: Identify the owner and verify whether the course is paid and how learners receive access/materials.
+
+### Smart Skill
+- Evidence: LinkedIn company page describes an online training center in Algeria; phone 0770966352, email contact@smartskilldz.com and site http://smartskilldz.com/.
+- Source: https://www.linkedin.com/company/smart-skilldz
+- Unresolved: Current own paid online offer; owner/decision-maker; dedicated-platform status; operating scale.
+- Next action: Inspect current course offers and learner access flow; identify founder/manager before considering qualification.
+
+### Centre Rayane
+- Evidence: Google Form pre-registration advertises paid training including travel-agent/billetterie at 18,000 DA, with in-person or online options, Zoom and video lessons; public contacts 0540 23 53 02 and 0793 57 66 42.
+- Sources: https://docs.google.com/forms/d/e/1FAIpQLSceePJH71eNt7ARx_TwGpaTB0jappq9XQcgSngoUOap2PfUCw/viewform and https://www.schoolandcollegelistings.com/DZ/Algiers/347908058745752/Centre-de-formation-Rayane---%D9%85%D8%B1%D9%83%D8%B2-%D8%B1%D9%8A%D8%A7%D9%86-%D9%84%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86
+- Unresolved: Owner/decision-maker; small owner-led scale; current active online course; whether the website or another system functions as a dedicated learning platform.
+- Next action: Inspect the official website and current offers; identify the owner and confirm the post-payment learner-access workflow.
+
+### Diresk Energy
+- Evidence: First-party site offers paid online engineering consultations and technical guidance, with Zoom/Google Meet, CCP/BaridiMob payment, WhatsApp support and PVsyst/solar-energy learning topics; a directory lists renewable-energy training.
+- Sources: https://www.direskenergy.com/ and https://static.b2bco.com/v/human-resources/
+- Unresolved: Whether this is a structured paid course business rather than consulting sessions; founder/decision-maker; small owner-led operation; dedicated-platform status.
+- Next action: Confirm whether they sell repeatable cohorts/courses and identify the business owner before qualifying.
+
+### Boualem Larroum Coaching Institute (BLCI)
+- Evidence: Paid 25,000 DA football video-analysis masterclass; 3 days in person plus 2 days on Zoom; founder Boualem Larroum; public WhatsApp 0781 02 75 66.
+- Sources: https://blci-platform.vercel.app/fr and https://blci-platform.vercel.app/fr/faq
+- Unresolved: Current upcoming paid offer (the published July/August 2026 cohort has ended); small owner-led operation; whether account/registration infrastructure is also used for course delivery.
+- Next action: Recheck only after a current cohort is announced and verify learner-access workflow.
 
 ## Earlier candidates still unresolved
 
-| Candidate | Known public evidence | Unresolved gates | Last checked | Next verification action | Status |
-|---|---|---|---|---|---|
-| Karim Leulmi — Digital Marketing | Prior research found self-employed status and paid online/in-person courses; exact first-party course URL must be re-verified | Dedicated-platform absence; current online offer; owner-managed operations | 2026-11-08 | Recheck first-party course pages and platform links; do not assign a lead ID until verified |
-| Infectiologue — Dr Akretche | Prior public social listing advertised paid online medical training via Google Meet, 2,500 DA, CCP/BaridiMob | Exact decision-maker identity; small/independent status; dedicated-platform absence; current offer | 2026-11-08 | Identify first-party owner page and verify current offer/platform workflow |
-| TKAWEN trainers — Nihed Touaref, Dr. Djihad, Hammi Aya, Laiche Sofiane | Public directory profiles: https://tkawen.com/fr/data | Own current paid online course, small/independent operation, dedicated-platform absence and public business contact | 2026-11-08 | Investigate profiles individually; directory membership alone is not qualification |
+### Karim Leulmi — Digital Marketing
+- Prior research found self-employed status and paid online/in-person courses; exact first-party course URL must be re-verified.
+- Unresolved: Dedicated-platform absence; current online offer; owner-managed operations.
+- Next action: Recheck first-party course pages and platform links.
+
+### Infectiologue — Dr Akretche
+- Prior public social listing advertised paid online medical training via Google Meet, 2,500 DA, CCP/BaridiMob.
+- Unresolved: Exact decision-maker identity; small/independent status; dedicated-platform absence; current offer.
+- Next action: Identify first-party owner page and verify current offer/platform workflow.
+
+### TKAWEN trainers — Nihed Touaref, Dr. Djihad, Hammi Aya, Laiche Sofiane
+- Public directory profiles: https://tkawen.com/fr/data
+- Unresolved: Own current paid online course, small/independent operation, dedicated-platform absence and public business contact.
+- Next action: Investigate profiles individually; directory membership alone is not qualification.
 
 ## Queue rules
 
