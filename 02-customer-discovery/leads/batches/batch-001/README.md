@@ -329,3 +329,12 @@ Six are direct e-commerce education providers; four are adjacent online-business
 Third-party course platforms, recorded courses, owned learner portals, organization size and unvalidated SaaS pain are not automatic disqualifiers. These are qualified prospects for discovery, not validated customers.
 
 **Current qualified total: 18/100. Remaining: 82.** Records L-001–L-018. All ten new records are not contacted; problem evidence not validated.
+
+
+## Batch continuation — 2026-11-08 (L-019–L-024)
+
+Six additional qualified prospects have been added: MMG, GOMYCODE Algeria, Spira Hub, OXYCLUB Training Center, NextStep Academy, and Learning Academy / Learning Solution Academy. The mix includes direct e-commerce/Shopify education and adjacent digital marketing or course-creator education.
+
+The screening pass also reviewed MediaSmart Academy, IEMA, Digital Institute of Algiers, Foulchem Academy, Skript Technology, EVACT Algérie and E-COMM Academy. These were not counted because online delivery was not established, the offer was in-person only, or key paid-course details were missing.
+
+**Current qualified total: 24/100. Remaining: 76.** New leads L-019–L-024 are not contacted; SaaS problem evidence remains unvalidated. The requested ten-lead batch yielded six qualifying additions; no four more were forced into the qualified list.
