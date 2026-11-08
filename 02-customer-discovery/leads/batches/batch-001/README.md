@@ -9,17 +9,17 @@
 
 ## Result
 
-Research pass screened **43 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **46 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 2 |
-| Unverified candidates retained for follow-up research | 14 |
+| Unverified candidates retained for follow-up research | 17 |
 | Excluded candidates | 27 |
 | Qualified target | 100 |
 | Shortfall | 98 |
 
-L-001 and L-002 passed every mandatory gate. The fourteen unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
+L-001 and L-002 passed every mandatory gate. The seventeen unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
 
 ## Qualified lead
 
@@ -89,4 +89,14 @@ A further search pass screened five additional distinct providers:
 - Score: 90/100; confidence: High for ICP fit, medium for exact current pricing/cohort terms.
 - Status: Not contacted.
 
-**Updated totals:** 2 qualified / 14 unverified / 27 excluded / 43 distinct businesses screened. Shortfall: 98.
+**Updated totals:** 2 qualified / 17 unverified / 27 excluded / 46 distinct businesses screened. Shortfall: 98.
+
+
+## Additional research queue additions — 2026-11-08
+
+Three more candidates were found but not promoted:
+- **MF Consulting:** paid online Google Meet public-procurement course advertised at 15,000 DA; owner-led scale/current cohort and full access workflow not confirmed.
+- **Lingua Language Academy:** current paid monthly online language programmes and Telegram support; owner identity, team size and delivery/platform workflow unknown.
+- **Linguamaster:** online language school with a 2–10 employee LinkedIn size signal and public contact; owner and LMS/delivery workflow unknown.
+
+All three remain unverified. Updated totals: 2 qualified / 17 unverified / 27 excluded / 46 screened. Shortfall remains 98.
