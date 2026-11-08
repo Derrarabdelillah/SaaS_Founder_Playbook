@@ -9,17 +9,17 @@
 
 ## Result
 
-Research pass screened **57 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **60 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 2 |
-| Unverified candidates retained for follow-up research | 22 |
-| Excluded candidates | 33 |
+| Unverified candidates retained for follow-up research | 24 |
+| Excluded candidates | 34 |
 | Qualified target | 100 |
 | Shortfall | 98 |
 
-L-001 and L-002 passed every mandatory gate. The twenty-three unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
+L-001 and L-002 passed every mandatory gate. The twenty-four unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
 
 ## Qualified lead
 
@@ -89,7 +89,7 @@ A further search pass screened five additional distinct providers:
 - Score: 90/100; confidence: High for ICP fit, medium for exact current pricing/cohort terms.
 - Status: Not contacted.
 
-**Updated totals:** 2 qualified / 22 unverified / 33 excluded / 57 distinct businesses screened. Shortfall: 98.
+**Updated totals:** 2 qualified / 24 unverified / 34 excluded / 60 distinct businesses screened. Shortfall: 98.
 
 
 ## Additional research queue additions — 2026-11-08
@@ -135,3 +135,12 @@ Updated totals: 2 qualified / 22 unverified / 30 excluded / 53 screened. Shortfa
 - **DTRAIN Consulting:** excluded because it is an industrial engineering/consulting company with training as one service line and a larger operating footprint.
 
 Updated totals: 2 qualified / 23 unverified / 32 excluded / 57 screened. Shortfall: 98.
+
+
+## Further Ouedkniss / Fibladi screening — 2026-11-08
+
+- **HR Management:** added to unverified queue. Paid 2,500 DA Beinx Paie software training via Google Meet, but the ad is from December 2025 and only Ouedkniss seller messaging is available.
+- **Rahim Bradai:** added to unverified queue. Paid 10,000 DA online Revit/BIM training listing; seller identity named, but the listing is from December 2025 and no public phone/email or current cohort was found.
+- **Cisco CCNA 1/2/3 instructor:** excluded because the offer includes an official account and one-year access to the class environment, indicating dedicated learner platform use.
+
+Updated totals: 2 qualified / 24 unverified / 34 excluded / 60 screened. Shortfall: 98.
