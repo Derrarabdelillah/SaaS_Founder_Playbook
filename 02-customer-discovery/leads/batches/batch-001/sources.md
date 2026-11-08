@@ -181,3 +181,12 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **AcademiaTidz:** first-party FAQ describes an online teacher/course platform and learner account access; excluded as platform rather than ICP customer. Source: https://academiatidz.com/pages/faq
 
 **Updated accounting:** 69 distinct businesses screened; 2 qualified; 27 unverified; 40 excluded; shortfall 98.
+
+
+## Directory discovery — 2026-11-08
+
+- **Iksir Al Loughat / École privée de langues étrangères, Formation & Conseil Humain SBA:** SchoolAndCollegeListings page advertises paid 100% online TOEFL (6,000 DA), English A1/A2 (8,000 DA), IELTS (6,000 DA), German and Excel training; Zoom named for Excel; small groups and public phone 0793 40 76 86. Latest visible offers May 2026, owner and LMS status unresolved. Added to unverified queue. Source: https://www.schoolandcollegelistings.com/DZ/Sidi-Bel-Abb%C3%A8s/109049648548968/%C3%89cole-priv%C3%A9e-de-langues-%C3%A9trang%C3%A8res%2CFormation-%26Conseil-Humain-SBA
+- **ULFR Académie:** first-party site and member portal confirm online courses, forums, replay access, exams, 500 students and 22 invited experts. Excluded. Sources: https://ulfr-academie.com/ ; https://learn.ulfr-academie.com/
+- **RJ Events / InvestCare:** directory page describes RJ Events as event organiser and its paid online medical masterclass as a guest-instructor/InvestCare programme. Excluded as not its own independent course-selling business. Source: https://www.schoolandcollegelistings.com/DZ/S%C3%A9tif/108888001759037/RJ-Events
+
+**Updated accounting:** 72 distinct businesses screened; 2 qualified; 28 unverified; 42 excluded; shortfall 98.
