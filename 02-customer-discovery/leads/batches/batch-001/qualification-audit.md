@@ -805,3 +805,16 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 **Reviewer notes:** The published delivery workflow is explicit and uses Google Meet/Zoom plus downloadable materials, with no separate learner portal described. Confirm in the first discovery conversation that no private portal is used. Qualification is not problem validation; no evidence yet of workflow pain, willingness to switch or SaaS budget.
 
 **Latest reconciliation:** 4 qualified / 41 unverified / 67 excluded / 112 screened / 96 shortfall.
+
+
+### The English Circle — excluded after platform verification
+- Paid offer: PASS — Ouedkniss advertises A1–B2, IELTS and conversation programmes at 6,500–8,000 DA.
+- Online delivery: PASS — 48 live hours over six weeks via Google Meet; groups capped at six.
+- Owner/operator: PARTIAL — Ouedkniss names Mohamed Elhadi Aidoud; ownership role not verified.
+- Small scale: PARTIAL — small teaching groups; business size unknown.
+- No dedicated LMS/platform: FAIL — Google Play listing describes The English Circle app as a platform for tutoring-class data, online attendance, fee management, homework submission and performance reports; 5K+ downloads. This is a dedicated class-management platform.
+- Public contact: PASS — theenglishcircle.dz@gmail.com; Ouedkniss seller messaging.
+- Current activity: PARTIAL — latest visible ad April 2026.
+- Sources: https://play.google.com/store/apps/details?id=co.jarvis.tecr ; https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408
+- Decision: Excluded — not counted.
+
