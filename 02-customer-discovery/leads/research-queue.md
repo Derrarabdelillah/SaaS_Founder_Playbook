@@ -397,3 +397,12 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: No pricing found in online listing (1 DA placeholder); operating scale/owner unknown; exact online classroom and learner-access workflow unknown; confirm whether any dedicated course portal is used.
 - Next action: Verify online tuition, team size, founder/decision-maker and post-payment course access workflow.
 
+
+
+### English With Miss Aya.Rbh
+- Evidence: Public educator page identifies a TEFL-certified English instructor and states she offers online courses through Telegram and Zoom; recent activity in October 2026 includes English-learning content and local group classes.
+- Source: https://www.schoolandcollegelistings.com/DZ/Khenchela/107937862125281/English-With-Miss-Aya.Rbh
+- Public contact route: Page lists a school contact number 0658 00 06 24 for associated in-person classes; direct trainer phone/email not independently confirmed.
+- Unresolved: No paid online course price/payment evidence; unclear whether online offer is her own course business or employment/teaching side activity; owner/scale and full learner-access workflow unknown.
+- Next action: Verify whether she currently sells paid online programmes independently, and if so, how students access lessons/materials after payment.
+
