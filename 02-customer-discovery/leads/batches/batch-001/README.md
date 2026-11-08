@@ -1,31 +1,31 @@
 # Batch 001 — Lead Generation
 
-**Status:** Research pass completed; target not met  
+**Status:** Extended research pass; target not met  
 **Target:** 100 new, fully qualified leads  
-**Qualified leads saved:** 1  
-**Shortfall:** 99  
-**Lead ID range:** L-001  
+**Qualified leads saved:** 2  
+**Shortfall:** 98  
+**Lead ID range:** L-001–L-002  
 **Run date:** 2026-11-08
 
 ## Result
 
-Research pass screened **36 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **43 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
-| New fully qualified leads | 1 |
-| Unverified candidates retained for follow-up research | 12 |
-| Excluded candidates | 23 |
+| New fully qualified leads | 2 |
+| Unverified candidates retained for follow-up research | 14 |
+| Excluded candidates | 27 |
 | Qualified target | 100 |
-| Shortfall | 99 |
+| Shortfall | 98 |
 
-Only L-001 passed every mandatory gate. The thirteen unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
+L-001 and L-002 passed every mandatory gate. The fourteen unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
 
 ## Qualified lead
 
 | Lead ID | Business | Offer | Public contact | Status |
 |---|---|---|---|---|
-| [L-001](./leads.csv) | ZN Digital Coaching — Amina | Paid online e-commerce training; 9,000 DA; Google Meet cohort and recorded sessions | WhatsApp: 0781 73 84 13 | Not contacted |
+| [L-001](./leads.csv) | ZN Digital Coaching — Amina | Paid online e-commerce training; 9,000 DA; Google Meet cohort and recorded sessions | WhatsApp: 0781 73 84 13 | Not contacted |\n| [L-002](./leads.csv) | Leela Home eLearning — Leila Khansaa Benamar | Online English programmes; 100-hour group pack publicly priced at 350 DA/hour; Google Meet and WhatsApp practice | Phone/WhatsApp: 0540 325 192; leelahome.elearning@gmail.com | Not contacted |
 
 **Qualification confidence:** Medium. The first-party site documents the Google Meet/replay, video/PDF and WhatsApp/payment workflow, with no separate course portal described. Confirm this exact workflow during discovery.
 
@@ -50,8 +50,8 @@ The qualification bar was not reduced to reach 100.
 
 | Status | Count |
 |---|---:|
-| Qualified leads | 1 |
-| Not contacted | 1 |
+| Qualified leads | 2 |
+| Not contacted | 2 |
 | Contacted — awaiting response | 0 |
 | Follow-up due | 0 |
 | Replied | 0 |
@@ -62,7 +62,7 @@ The qualification bar was not reduced to reach 100.
 
 ## Manual task
 
-Contact L-001 manually. Start with a discovery conversation, not a product pitch. Confirm how enrolment, payments, learner records, course materials and access removal are handled. Do not assume that the workflow is painful or that the business wants software.
+Contact L-001 and L-002 manually. Start with a discovery conversation, not a product pitch. Confirm how enrolment, payments, learner records, course materials and access removal are handled. Do not assume that the workflow is painful or that the business wants software.
 
 
 ## Extended research addendum — 2026-11-08
@@ -75,3 +75,18 @@ A further search pass screened five additional distinct providers:
 - **AlloCode** — excluded from this strict ICP: software/e-learning provider; the Academy's live delivery page says no learner account, but the company itself describes an interactive e-learning website and training is a service line of a software business.
 
 **Updated batch totals:** 1 qualified / 13 unverified / 27 excluded / 41 distinct businesses screened. **Shortfall remains 99.** No new prospect passed every mandatory gate.
+
+
+## Extended research addendum — Leela Home eLearning
+
+**L-002 — Leela Home eLearning (Leila Khansaa Benamar)** passed the ICP gates:
+- First-party FAQ says online learning is conducted through Google Meet and publishes business email/phone plus payment methods.
+- LinkedIn identifies the owner as Leila Khansaa B., describes the company as self-employed/one employee, and dates its establishment to 2022.
+- Public LinkedIn offer advertises a 100-hour online English communication programme at 350 DA/hour, group delivery, individual follow-up and WhatsApp speaking exercises. Recent posts advertise current one-to-one professional English programmes.
+- No dedicated course portal/LMS is described; the FAQ explicitly names Google Meet as the online learning tool. This is stronger than absence from a search result, but confirm in discovery whether any other learner portal is used.
+- Sources: https://sites.google.com/view/leelahomeelearning/faq ; https://dz.linkedin.com/company/leela-home-elearning ; https://dz.linkedin.com/in/leela-home-elearning (LinkedIn company page) 
+- Public contacts: 0540 325 192; leelahome.elearning@gmail.com
+- Score: 90/100; confidence: High for ICP fit, medium for exact current pricing/cohort terms.
+- Status: Not contacted.
+
+**Updated totals:** 2 qualified / 14 unverified / 27 excluded / 43 distinct businesses screened. Shortfall: 98.
