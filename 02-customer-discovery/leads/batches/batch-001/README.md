@@ -320,3 +320,12 @@ The qualification policy was broadened at the user's direction: third-party cour
 Four e-commerce education prospects were promoted: L-005 Oussama Mesloub (Zimou, 25,000 DA course), L-006 Taki Eddine Charny (Resolve, 9,700 DA course), L-007 Ilyes Derradji (Stork, 99,000 DA course; strategic/large account), and L-008 DGP Academy / Abdou Samahi (62,000 DA programme with year-long coaching). Existing L-001 ZN Digital Coaching reconfirmed, not duplicated.
 
 **Current qualified total: 8/100. Remaining: 92.** These are qualified prospects, not validated SaaS customers or proven pain points.
+## Batch continuation — 2026-11-08 (L-009–L-018)
+
+Ten new qualified prospects have been added to leads.csv: EURL Kimland, BCOS Online, Jabrains Academy, Code 213, Digital Ways Academy, Code & Sens, Azzeddine Hadjersi, Khaled Belatreche, Dr. RAHOU Oussama, and Mohammed Benchaa / Somu Raqami.
+
+Six are direct e-commerce education providers; four are adjacent online-business educators (Amazon Merch, delivery/logistics, entrepreneurship and social media marketing). All have a paid online course/programme signal and a public contact route, but several need the buyer/owner identity or current cohort reconfirmed.
+
+Third-party course platforms, recorded courses, owned learner portals, organization size and unvalidated SaaS pain are not automatic disqualifiers. These are qualified prospects for discovery, not validated customers.
+
+**Current qualified total: 18/100. Remaining: 82.** Records L-001–L-018. All ten new records are not contacted; problem evidence not validated.
