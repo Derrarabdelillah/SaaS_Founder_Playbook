@@ -281,3 +281,11 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Course pricing/payment, named founder/decision-maker, operating scale, delivery tool and no-LMS status.
 - Next action: Identify owner and verify paid programme, platform workflow and small-team status.
 
+
+
+### The English Circle — online English programmes
+- Evidence: Ouedkniss ad advertises paid English levels A1–B2, IELTS preparation and conversation club at 6,500–8,000 DA per level; 48 live hours over six weeks, four 2-hour sessions weekly, groups capped at six, delivered via Google Meet.
+- Source: https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408
+- Public contact: theenglishcircle.dz@gmail.com; seller/operator name on Ouedkniss: Mohamed Elhadi Aidoud. Ouedkniss seller messaging is available.
+- Unresolved: Link-in-bio calls it an “online platform for English learners”; clarify whether this means a dedicated learner platform/LMS or simply Google Meet classes; owner/founder role and current cohort after April 2026 not verified.
+- Next action: Inspect the linked Instagram bio and confirm the learner access workflow and current cohort; do not count until platform status and current activity are resolved.
