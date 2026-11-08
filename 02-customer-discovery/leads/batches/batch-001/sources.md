@@ -360,3 +360,11 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Flown Marketing / Abdellatif:** widely shared e-commerce course is explicitly free, not a paid course offer; not qualified. Source: https://t.me/s/dz1001tech?before=5159
 
 **Result of this pass:** 0 new qualified leads; 2 candidates retained as unverified; 7 providers excluded. Existing qualified count remains 4/100, with 96 still required. Do not count the two unverified candidates until every mandatory gate is verified.
+
+
+## Verification follow-up — e-commerce candidates — 2026-11-08
+
+- **Oussama Mesloub:** rechecked the 25,000 DA professional e-commerce course (12 hours; created 22 February 2026; 215/400 learners) and a second 25,000 DA course (136 learners; created 9 March 2025). Zimou instructor finder currently marks him “غير متاح مؤقتًا” (temporarily unavailable). The courses are hosted on Zimou, a third-party learning platform, not proven to be his own LMS. A public creator directory reports @oussamaxmesloub, Annaba, and 54.5K followers, but this does not establish a small owner-led training business or direct business contact. Decision: remain unverified; no qualification. Sources: https://www.zimou.school/course/FORMATION-ECOMMERCE-PRO ; https://zimou.school/course/FORMATION-ECOMMERCE-INTERMEDIATE ; https://zimou.school/instructor-finder ; https://socialveins.com/influencer/instagram/oussamaxmesloub
+- **CirrusSign Academy:** first-party course page confirms 26,900 DA, 34 hours, three months and 8–15 seats, but does not say online. Contact page gives Batna location (opposite Palais de Justice, Route de Biskra), phone +213 699 438 478 and academy@cirrussign.com. About page recruits trainers/mentors/creatives and describes a broader team/community; testimonials reference attending and meeting at the academy. No online delivery evidence or small owner-led operator evidence found. Moved to exclusions for failure to meet the online owner-led ICP on current evidence. Sources: https://academy.cirrussign.com/digital-marketing-and-ecommerce/ ; https://academy.cirrussign.com/contact-us/ ; https://academy.cirrussign.com/about-us/ ; https://academy.cirrussign.com/
+
+**Result:** 0 newly qualified; Oussama remains 1 unverified; CirrusSign moved to excluded. Qualified count remains 4/100; 96 still required.
