@@ -3,7 +3,7 @@
 **Research date:** 2026-11-08  
 **Geography:** Algeria  
 **Target:** 100 new fully qualified prospects  
-**Outcome:** 1 qualified; 13 unverified; 22 excluded; shortfall 99
+**Outcome:** 1 qualified; 12 unverified; 23 excluded; shortfall 99
 
 ## Source coverage
 
@@ -12,7 +12,7 @@
 - **LinkedIn — accessed.** Inspected named trainer/course-launch posts and company pages. Found Abdellatif Ben Kaida, DEEP ALGERIA, Smart Skill and other candidate signals. No additional qualified leads.
 - **Telegram — accessed.** Inspected public channels and course announcements. Found Medical Training in DZ, Rich Digital DZ, FuturesDZ and Amine Zeddoun/Zad Academy signals. Some were linked to a separate proprietary app/platform.
 - **Ouedkniss — accessed.** Searched online CCNA and paid online training listings. CorePath Academy ads were repeated across listings and merged into one business.
-- **SchoolAndCollegeListings — accessed.** Searched online courses, Zoom, Telegram, WhatsApp and paid training. Found Medical Training in DZ, Practice Science Academy, ABC School Ettafawok, Union of Education and Centre Rayane.
+- **SchoolAndCollegeListings — accessed.** Searched online courses, Zoom, Telegram, WhatsApp and paid training. Found Medical Training in DZ, Practice Science Academy, ABC School Ettafawok, Centre Rayane.
 - **Google Forms — accessed.** Inspected Centre Rayane's paid training pre-registration form and delivery options.
 - **B2BCO directory — accessed.** Found Diresk Energy's renewable-energy training/PVsyst listing; current first-party site primarily describes paid consultations.
 - **Instagram — search-index queries attempted; profiles not directly inspected.** Direct profile access/indexing was insufficient.
@@ -38,6 +38,7 @@
 - 2026-11-08 — Business listings: searched online training centers, independent trainers and private academies. Twenty results were screened; most did not meet the current ICP.
 - 2026-11-08 — Final Google search: searched online course sellers using WhatsApp, Zoom, CCP and BaridiMob. Repeated CorePath listings merged; EduCours and Zakyr identified as learning platforms, not ICP customers.
 - 2026-11-08 — LinkedIn/first-party websites: inspected Limitless Learning, Pioneer School, Learning Academy, Netformaw and My Coach-in. Confirmed dedicated platform use or scale outside the small owner-led ICP; excluded.
+- 2026-11-08 — Union of Education: a public business listing describes an LMS platform alongside Telegram delivery; moved from unverified to excluded.
 
 ## Important evidence URLs
 
@@ -64,8 +65,8 @@
 
 - Distinct businesses/brands screened after merging repeated listings: 36
 - Qualified: 1
-- Unverified candidates added/updated from this pass: 13
-- Excluded: 22
+- Unverified candidates added/updated from this pass: 12
+- Excluded: 23
 - New qualified leads: 1 / 100
 - Shortfall: 99
 - Lead IDs assigned: L-001
