@@ -261,3 +261,11 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Samarsal:** only located paid online training post dates to February 2024; no current activity found. Excluded. Source: https://www.schoolandcollegelistings.com/DZ/T%C3%A9bessa/100917709351177/المؤسسة-الخاصة-المعتمدة-للتكوين-المهني-صمرصال
 
 **Updated accounting:** 99 distinct businesses screened; 3 qualified; 35 unverified; 61 excluded; shortfall 97.
+
+
+## Engineering training research — 2026-11-08
+
+- **BANX Engineering Algérie:** Ouedkniss store identifies a mechanical engineering bureau and lists SOLIDWORKS Pro training on-site/online at 19,900 DA for four days, with video/PDF materials. LinkedIn identifies Ilyas Rouag as trainer; public phone 0657 00 19 33 and email rouagilyass@gmail.com. Owner role, scale and full course access workflow unresolved. Unverified. Sources: https://www.ouedkniss.com/store/24936/banx-engineering-algerie/ ; https://www.ouedkniss.dz/ecoles-formations-formation-professionnel-solidworks-personnalise-et-imprimante-3d-sur-place-en-ligne-cheraga-alger-algerie-d33812616 ; https://fr.linkedin.com/in/ilyas-rouag-5093a0139
+- **École ECoIn:** first-party site claims 5,000+ graduates; LinkedIn identifies 11–50 employees and founding in 2004. Excluded from small owner-led ICP. Sources: https://ecoin-dz.com/ ; https://www.linkedin.com/company/ecole-ecoin
+
+**Updated accounting:** 101 distinct businesses screened; 3 qualified; 36 unverified; 62 excluded; shortfall 97.
