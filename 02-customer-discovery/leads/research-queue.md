@@ -140,3 +140,12 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Named founder/decision-maker; current cohort price; exact online delivery tools and whether a dedicated LMS/member platform is used.
 - Next action: Identify the owner and inspect the course registration/access workflow.
 
+
+
+### Sb Academy / Sb Graphic — online graphic-design training
+- Evidence: Ouedkniss ad advertises a two-month online Illustrator and Photoshop course at 5,000 DA, weekly support/corrections and WhatsApp follow-up after the course.
+- Source: https://www.ouedkniss.com/publicite-communication-%D8%AF%D9%88%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D9%83%D9%8A-%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-alger-centre-algerie-d55157512?lang=fr
+- Public contacts: 0540 27 40 20; sbgraphic02@gmail.com.
+- Unresolved: Offer's stated April 2026 start date has passed; no newer cohort verified; founder/owner identity and small owner-led scale unknown; no-platform workflow not explicitly confirmed beyond WhatsApp support.
+- Next action: Check for a current cohort and identify the operator before qualification.
+
