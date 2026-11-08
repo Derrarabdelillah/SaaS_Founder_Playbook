@@ -20,7 +20,7 @@
 
 | Batch | Date | Qualified leads | Lead IDs | Status |
 |---|---|---:|---|---|
-| [Batch 001](./batches/batch-001/) | 2026-11-08 | 3 | L-001–L-003 | Extended research pass; 43 unverified candidates; 67 excluded; 97 shortfall |
+| [Batch 001](./batches/batch-001/) | 2026-11-08 | 3 | L-001–L-003 | Extended research pass; 42 unverified candidates; 68 excluded; 97 shortfall |
 
 ## Global pipeline
 
