@@ -370,3 +370,22 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Decision: Excluded — not a small owner-led operation under the current ICP.
 
 **Updated totals:** 2 qualified / 22 unverified / 30 excluded / 53 screened / 98 shortfall.
+
+
+### Dynamic Partners / Dynamic Education — unverified
+- Paid course: PARTIAL — earlier paid course offers priced 8,500–9,500 DA; current 2026 treasury/invoicing courses are advertised but current price not visible.
+- Online delivery: PASS — current course posts say online, with case studies, exercises, PDFs and certificate.
+- Decision-maker: UNKNOWN — LinkedIn lists employee Amina ADNANE; programme posts mention trainers, but owner/training decision-maker not verified.
+- Small/independent operation: PARTIAL — LinkedIn company size 2–10 and founded 2021; parent business is a consulting bureau with training division.
+- No dedicated LMS: UNKNOWN — no platform named in reviewed offer, but no-platform workflow not confirmed.
+- Public contact: PASS — 0659 17 13 75; dynamicpartners.office@gmail.com.
+- Current activity: PASS — online treasury/invoicing training posts in October 2026.
+- Sources: https://www.linkedin.com/company/dynamic-partners ; https://www.schoolandcollegelistings.com/DZ/Algiers/110609704917752/Dynamic-Education
+- Decision: Unverified — not counted.
+
+### New exclusions
+- Learn More — first-party website describes a dedicated learning platform for self-paced modules, recorded lessons and forums: https://learnmoredz.com/
+- Cible Vision — online training via dedicated platform: https://www.schoolandcollegelistings.com/DZ/Algiers/108279584122702/Centre-de-Formation-Cible-Vision
+- DTRAIN Consulting — industrial engineering/consulting provider with training as one service line and an established team/projects footprint: https://dtrain-consulting.dz/
+
+**Updated totals:** 2 qualified / 23 unverified / 32 excluded / 57 screened / 98 shortfall.
