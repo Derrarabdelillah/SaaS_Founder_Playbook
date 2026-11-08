@@ -28,3 +28,5 @@
 
 Interview status and problem validation are separate from outreach status and ICP qualification.
 | L-002 | Leela Home eLearning — Leila Khansaa Benamar | WhatsApp 0540 325 192 / leelahome.elearning@gmail.com | One-person self-employed English training provider; Google Meet delivery and WhatsApp practice; professional English specializations | Not contacted | Not applicable | Not contacted | User to send first discovery message and confirm current package and learner-access workflow | Not set |
+
+| L-003 | Almikatro — Achraf Sai | WhatsApp +213 540 401 638 | Founder-led engineering academy; live ESP32/STM32/PCB courses, Google Meet/Zoom recordings and monthly cohorts | Not contacted | Not applicable | Not contacted | User to send discovery message and confirm complete learner-access workflow and admin process | Not set |
