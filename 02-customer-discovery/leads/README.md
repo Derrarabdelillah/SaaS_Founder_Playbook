@@ -27,7 +27,7 @@
 | Metric | Count |
 |---|---:|
 | Qualified leads generated | 4 |
-| Unverified candidates in research queue | 47 |
+| Unverified candidates in research queue | 46 |
 | Not contacted | 4 |
 | Contacted — awaiting response | 0 |
 | Follow-up due | 0 |
