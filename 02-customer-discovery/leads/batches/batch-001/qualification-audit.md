@@ -726,3 +726,28 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Decision: Unverified — not counted.
 
 **Latest reconciliation:** 3 qualified / 41 unverified / 67 excluded / 111 screened / 97 shortfall.
+
+
+### Linguamaster — unverified
+- Paid course: PARTIAL — English and Business English courses advertised; pricing requires quote/assessment.
+- Online delivery: PASS — Ouedkniss listing explicitly says online, one-to-one and group formats.
+- Decision-maker: UNKNOWN — LinkedIn company lists employees, no founder.
+- Small/independent: PARTIAL — LinkedIn company size 2–10, founded 2024.
+- No dedicated LMS: UNKNOWN — no platform named in listing; full workflow not described.
+- Public contact: PASS — 0799 64 08 38; contact@linguamaster.co.
+- Current activity: PASS — LinkedIn hiring post within five months and recent Ouedkniss conversation-club listings.
+- Sources: https://www.ouedkniss.dz/ecoles-formations-formation-cours-de-langue-anglaise-english-courses-kouba-alger-algerie-d45609710 ; https://www.linkedin.com/company/linguamasterofficial ; https://www.ouedkniss.com/schools-training-business-english-course-cours-anglais-daffaires-kouba-alger-algeria-d53276567?lang=en
+- Decision: Unverified — not counted.
+
+### Lingua Language Academy — unverified
+- Paid course: PASS — English/French 3,000 DA/month; Spanish/German 4,000 DA/month.
+- Online delivery: PASS — 100% online; small group classes.
+- Decision-maker: UNKNOWN — no founder named.
+- Small/independent: UNKNOWN — staff/team size not stated.
+- No dedicated LMS: PARTIAL — published workflow names Telegram follow-up, PDFs/digital books and recordings on request; no dedicated portal described, but not explicitly ruled out.
+- Public contact: PASS — +213 655 029 719; acadlingua@gmail.com; Telegram @Linguaacademy31.
+- Current activity: PARTIAL — active first-party site and current catalogue; no next cohort dates.
+- Sources: https://linguacademy.org/ ; https://linguacademy.org/courses/spanish
+- Decision: Unverified — not counted.
+
+**Updated totals:** 3 qualified / 41 unverified / 62 excluded / 106 screened / 97 shortfall.
