@@ -46,12 +46,6 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Current offer/activity; owner/decision-maker; small scale; platform status.
 - Next action: Recheck only if a current paid online course is announced; otherwise archive as inactive.
 
-### Union of Education
-- Evidence: September 2026 posts advertise live online courses via Telegram; WhatsApp/phone 0770 80 07 65 and 0550 08 08 85.
-- Source: https://www.schoolandcollegelistings.com/DZ/Algiers/101995451204675/
-- Unresolved: Small/owner-led operation; decision-maker; dedicated-platform absence. A business listing also describes an LMS.
-- Next action: Verify scale, owner and current platform before reconsideration.
-
 ### DEEP ALGERIA / deep algeria academy
 - Evidence: LinkedIn page advertises a 10-hour online course with a teacher via Zoom, flash drive, exercise book and certificate; recent recruitment post; phone 0662895350 and deepalgeria.academy@gmail.com.
 - Source: https://dz.linkedin.com/in/deep-algeria-330a073aa
