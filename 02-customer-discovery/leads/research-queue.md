@@ -101,3 +101,11 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Move confirmed failures to [excluded-leads.md](./excluded-leads.md).
 - Do not silently erase candidates or imply they are qualified.
 - Recheck existing candidates only when a new source or specific verification action exists; prioritize discovering new prospects.
+
+
+### BobTyphon — online computer science and data training
+- Evidence: Ouedkniss advertisement describes the seller's own 100% online small-group training in web development, Python, algorithmics, Word/Excel, databases and introductory data analysis. The seller describes themselves as an experienced university teacher and offers flexible schedules and learner support.
+- Source: https://www.ouedkniss.com/ecoles-formations-en-ligne-informatique-data-alger-centre-algerie-d53325197
+- Public contact route: Ouedkniss message to seller profile “BobTyphon”; no public phone or email was exposed in the listing.
+- Unresolved: Explicit course price/payment proof; seller's real name and decision-maker identity; current active cohort; whether the delivery workflow uses only live online tools or a dedicated platform.
+- Next action: Find the seller's linked YouTube channel/identity and a current paid course announcement; do not qualify from this ad alone.
