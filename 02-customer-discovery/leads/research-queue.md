@@ -183,3 +183,19 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Whether Dynamic Education is a separately operated small academy or merely a training service line of the consulting bureau; current course price; whether delivery uses only live tools and PDFs or a dedicated learner platform.
 - Next action: Identify the training decision-maker and verify exact learner access workflow and current paid programme terms.
 
+
+
+### HR Management — Beinx Paie software training
+- Evidence: Ouedkniss/Fibladi listing advertises practical 100% online training in Beinx Paie via Google Meet at 2,500 DA.
+- Sources: https://www.ouedkniss.dz/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-logiciel-beinx-paie-%D8%A8%D8%AC%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d52725389 ; https://shop.fibladi.com/ar/algerie.htm?q=logiciel+paie
+- Public contact route: Ouedkniss seller messaging under “HR Management”; no phone/email found.
+- Unresolved: Listing date December 2025 and current offer not verified; owner/founder and scale unknown; confirm whether Google Meet is the complete learner workflow and no separate platform exists.
+- Next action: Find the seller's current public profile/contact and confirm a live 2026/2027 cohort.
+
+### Rahim Bradai — online Revit training
+- Evidence: Ouedkniss listing advertises a 10,000 DA online Revit/BIM course for architects and structural engineers, with modelling/project content.
+- Source: https://www.ouedkniss.dz/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-en-ligne-revit-%D8%A8%D9%86-%D8%B9%D9%83%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d45435979
+- Public contact route: Ouedkniss seller messaging; no phone/email published.
+- Unresolved: Listing dated December 2025; current offer/activity unknown; owner-led scale and no-platform workflow unverified.
+- Next action: Verify current cohort and seller profile before qualification.
+
