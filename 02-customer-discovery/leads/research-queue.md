@@ -231,3 +231,12 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Latest paid offers are May 2026 and no current November/December cohort found; owner/founder and small owner-led scale unknown; confirm Zoom/Google Meet is the complete delivery workflow and no dedicated portal is used.
 - Next action: Inspect the Facebook page for a current cohort and identify the owner/operator.
 
+
+
+### Al Academy — language and BEM/BAC preparation
+- Evidence: Public page advertises English, German, Amazigh and French language programmes, BEM/BAC preparation and a study-skills workshop; online classes via Zoom and Google Meet are offered alongside in-person teaching.
+- Source: https://www.schoolandcollegelistings.com/DZ/Tizi-Ouzou/1106773189178019/Al-Academy
+- Public contacts: 0654 23 77 32; 0780 07 03 32.
+- Unresolved: Whether the paid online language programmes are a distinct course business rather than school tutoring/exam support; actual online prices; owner/founder and team size; confirm no dedicated course platform; current cohort dates.
+- Next action: Identify the owner and verify a current paid online course and its post-payment delivery workflow.
+
