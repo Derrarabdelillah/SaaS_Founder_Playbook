@@ -419,3 +419,44 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Decision: Excluded pending contrary evidence.
 
 **Updated totals:** 2 qualified / 24 unverified / 34 excluded / 60 screened / 98 shortfall.
+
+
+### Digital Campus Dz — unverified
+- Paid course: PARTIAL — structured courses and enrollment flow are advertised; prices/payment not published in reviewed pages.
+- Online delivery: PASS — Google Meet live sessions, recordings, Telegram community.
+- Decision-maker: UNKNOWN — founder not named on inspected pages.
+- Small/independent scale: UNKNOWN — described as founded by students; team size not stated.
+- No dedicated LMS: UNKNOWN — replays are available in a personal space; platform nature needs confirmation.
+- Public contact: PARTIAL — email contact@digitalcampusdz.com; phone displayed as incomplete placeholder.
+- Current activity: PASS — active course catalogue and live site.
+- Sources: https://www.digitalcampus-dz.com/ ; https://www.digitalcampus-dz.com/formations ; https://www.digitalcampus-dz.com/comment-ca-marche
+- Decision: Unverified — not counted.
+
+### Syllabus Learning Center — unverified
+- Paid course: PARTIAL — subscription-based 100% online adult English programme, but published price fields are 00.00 DZA placeholders.
+- Online delivery: PASS — first-party course page says 100% online.
+- Decision-maker: UNKNOWN — LinkedIn lists employees, no owner.
+- Small/independent: PARTIAL — company size 2–10, self-owned.
+- No dedicated LMS: UNKNOWN — an online registration subdomain exists; learner access tool not clear.
+- Public contact: PASS — +213 42 05 38 19; +213 770 06 10 16; contact@syllabuslearning.com.
+- Current activity: PASS — recent LinkedIn partnership update.
+- Sources: https://syllabuslearning.com/apprendre-langlais/ ; https://online.syllabuslearning.com/ ; https://www.linkedin.com/company/syllabus-learning-center
+- Decision: Unverified — not counted.
+
+### TEFLers Academy — unverified
+- Paid course: PASS — 120-hour self-paced online TEFL/TESOL course advertised; price not published.
+- Online delivery: PASS — first-party page describes self-paced online course with videos, materials and assignment feedback.
+- Decision-maker: PASS — founder/general manager Mohamed Amine Alliche named.
+- Small/independent scale: UNKNOWN — team size not verified.
+- No dedicated LMS: UNKNOWN — self-paced course requires learner-access mechanism; platform not identified.
+- Public contact: PASS — 0779 64 41 53 / 0559 90 80 79; teflersacademy@gmail.com.
+- Current activity: PASS — current first-party site and accreditation listing.
+- Sources: https://teflersacademy.com/ ; https://teflersacademy.com/about_the_founder__director
+- Decision: Unverified — not counted.
+
+### Engline Academy — excluded
+- LinkedIn lists 11–50 employees, 100+ students and 30+ teachers; official site describes user accounts, online/video course catalogues and platform functionality.
+- Sources: https://www.linkedin.com/company/engline ; https://www.englineacademy.com/en/privacy-policy
+- Decision: Excluded — scale and dedicated learner platform fail ICP.
+
+**Updated totals:** 2 qualified / 27 unverified / 35 excluded / 64 screened / 98 shortfall.
