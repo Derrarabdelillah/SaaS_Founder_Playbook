@@ -725,7 +725,7 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Sources: https://www.megabizdir.com/DZ/Algiers/110870535390555/Haqo-business ; https://haqobusiness.online/
 - Decision: Unverified — not counted.
 
-**Latest reconciliation:** 4 qualified / 41 unverified / 67 excluded / 112 screened / 97 shortfall.
+**Latest reconciliation:** 4 qualified / 41 unverified / 68 excluded / 113 screened / 97 shortfall.
 
 
 ### Linguamaster — unverified
