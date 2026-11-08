@@ -478,3 +478,15 @@ Scope: individual Instagram content creators who personally sell online marketin
 - **L-026 Anis Hamidi (@anis-hamidii):** paid Personal Brand 2026 course listed at 9,000 DZD; teaches content strategy, storytelling, lead generation, funnels and practical Instagram formats; course page lists 12 reviews and February 2026 update. Creator identity and 500K+ cross-platform audience stated on course page; Instagram influencer directory reports 338K. Sources: https://iziroad.com/fr/formations-en-ligne/personal-brand-2026-comment-transformer-ton-contenu-en-business-rentable/ ; https://linktr.ee/AnisHamidi ; https://keepface.com/anis-hamidii ; Instagram: https://www.instagram.com/anis-hamidii/ .
 
 **Only two leads met all current criteria in this pass.** Other discovered trainers were not added because their Instagram creator identity, independent course-selling status, or marketing-course relevance could not be verified. Do not pad the batch with academies or ordinary trainers. Neither lead has been contacted; no SaaS pain is validated. Both use IZIroad for course hosting, so interview for operational gaps rather than pitch a basic LMS.
+
+
+## Creator-led online business course prospects — 2026-11-08 (L-027–L-028)
+
+Chosen niche for this batch: **individual Instagram creators selling online business, digital-products or vertical marketing education**. No minimum follower count. Third-party course hosting is acceptable. Only leads with evidence of both an individual creator presence and a paid online offer were promoted.
+
+- **L-027 Rich Digital DZ (@richdigitaldz):** paid five-course digital-products programme at 7,900 DZD one-time launch price; website lists 53+ videos, 220+ registered learners, 3 months of personal WhatsApp follow-up and a VIP group. Its own site links the Instagram account and describes an Algerian individual trainer who explains the programme personally. Legal name is not disclosed. Sources: https://richdigitaldz.com/ ; https://www.instagram.com/richdigitaldz/ .
+- **L-028 Mehdi Immobilier (@mahdi_immobilier):** paid online real-estate marketing/sales course on IZIroad at 9,000 DZD; 3h30; 13 ratings; last updated 19 April 2025. Course page identifies him as a content creator with 300K+ combined followers; Instagram directory identifies @mahdi_immobilier. Sources: https://iziroad.com/fr/formations-en-ligne/agent-immobilier/ ; https://www.instagram.com/mahdi_immobilier/ ; https://infldb.com/top-brands/Algeria .
+
+**Only two new prospects met every gate in this search.** A third strong prospect was not added: Soumia Hamrouche (@soumia.hamrouche) has an active real-estate marketing content presence and coaching/training signals, but no paid online course offer could be verified. Other instructors had paid courses but no independently verifiable Instagram creator identity. Do not promote these until the missing evidence is found.
+
+Neither new lead has been contacted; no SaaS pain or willingness to pay has been validated. Verify current course sales and the complete post-payment learner workflow before prioritizing product features.
