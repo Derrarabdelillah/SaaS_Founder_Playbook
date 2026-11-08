@@ -91,3 +91,12 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **BobTyphon:** inspected Ouedkniss ad for 100% online small-group IT/data courses. Price/payment, real seller identity, current cohort and learning platform remain unknown; added to unverified queue, not qualified.
 - **Yacine Academy, IDASM, Chomsky School and AlloCode** added to exclusion register.
 - Extended pass total: 41 distinct businesses/brands screened; 1 qualified; 13 unverified; 27 excluded; shortfall 99.
+
+
+## Additional research — 2026-11-08
+
+- **Leela Home eLearning:** LinkedIn company page describes a one-person self-employed online English training provider founded in 2022; owner Leila Khansaa B. A public offer describes a 100-hour online English communication programme at 350 DA/hour, group delivery and WhatsApp practice; recent posts advertise one-to-one professional-English programmes. First-party FAQ says Google Meet is the online learning tool and publishes phone/email/payment details. Qualified as L-002. Sources: https://dz.linkedin.com/company/leela-home-elearning ; https://sites.google.com/view/leelahomeelearning/faq ; https://dz.linkedin.com/jobs/view/esp-online-tutor-at-leela-home-elearning-4463979160
+- **Douaa Moussaoui:** LinkedIn offer advertises DIALux evo online training at 9,500 DA through Google Meet and WhatsApp registration. Employment profile and lack of explicit business-scale/platform details prevent qualification; added to unverified queue. Source: https://dz.linkedin.com/in/douaa-moussaoui-99320319a
+- Additional searches covered LinkedIn profiles/posts, Instagram/Facebook indexed results, Ouedkniss training ads and Telegram public channels. Direct Instagram/Facebook/Meta Ad Library inspection remains incomplete; indexed results alone were not treated as direct profile verification.
+
+**Updated accounting:** 43 distinct businesses screened; 2 qualified; 14 unverified in Batch 001; 27 excluded; 98-lead shortfall.
