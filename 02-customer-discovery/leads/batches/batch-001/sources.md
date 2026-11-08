@@ -378,3 +378,14 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Ilyes Derradji:** first-party portal lists a paid 50-hour e-commerce course at 99,000 DA, lifetime membership, premium video content, registered-member access, official Android app, communities and an extensive merchant-services ecosystem. This is not a small independent trainer and uses a dedicated member/course platform. Excluded from the strict owner-led ICP. Sources: https://ilyesderradji.com/en/free-courses/ ; https://ilyesderradji.com/en/portal/
 
 **Result:** 0 new qualified leads. Oussama and Taki remain unverified; ZN Digital Coaching remains existing L-001; Ilyes Derradji is excluded. Qualified count remains 4/100; shortfall 96.
+
+
+## E-commerce educator prospect requalification — 2026-11-08
+
+Qualification policy updated: third-party hosting, recorded courses, existing owned portals, larger creator scale and unvalidated operational pain are not automatic exclusions. These are qualified prospects for discovery; SaaS problem fit remains unvalidated.
+
+- ZN Digital Coaching / Amina (existing L-001): https://zndigitalcoaching.com/ — remote e-commerce cohort 9,000 DA, eight live Google Meet sessions, recordings, PDFs, local payments, WhatsApp 0781 73 84 13.
+- Oussama Mesloub (L-005): https://www.zimou.school/course/FORMATION-ECOMMERCE-PRO — 25,000 DA, 12 hours, created 22 February 2026, 215/400 learners displayed; instructor identified on Zimou. Instagram: https://www.instagram.com/oussamaxmesloub/ .
+- Taki Eddine Charny (L-006): https://resolveedu.academy/courses/tealm-tbi3-digital-products-fi-dz/ — 9,700 DA on current indexed listing, five hours, last updated 6 October 2026; Instagram linked from course page: https://www.instagram.com/tk_store_dz/ . Resolve contact (platform, not personal): +213 563882919; resolvevision@gmail.com.
+- Ilyes Derradji (L-007): https://ilyesderradji.com/en/free-courses/ — 50-hour paid e-commerce course at 99,000 DA; https://ilyesderradji.com/en/portal/ — member portal, app, communities and 11K+ registered member claim; public contact@ilyesderradji.com; +213 663 79 05 83 listed in Google Play support details.
+- DGP Academy / Abdou Samahi (L-008): https://dgpacademy.com/ — 62,000 DA, recorded course, 12 months live sessions, unlimited 1:1 coaching, WhatsApp support; first-party site names founder and claims 35+ students.
