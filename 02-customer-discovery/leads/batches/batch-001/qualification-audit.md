@@ -1,6 +1,6 @@
 # Qualification Audit — Batch 001
 
-**Audit date:** 2026-11-08  
+**Audit date:** 2026 11 08  
 **Result:** 1 qualified / 10 unverified / 20 excluded  
 **Rule:** Every mandatory gate must pass with source-backed evidence. Unknown is not a pass.
 
