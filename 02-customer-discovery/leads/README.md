@@ -26,9 +26,9 @@
 
 | Metric | Count |
 |---|---:|
-| Qualified leads generated | 3 |
-| Unverified candidates in research queue | 48 |
-| Not contacted | 3 |
+| Qualified leads generated | 4 |
+| Unverified candidates in research queue | 47 |
+| Not contacted | 4 |
 | Contacted — awaiting response | 0 |
 | Follow-up due | 0 |
 | Replied | 0 |
@@ -39,7 +39,7 @@
 | Problem-evidence cases | 0 |
 | Paid pilots | 0 |
 
-Update these totals from batch trackers and outreach history on every run. Do not treat a generated lead as contacted. The unverified queue includes forty-two candidates added/updated during Batch 001 plus six earlier candidate records/individual trainers; it is not a qualified-lead count.
+Update these totals from batch trackers and outreach history on every run. Do not treat a generated lead as contacted. The unverified queue includes forty-one candidates added/updated during Batch 001 plus six earlier candidate records/individual trainers; it is not a qualified-lead count.
 
 ## Existing records and suppression list
 
