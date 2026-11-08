@@ -301,3 +301,22 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Decision: Unverified — not counted.
 
 **Updated totals:** 2 qualified / 17 unverified / 27 excluded / 46 screened / 98 shortfall.
+
+
+### Sb Academy / Sb Graphic — unverified
+- Paid course: PASS — two-month online Illustrator/Photoshop course advertised at 5,000 DA.
+- Online delivery: PASS — described as an online academy; WhatsApp support and weekly feedback.
+- Decision-maker: UNKNOWN — brand is identified but owner/founder is not.
+- Small/independent scale: UNKNOWN.
+- No dedicated LMS: UNKNOWN — WhatsApp follow-up is mentioned, but the full course access workflow is not stated.
+- Public contact: PASS — 0540 27 40 20; sbgraphic02@gmail.com.
+- Current activity: UNKNOWN — published cohort start date is April 2026, now past.
+- Source: https://www.ouedkniss.com/publicite-communication-%D8%AF%D9%88%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D9%83%D9%8A-%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-alger-centre-algerie-d55157512?lang=fr
+- Decision: Unverified — not counted.
+
+### Mohammed Djebbour / SOIY GROUP — excluded
+- Public evidence: founder-led trainer and paid online TOT programme, but the group has a Whop learning/community page and promotes access to UNITED ACADEMY.
+- Sources: https://whop.com/coach-mohamed-djebbour/ ; https://www.localgymsandfitness.com/DZ/Tlemcen/100717838444361/Mohammed-Djebbour--International-Trainer-%26-Business-Expert
+- Decision: Excluded — dedicated learning/community platform violates the no-platform gate.
+
+**Updated totals:** 2 qualified / 18 unverified / 28 excluded / 48 screened / 98 shortfall.
