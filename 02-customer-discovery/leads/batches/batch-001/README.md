@@ -9,12 +9,12 @@
 
 ## Result
 
-Research pass screened **89 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **90 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 2 |
-| Unverified candidates retained for follow-up research | 29 |
+| Unverified candidates retained for follow-up research | 30 |
 | Excluded candidates | 58 |
 | Qualified target | 100 |
 | Shortfall | 98 |
@@ -89,7 +89,7 @@ A further search pass screened five additional distinct providers:
 - Score: 90/100; confidence: High for ICP fit, medium for exact current pricing/cohort terms.
 - Status: Not contacted.
 
-**Updated totals:** 2 qualified / 29 unverified / 58 excluded / 89 distinct businesses screened. Shortfall: 98.
+**Updated totals:** 2 qualified / 30 unverified / 58 excluded / 90 distinct businesses screened. Shortfall: 98.
 
 
 ## Additional research queue additions — 2026-11-08
@@ -202,3 +202,10 @@ Fourteen additional providers were screened:
 - **Drosly:** excluded; education operating system/SaaS vendor.
 
 Updated totals: 2 qualified / 29 unverified / 58 excluded / 89 screened. Shortfall: 98.
+
+
+## Additional first-party lead candidate — 2026-11-08
+
+- **NEO VISION:** retained as unverified. First-party website advertises three paid 100% online programmes at 8,000–12,000 DA, guided sessions, projects, downloadable materials and feedback. Payment and access workflow uses WhatsApp and BaridiMob; no learner portal is described. Public WhatsApp/email are available. The owner/instructor identity and operating scale are not published, so it cannot be qualified yet.
+
+Updated totals: 2 qualified / 30 unverified / 58 excluded / 90 screened. Shortfall: 98.
