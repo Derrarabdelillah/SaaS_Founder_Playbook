@@ -1,15 +1,15 @@
 ---
 name: algerian-saas-lead-generation
-description: Discover, verify, deduplicate, batch, and track 50 new qualified Algerian independent online-course businesses in the GitHub CRM. Use whenever the user runs lead generation, requests a new lead batch, or reports outreach activity.
+description: Discover, verify, deduplicate, batch, and track 100 new qualified Algerian independent online-course businesses in the GitHub CRM. Use whenever the user runs lead generation, requests a new lead batch, or reports outreach activity.
 ---
 
 # Algerian SaaS Lead Generation & GitHub CRM
 
 ## 1. Mission and operating contract
 
-On every run, deliver a batch target of **50 NEW, unique, fully qualified prospects** matching the current ICP, and persist the results to this repository's GitHub CRM. The user's manual responsibility is to contact the prepared prospects and report contact outcomes. The skill owns research, evidence verification, deduplication, qualification, prioritization, batch creation, CRM maintenance, and audit.
+On every run, deliver a batch target of **100 NEW, unique, fully qualified prospects** matching the current ICP, and persist the results to this repository's GitHub CRM. The user's manual responsibility is to contact the prepared prospects and report contact outcomes. The skill owns research, evidence verification, deduplication, qualification, prioritization, batch creation, CRM maintenance, and audit.
 
-**50 is a target, never a reason to weaken qualification.** Continue discovery and verification across available source families until 50 new prospects pass every mandatory gate or reasonable public research is exhausted. If fewer than 50 pass, save only the verified leads, report the exact count and shortfall, and keep unverified candidates in a separate queue. Never invent businesses, contacts, sources, founders, platform status, or evidence.
+**100 is a target, never a reason to weaken qualification.** Continue discovery and verification across available source families until 100 new prospects pass every mandatory gate or reasonable public research is exhausted. If fewer than 100 pass, save only the verified leads, report the exact count and shortfall, and keep unverified candidates in a separate queue. Never invent businesses, contacts, sources, founders, platform status, or evidence.
 
 Do not send messages, follow, connect, submit forms, book meetings, or contact prospects. The user's role is manual outreach.
 
@@ -47,7 +47,7 @@ A prospect enters a qualified batch only when ALL are supported by evidence:
 | Contact route | At least one public business contact channel (official social DM, published business email/phone/WhatsApp, or contact form) |
 | Current activity | Recent activity or current course offer/registration signal; record date checked |
 
-If any gate is unknown, classify as **Unverified — not counted**. If a gate fails, classify as **Excluded**. Public research may not prove platform absence; in that case ask the user to qualify it during discovery, but do not include that prospect in the 50 qualified batch. Never turn a likely lead into a qualified one to reach the target.
+If any gate is unknown, classify as **Unverified — not counted**. If a gate fails, classify as **Excluded**. Public research may not prove platform absence; in that case ask the user to qualify it during discovery, but do not include that prospect in the 100 qualified batch. Never turn a likely lead into a qualified one to reach the target.
 
 Evidence must be first-party wherever possible. Store each claim, exact URL, source type, date checked, what it proves, limitations, and confidence. A bio, follower count, generic academy name, hashtag, directory listing, or lack of a login link is not sufficient proof.
 
@@ -110,16 +110,16 @@ Known prior records that must remain suppressed from new outreach unless the use
 
 1. Confirm current ICP, exclusions and batch number. Determine the next batch number from existing batch folders/index; never overwrite an existing batch.
 2. Run the pre-run CRM audit and create the suppression set.
-3. Discover a large candidate pool from at least five accessible source families. Do not assume 50 candidates are enough; verification will disqualify some.
+3. Discover a large candidate pool from at least five accessible source families. Do not assume 100 candidates are enough; verification will disqualify some.
 4. For every candidate, capture first-party course evidence, online-delivery evidence, owner/size evidence, platform evidence, activity signal, public contact route, and exact URLs.
 5. Investigate platform use specifically: website navigation, course portal/login, app links, community links, FAQs, course checkout, public posts, and direct statements. If platform absence cannot be established credibly, do not qualify.
 6. Identify founder/decision-maker using first-party About pages, LinkedIn, interviews, event bios, or direct confirmation. Never guess identity from a page name.
 7. Deduplicate by all identifiers listed in section 5. Merge related pages belonging to one business/founder. One business/operator = one lead.
 8. Validate contact details are deliberately published for business contact. Do not infer email formats or expose private contact details.
 9. Apply the scoring system below, but the score never overrides a failed mandatory gate.
-10. Continue searching and qualifying until 50 new leads pass or available evidence is exhausted. Maintain query/source log, candidate counts, exclusions and unresolved gates.
+10. Continue searching and qualifying until 100 new leads pass or available evidence is exhausted. Maintain query/source log, candidate counts, exclusions and unresolved gates.
 11. Run the post-generation audit in section 11.
-12. Create a new batch folder and update the global index/CRM files in GitHub. Persist partial verified results if fewer than 50 pass; do not wait or fabricate.
+12. Create a new batch folder and update the global index/CRM files in GitHub. Persist partial verified results if fewer than 100 pass; do not wait or fabricate.
 13. Report the GitHub commit(s), file links, actual verified count, shortfall, source coverage, and the user's manual contact task.
 
 ## 7. Evidence scoring (100 points)
@@ -169,7 +169,7 @@ Use this structure (create missing files/folders on first run):
   batches/
     batch-001/
       README.md                     # batch summary and contact dashboard
-      leads.csv                     # 50 qualified records (or actual verified count)
+      leads.csv                     # 100 qualified records (or actual verified count)
       qualification-audit.md        # gate-by-gate evidence for each lead
       sources.md                    # source coverage and search log
       outreach-tracker.md           # manual outreach state per lead
@@ -181,7 +181,7 @@ Use this structure (create missing files/folders on first run):
 - Create the next sequential batch folder (batch-001, batch-002, ...). Never overwrite or replace previous batch data.
 - Global Lead IDs continue across batches; batch numbers and lead IDs are distinct.
 - Save all qualified lead details and citations in GitHub, not only in the chat response.
-- Save unverified candidates separately in research-queue.md. Do not mix them into leads.csv or the 50 count.
+- Save unverified candidates separately in research-queue.md. Do not mix them into leads.csv or the 100 count.
 - Add confirmed exclusions to excluded-leads.md with reason, evidence and date. Do not repeatedly rediscover or re-contact them.
 - Keep outreach-history.md append-only: add events; never erase or rewrite historical events.
 - Update the global README with batch link, totals, lead ID range, current outreach status, last run date and any shortfall.
@@ -243,7 +243,7 @@ If any lead fails one gate, move it to the unverified queue or excluded register
 
 Always return:
 1. Batch number and date.
-2. Number of new qualified leads saved (target 50) and shortfall if any.
+2. Number of new qualified leads saved (target 100) and shortfall if any.
 3. Lead ID range.
 4. Link to batch dashboard, leads CSV, qualification audit and source log.
 5. Top 10 to contact first, with one sourced reason and best public channel.
@@ -262,7 +262,7 @@ Use public business contact information only. Respect platform terms and applica
 Use these as methods, not as evidence of Algerian market size or guaranteed conversion:
 - Jeb Blount, Fanatical Prospecting: https://onlinelibrary.wiley.com/book/10.1002/9781119176305
 - Mike Weinberg, New Sales. Simplified.: https://www.oreilly.com/library/view/new-sales-simplified/9780814431771/
-- Predictable Prospecting: https://www.oreilly.com/library/view/predictable-prospecting-how/9781259835650/
+- Predictable Prospecting: https://www.oreilly.com/library/view/predictable-prospecting-how/97812598356100/
 - Josh Braun library: https://joshbraun.com/library/
 - Clay B2B lead generation guide: https://www.clay.com/guides/how-to-generate-b2b-leads
 - GrowthFlare training: https://growthflare.io/trainings
