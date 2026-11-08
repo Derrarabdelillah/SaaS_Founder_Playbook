@@ -426,3 +426,10 @@ BANX Engineering was moved out of the unverified queue after confirming that its
 
 
 
+
+
+### Taki Eddine Charny — @tk_store_dz — digital-products training
+- Evidence: Resolve Education lists his paid “Sell Digital Products” course at 9,700 DA (discounted from 19,700 DA), five hours, last updated 6 October 2026. Course covers product sourcing/creation, pricing, landing pages, advertising and international payment setup. Resolve describes him as founder of tk_store_dz and an online-store operator.
+- Source: https://resolveedu.academy/courses/tealm-tbi3-digital-products-fi-dz/ ; Instagram: https://www.instagram.com/tk_store_dz/
+- Unresolved: Whether he runs recurring cohorts or only sells a recorded course; whether he personally manages students; business size/owner-led training operation; public business contact; whether Resolve is the complete learner workflow or he uses another platform.
+- Next action: Verify whether there are live cohorts/community/support and identify the public business contact. Do not qualify based on a single recorded course listing alone.
