@@ -9,17 +9,17 @@
 
 ## Result
 
-Research pass screened **48 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **51 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 2 |
-| Unverified candidates retained for follow-up research | 18 |
-| Excluded candidates | 28 |
+| Unverified candidates retained for follow-up research | 20 |
+| Excluded candidates | 29 |
 | Qualified target | 100 |
 | Shortfall | 98 |
 
-L-001 and L-002 passed every mandatory gate. The eighteen unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
+L-001 and L-002 passed every mandatory gate. The twenty unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
 
 ## Qualified lead
 
@@ -89,7 +89,7 @@ A further search pass screened five additional distinct providers:
 - Score: 90/100; confidence: High for ICP fit, medium for exact current pricing/cohort terms.
 - Status: Not contacted.
 
-**Updated totals:** 2 qualified / 18 unverified / 28 excluded / 48 distinct businesses screened. Shortfall: 98.
+**Updated totals:** 2 qualified / 20 unverified / 29 excluded / 51 distinct businesses screened. Shortfall: 98.
 
 
 ## Additional research queue additions — 2026-11-08
@@ -108,3 +108,12 @@ All three remain unverified. Updated totals: 2 qualified / 17 unverified / 27 ex
 - **Mohammed Djebbour / SOIY GROUP:** excluded. Public profile describes founder-led training and a paid online TOT programme, but the group has a Whop learning/community page and promotes membership in UNITED ACADEMY. This fails the no-dedicated-platform gate.
 
 Updated batch totals: 2 qualified / 18 unverified / 28 excluded / 48 screened. Shortfall: 98.
+
+
+## Latest research additions — 2026-11-08
+
+- **Guessar Ines:** retained unverified. Online SketchUp course via Google Meet, eight sessions and recorded materials; price field appears as 70 DA placeholder, no public phone/email, owner scale and current cohort unresolved.
+- **Khawla:** retained unverified. Paid monthly programming classes for children via Zoom/Google Meet, 2,800–4,000 DA, public email; business model may be tutoring rather than structured courses, and current activity/platform workflow need verification.
+- **AI DZ Academy:** excluded. Its terms identify an Algerian auto-entrepreneur operator and a proprietary learning platform with paid courses and learner accounts.
+
+Updated totals: 2 qualified / 20 unverified / 29 excluded / 51 screened. Shortfall: 98.
