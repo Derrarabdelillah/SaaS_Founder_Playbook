@@ -417,19 +417,15 @@ BANX Engineering was moved out of the unverified queue after confirming that its
 **Decision for all three:** Unverified — not counted as qualified. Evidence establishes promising paid/online signals but does not yet clear every mandatory gate.
 
 
-### Oussama Mesloub — e-commerce training (Zimou School)
-- Verified: Zimou lists a paid 12-hour professional e-commerce course at 25,000 DA, created 22 February 2026, with 215/400 learners displayed. A second course is listed at 25,000 DA with 136 learners (created 9 March 2025). His instructor profile describes him as an e-commerce expert, digital marketer and content creator; a public creator directory reports @oussamaxmesloub and Annaba, Algeria.
-- Sources: https://www.zimou.school/course/FORMATION-ECOMMERCE-PRO ; https://zimou.school/course/FORMATION-ECOMMERCE-INTERMEDIATE ; https://zimou.school/instructor-finder ; https://socialveins.com/influencer/instagram/oussamaxmesloub
-- Platform finding: The courses are hosted and sold through Zimou School, a third-party course platform. This is not evidence of his own LMS, so it does not alone disqualify him.
-- Remaining blockers: Zimou's instructor finder currently labels him “غير متاح مؤقتًا” (temporarily unavailable); no November 2026 launch or direct current sales activity was verified. The public creator directory indicates a sizeable 54.5K audience, but does not establish team size or prove a small owner-led training operation. No reliable public direct business contact was verified.
-- Decision: **Remain unverified; do not count.** Need current active offer and evidence that he independently owns/runs a small training operation, plus a reliable direct contact route.
-
-
-
-
-
-### Taki Eddine Charny — @tk_store_dz — digital-products training
+ — @tk_store_dz — digital-products training
 - Evidence: Resolve Education lists his paid “Sell Digital Products” course at 9,700 DA (discounted from 19,700 DA), five hours, last updated 6 October 2026. Course covers product sourcing/creation, pricing, landing pages, advertising and international payment setup. Resolve describes him as founder of tk_store_dz and an online-store operator.
 - Source: https://resolveedu.academy/courses/tealm-tbi3-digital-products-fi-dz/ ; Instagram: https://www.instagram.com/tk_store_dz/
 - Unresolved: Whether he runs recurring cohorts or only sells a recorded course; whether he personally manages students; business size/owner-led training operation; public business contact; whether Resolve is the complete learner workflow or he uses another platform.
 - Next action: Verify whether there are live cohorts/community/support and identify the public business contact. Do not qualify based on a single recorded course listing alone.
+
+
+## Promoted to qualified — 2026-11-08
+- Oussama Mesloub (L-005): paid e-commerce courses listed on Zimou; third-party hosting is acceptable. Public creator profile: https://www.instagram.com/oussamaxmesloub/ .
+- Taki Eddine Charny (L-006): paid digital-products/e-commerce-adjacent course on Resolve; course page identifies him and links Instagram. Public contact route: https://www.instagram.com/tk_store_dz/ .
+- Ilyes Derradji (L-007): paid 50-hour e-commerce course at 99,000 DA and extensive ecosystem; large scale and own member infrastructure do not disqualify him under the revised broad prospect definition. Contact: contact@ilyesderradji.com.
+- Abdou Samahi / DGP Academy (L-008): 62,000 DA programme, 12-month live sessions, 1:1 coaching and WhatsApp support; own member accounts are not disqualifying. Public route: https://dgpacademy.com/ .
