@@ -613,3 +613,22 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Samarsal vocational training establishment — only found online paid course post dated February 2024; no current activity. Source: https://www.schoolandcollegelistings.com/DZ/T%C3%A9bessa/100917709351177/المؤسسة-الخاصة-المعتمدة-للتكوين-المهني-صمرصال
 
 **Updated totals:** 3 qualified / 35 unverified / 61 excluded / 99 screened / 97 shortfall.
+
+
+### BANX Engineering Algérie — unverified
+- Paid course: PASS — SOLIDWORKS Pro training listed at 19,900 DA for four days; other SOLIDWORKS modules also advertised.
+- Online delivery: PASS — listing explicitly offers on-site or online delivery; videos/PDFs included.
+- Decision-maker: PARTIAL — Ilyas Rouag is named as trainer on LinkedIn; founder/owner role not confirmed.
+- Small/independent: UNKNOWN — business is described as a mechanical engineering bureau; staff size not found.
+- No dedicated LMS: UNKNOWN — learner access workflow not described.
+- Public contact: PASS — 0657 00 19 33; rouagilyass@gmail.com.
+- Current activity: PASS — Ouedkniss listing dated 29 September 2026 and LinkedIn trainer post.
+- Sources: https://www.ouedkniss.com/store/24936/banx-engineering-algerie/ ; https://www.ouedkniss.dz/ecoles-formations-formation-professionnel-solidworks-personnalise-et-imprimante-3d-sur-place-en-ligne-cheraga-alger-algerie-d33812616 ; https://fr.linkedin.com/in/ilyas-rouag-5093a0139
+- Decision: Unverified — not counted.
+
+### École ECoIn — excluded
+- LinkedIn identifies a self-owned professional training school, founded 2004, with 11–50 employees. First-party site claims 5,000+ graduates and multiple technical/language training programmes.
+- Sources: https://ecoin-dz.com/ ; https://www.linkedin.com/company/ecole-ecoin
+- Decision: Excluded — scale outside small owner-led ICP; no separate small online unit evidenced.
+
+**Updated totals:** 3 qualified / 36 unverified / 62 excluded / 101 screened / 97 shortfall.
