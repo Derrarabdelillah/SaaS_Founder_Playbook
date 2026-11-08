@@ -1,7 +1,7 @@
 # Qualification Audit — Batch 001
 
 **Audit date:** 2026-11-08  
-**Result:** 1 qualified / 10 unverified / 22 excluded  
+**Result:** 1 qualified / 13 unverified / 22 excluded  
 **Rule:** Every mandatory gate must pass with source-backed evidence. Unknown is not a pass.
 
 ## Qualified lead
@@ -169,15 +169,54 @@
 
 ---
 
+### Centre Rayane
+
+- Algeria relevance: PASS — first-party registration form and Algerian contact details.
+- Own paid course: PASS — paid travel-agent/billetterie training advertised at 18,000 DA.
+- Online delivery: PASS — registration form offers online training, Zoom and course videos.
+- Small/independent owner-led operation: UNKNOWN — owner and operating scale not identified.
+- Decision-maker: UNKNOWN — no founder/operator name identified.
+- No dedicated LMS/course-community platform: UNKNOWN — Google Form and Zoom are described; the official website's learner-access workflow has not been inspected.
+- Public business contact: PASS — 0540 23 53 02 and 0793 57 66 42.
+- Current activity: UNKNOWN — latest public listings do not establish a current cohort date.
+- Sources: https://docs.google.com/forms/d/e/1FAIpQLSceePJH71eNt7ARx_TwGpaTB0jappq9XQcgSngoUOap2PfUCw/viewform and https://www.schoolandcollegelistings.com/DZ/Algiers/347908058745752/Centre-de-formation-Rayane---%D9%85%D8%B1%D9%83%D8%B2-%D8%B1%D9%8A%D8%A7%D9%86-%D9%84%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86
+- Decision: Unverified — not counted.
+
+### Diresk Energy
+
+- Algeria relevance: PASS — first-party site states Algeria is its primary market and uses DA pricing.
+- Own paid course: UNKNOWN — PVsyst/solar training is mentioned, but the public offer is mainly paid one-to-one consultation and technical guidance.
+- Online delivery: PASS — paid online sessions via Zoom/Google Meet and WhatsApp support.
+- Small/independent owner-led operation: UNKNOWN — site refers to a team of engineers; scale and owner not identified.
+- Decision-maker: UNKNOWN — no founder/owner identified in the inspected public page.
+- No dedicated LMS/course-community platform: UNKNOWN — no course portal is described, but the course model itself is unresolved.
+- Public business contact: PASS — booking form and public email ourradamira@gmail.com.
+- Current activity: PASS — current service and pricing pages are live.
+- Sources: https://www.direskenergy.com/ and https://static.b2bco.com/v/human-resources/
+- Decision: Unverified — not counted.
+
+### Boualem Larroum Coaching Institute (BLCI)
+
+- Algeria relevance: PASS — first-party site and Algerian contact.
+- Own paid course: PASS — 25,000 DA football video-analysis masterclass advertised.
+- Online delivery: PASS — three in-person days plus two days by Zoom.
+- Small/independent owner-led operation: UNKNOWN — founder identified, but scale and group structure not established.
+- Decision-maker: PASS — founder Boualem Larroum named.
+- No dedicated LMS/course-community platform: UNKNOWN — account creation and registration portal exist; whether they are used for learning delivery is unclear.
+- Public business contact: PASS — WhatsApp 0781 02 75 66.
+- Current activity: FAIL/UNKNOWN — published cohort was July/August 2026; no new cohort verified.
+- Sources: https://blci-platform.vercel.app/fr and https://blci-platform.vercel.app/fr/faq
+- Decision: Unverified — not counted. Reconsider only if a current cohort is announced and platform use is clarified.
+
 ## Excluded candidates screened
 
 See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register and evidence. Twenty-two businesses/brands were excluded from the batch because they already use dedicated platforms, are platforms themselves, are too large/enterprise-oriented, are not online course sellers, or fail another mandatory ICP criterion.
 
 ## Batch audit summary
 
-- Distinct businesses/brands screened after merging repeated listings: 33
+- Distinct businesses/brands screened after merging repeated listings: 36
 - Qualified leads: 1
-- Unverified candidates: 10
+- Unverified candidates: 13
 - Excluded candidates: 22
 - Duplicate listings merged: repeated CorePath Academy, ZN Digital Coaching and other multi-page results
 - Lead IDs assigned: L-001
