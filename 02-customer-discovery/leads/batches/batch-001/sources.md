@@ -111,3 +111,12 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - Searches covered Google-indexed LinkedIn, Ouedkniss, first-party websites, AlgerieAnnonces and Telegram. Direct Instagram/Facebook/Meta Ad Library inspection remains unavailable/incomplete.
 
 **Updated accounting:** 46 distinct businesses screened; 2 qualified; 17 unverified; 27 excluded; 98 shortfall.
+
+
+## Additional research — 2026-11-08
+
+- **Sb Academy / Sb Graphic:** Ouedkniss advertises a two-month online Illustrator/Photoshop course at 5,000 DA, weekly support and WhatsApp follow-up; public phone/email found. Cohort start date is April 2026, so current activity, owner identity/scale and full platform workflow remain unresolved. Added to unverified queue. Source: https://www.ouedkniss.com/publicite-communication-%D8%AF%D9%88%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D9%83%D9%8A-%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-alger-centre-algerie-d55157512?lang=fr
+- **Mohammed Djebbour / SOIY GROUP:** public page advertises paid online training and lists public WhatsApp numbers; however, the SOIY GROUP Whop page is a dedicated learning/community platform and the trainer promotes UNITED ACADEMY membership. Excluded. Sources: https://whop.com/coach-mohamed-djebbour/ ; https://www.localgymsandfitness.com/DZ/Tlemcen/100717838444361/Mohammed-Djebbour--International-Trainer-%26-Business-Expert
+- Additional current search results reviewed: Afri@MEL offers free training (not paid); TeamElGhazi advertises a practice platform and student login and is not Algeria-based; IPHEF operates its own platform; CVBooster course requires access to an educational platform; these were not qualified.
+
+**Updated accounting:** 48 distinct businesses screened; 2 qualified; 18 unverified; 28 excluded; shortfall 98.
