@@ -224,3 +224,12 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **NEO VISION:** official website lists three paid 100% online programmes: graphic design (8,000 DA), video editing (10,000 DA), WordPress (12,000 DA), 7–9 guided sessions, projects, downloadable guides/resources and feedback. Contact page explicitly describes WhatsApp/form registration, private BaridiMob transfer, receipt sent through WhatsApp and course materials sent before first session; no LMS/member portal described. Public WhatsApp 0564 12 73 64 and email Neovisiondz@gmail.com. Owner/instructor identity and team size not found; added to unverified queue. Sources: https://neovisiondz.com/ ; https://neovisiondz.com/courses ; https://neovisiondz.com/contact
 
 **Updated accounting:** 90 distinct businesses screened; 2 qualified; 30 unverified; 58 excluded; shortfall 98.
+
+
+## Further classified-listing research — 2026-11-08
+
+- **The English Circle:** Ouedkniss ad advertises paid A1–B2, IELTS and conversation programmes at 6,500–8,000 DA per level, 48 live hours over six weeks, Google Meet and groups capped at six. Public seller name Mohamed Elhadi Aidoud and email theenglishcircle.dz@gmail.com. Link-in-bio describes it as an online platform; LMS status and current cohort need verification. Added to unverified queue. Sources: https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408 ; https://lnk.bio/The_English_circle
+- **Fibladi programming ads:** checked duplicate results for BobTyphon, Khawla, Rahim Bradai and HR Management; kept existing seller records, no duplicate leads.
+- **Free online drying/dehydration training:** Ouedkniss ad by H. Bouziane states training is free and revenue is from equipment/project sales; excluded from paid-course ICP. Source: https://www.ouedkniss.com/%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A-%D9%88-%D8%AA%D9%85%D9%88%D9%8A%D9%86-secheur-deshydrateur-de-fruits-legumes-viandes-poisson-plantes-%D9%85%D8%B9%D8%B3%D9%83%D8%B1-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d46789970?lang=fr
+
+**Updated accounting:** 91 distinct businesses screened; 2 qualified; 31 unverified; 58 excluded; shortfall 98.
