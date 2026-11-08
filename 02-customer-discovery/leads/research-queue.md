@@ -425,3 +425,12 @@ BANX Engineering was moved out of the unverified queue after confirming that its
 - Unresolved: No reliable public business phone/email or owner-operated business/team-size evidence; course page is current-ish but no fresh November 2026 cohort or recent launch verified; confirm whether the course is still actively sold, whether Zimou handles student access and payment administration, and whether Oussama is a small independent trainer rather than a platform operator.
 - Next action: Verify current sales/activity and identify the actual business decision-maker through the trainer's public social profiles before qualification.
 - Status: Unverified — not counted.
+
+
+### CirrusSign Academy — Digital Marketing & E-Commerce
+- Evidence: First-party course page lists a paid 34-hour, three-month Digital Marketing & E-Commerce programme at 26,900 DA, for cohorts of 8–15 learners. Curriculum includes store creation, Meta Ads, legal setup and delivery operations.
+- Source: https://academy.cirrussign.com/digital-marketing-and-ecommerce/
+- Public contact: 0699 438 478; Facebook, LinkedIn and Instagram links are on the first-party page.
+- Unresolved: Page does not establish whether delivery is online or in-person; founder/decision-maker and actual team size are not identified; no current cohort start date or exact learner-management workflow is described; the academy appears to offer several other technical courses, so confirm whether it is a small independent operator.
+- Next action: Inspect the linked social pages and contact page for current cohort delivery format, owner identity, and student administration workflow.
+- Status: Unverified — not counted.
