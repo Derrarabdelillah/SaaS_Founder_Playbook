@@ -9,13 +9,13 @@
 
 ## Result
 
-Research pass screened **72 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **75 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 2 |
-| Unverified candidates retained for follow-up research | 28 |
-| Excluded candidates | 42 |
+| Unverified candidates retained for follow-up research | 29 |
+| Excluded candidates | 44 |
 | Qualified target | 100 |
 | Shortfall | 98 |
 
@@ -89,7 +89,7 @@ A further search pass screened five additional distinct providers:
 - Score: 90/100; confidence: High for ICP fit, medium for exact current pricing/cohort terms.
 - Status: Not contacted.
 
-**Updated totals:** 2 qualified / 28 unverified / 42 excluded / 72 distinct businesses screened. Shortfall: 98.
+**Updated totals:** 2 qualified / 29 unverified / 44 excluded / 75 distinct businesses screened. Shortfall: 98.
 
 
 ## Additional research queue additions — 2026-11-08
@@ -174,3 +174,12 @@ Updated totals: 2 qualified / 27 unverified / 40 excluded / 69 screened. Shortfa
 - **RJ Events / InvestCare:** excluded. The page is for an event organiser promoting a guest-instructor medical masterclass, not its own independent course business.
 
 Updated totals: 2 qualified / 28 unverified / 42 excluded / 72 screened. Shortfall: 98.
+
+
+## Latest academy screening — 2026-11-08
+
+- **Al Academy:** retained unverified. Offers language courses and BEM/BAC preparation online via Zoom/Google Meet; public phone numbers found. Need to verify paid course model, owner, scale and platform workflow.
+- **INES Prod:** excluded; current October 2026 offers found are in-person only, with no current paid online course evidence.
+- **Compass Training Center:** excluded; current 2026 offers are in-person only, with no online course delivery evidenced.
+
+Updated totals: 2 qualified / 29 unverified / 44 excluded / 75 screened. Shortfall: 98.
