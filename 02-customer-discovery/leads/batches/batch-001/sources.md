@@ -159,3 +159,14 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Beinx Paie listing:** HR Management brand retained as one seller; no duplicate from the broader Ouedkniss keyword result.
 
 **Updated accounting:** 60 distinct businesses screened; 2 qualified; 24 unverified; 34 excluded; shortfall 98.
+
+
+## First-party academy websites — 2026-11-08
+
+- **Digital Campus Dz:** first-party website lists paid-looking structured courses (Python, web development, SQL, cybersecurity, C, marketing), Google Meet live delivery, recordings, Telegram community and replay access in a personal space. No prices, founder name or exact access platform found. Added to unverified queue. Sources: https://www.digitalcampus-dz.com/ ; https://www.digitalcampus-dz.com/formations ; https://www.digitalcampus-dz.com/comment-ca-marche
+- **Syllabus Learning Center:** first-party course page describes 100% online adult English with subscription periods; LinkedIn lists 2–10 employees and recent activity. Price fields are placeholders and learner platform status unclear. Added to unverified queue. Sources: https://syllabuslearning.com/apprendre-langlais/ ; https://online.syllabuslearning.com/ ; https://www.linkedin.com/company/syllabus-learning-center
+- **TEFLers Academy:** first-party site advertises 120-hour self-paced online TEFL/TESOL course; founder Mohamed Amine Alliche named, public phone/email. LMS and scale not verified. Added to unverified queue. Sources: https://teflersacademy.com/ ; https://teflersacademy.com/about_the_founder__director
+- **Engline Academy:** LinkedIn lists 11–50 employees, 100+ students and 30+ teachers; official site has account-based course/video features. Excluded. Sources: https://www.linkedin.com/company/engline ; https://www.englineacademy.com/en/privacy-policy
+- **Digital Campus Dz phone number:** displayed as an incomplete placeholder (+213 XX XX XX XX); not recorded as a usable contact.
+
+**Updated accounting:** 64 distinct businesses screened; 2 qualified; 27 unverified; 35 excluded; shortfall 98.
