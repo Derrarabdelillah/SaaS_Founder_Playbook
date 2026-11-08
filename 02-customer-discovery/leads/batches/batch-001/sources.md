@@ -1,13 +1,13 @@
 # Sources & Search Log — Batch 001
 
-**Research date:** 2026-11-08  
+**Research date:** 2026 11 08  
 **Geography:** Algeria  
 **Target:** 100 new fully qualified prospects  
 **Outcome:** 1 qualified; 10 unverified; 20 excluded; shortfall 99
 
 ## Source coverage
 
-| Source family | Accessed? | Queries / pages inspected | Candidates discovered | Qualified | Limitations |
+  Source family   Accessed?   Queries / pages inspected | Candidates discovered | Qualified | Limitations |
 |---|---|---|---:|---:|---|
 | Instagram | Search-index queries attempted; profiles not directly inspected | Arabic/French/English queries for Algerian online course sellers, CCP/BaridiMob, WhatsApp and paid training | Discovery signals only | 0 | Direct profile access/indexing insufficient; do not claim a full Instagram audit |
 | Facebook | Search-index queries attempted; pages not directly inspected | Public-page and post queries for formation en ligne, Telegram, WhatsApp, CCP and BaridiMob | Discovery signals only | 0 | Direct page access/indexing insufficient |
