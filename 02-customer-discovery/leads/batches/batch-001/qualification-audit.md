@@ -351,3 +351,22 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Decision: Excluded — dedicated learning platform.
 
 **Updated totals:** 2 qualified / 20 unverified / 29 excluded / 51 screened / 98 shortfall.
+
+
+### Teach Me — unverified
+- Paid course: PASS — AutoCAD civil-engineering course advertised at 15,000 DA; another Robot Structural Analysis offer exists.
+- Online delivery: PASS — Google Meet; five 2-hour sessions; DWG files and exercises.
+- Decision-maker: UNKNOWN — only seller brand “Teach Me” identified.
+- Small/independent operation: UNKNOWN.
+- No dedicated LMS: UNKNOWN — Google Meet is named, but complete learner access workflow not confirmed.
+- Public contact: PARTIAL — Ouedkniss seller messaging only.
+- Current activity: UNKNOWN — AutoCAD ad dated June 2026; Robot ad December 2025.
+- Sources: https://www.ouedkniss.com/schools-training-formation-autocad-pour-ingenieurs-en-genie-civil-el-eulma-setif-algeria-d50488552?lang=en ; https://www.ouedkniss.com/ecoles-formations-formation-robot-structural-analysis-selon-le-rpa-2024-el-eulma-setif-algerie-d52843640
+- Decision: Unverified — not counted.
+
+### Santé Neutre — excluded
+- Public pages describe a training institution with multiple programmes, e-learning and in-person components, more than 1,000 trained practitioners and 50+ learner exchange group.
+- Sources: https://www.schoolandcollegelistings.com/DZ/Oran/340742986658611/Sant%C3%A9-Neutre---École-supérieure-de-naturopathie ; https://www.santeneutre.com/
+- Decision: Excluded — not a small owner-led operation under the current ICP.
+
+**Updated totals:** 2 qualified / 22 unverified / 30 excluded / 53 screened / 98 shortfall.
