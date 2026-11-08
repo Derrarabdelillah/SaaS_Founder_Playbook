@@ -14,7 +14,7 @@ Research pass screened **57 distinct businesses/brands** after merging repeated 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 2 |
-| Unverified candidates retained for follow-up research | 23 |
+| Unverified candidates retained for follow-up research | 22 |
 | Excluded candidates | 33 |
 | Qualified target | 100 |
 | Shortfall | 98 |
@@ -89,7 +89,7 @@ A further search pass screened five additional distinct providers:
 - Score: 90/100; confidence: High for ICP fit, medium for exact current pricing/cohort terms.
 - Status: Not contacted.
 
-**Updated totals:** 2 qualified / 23 unverified / 32 excluded / 57 distinct businesses screened. Shortfall: 98.
+**Updated totals:** 2 qualified / 22 unverified / 33 excluded / 57 distinct businesses screened. Shortfall: 98.
 
 
 ## Additional research queue additions — 2026-11-08
