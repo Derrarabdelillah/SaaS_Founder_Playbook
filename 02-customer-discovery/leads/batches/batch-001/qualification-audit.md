@@ -537,3 +537,17 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Decision: Unverified — not counted because owner/trainer identity and small operating scale remain unknown.
 
 **Updated totals:** 2 qualified / 30 unverified / 58 excluded / 90 screened / 98 shortfall.
+
+
+### The English Circle — unverified
+- Paid course: PASS — A1–B2 English levels, IELTS and conversation club priced 6,500–8,000 DA per level.
+- Online delivery: PASS — 48 live hours per level over six weeks, via Google Meet; maximum six learners per group.
+- Decision-maker: PARTIAL — Ouedkniss listing names Mohamed Elhadi Aidoud as seller; owner/founder role not verified.
+- Small/independent operation: PARTIAL — small groups of six, but staff/team size not established.
+- No dedicated LMS: UNKNOWN — Lnk.bio description calls The English Circle an “online platform for English learners”; whether this is a dedicated learning platform or simply live Google Meet courses is unresolved.
+- Public contact: PASS — theenglishcircle.dz@gmail.com and Ouedkniss seller messaging.
+- Current activity: UNKNOWN — latest specific paid offer dated 25 April 2026; no current November cohort verified.
+- Sources: https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408 ; https://lnk.bio/The_English_circle
+- Decision: Unverified — not counted.
+
+**Updated totals:** 2 qualified / 31 unverified / 58 excluded / 91 screened / 98 shortfall.
