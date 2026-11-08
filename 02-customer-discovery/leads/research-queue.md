@@ -258,3 +258,26 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Public contacts: alemayahanane@gmail.com; +213 541 41 92 55.
 - Unresolved: The site describes live Google Meet delivery and downloadable materials but does not explicitly confirm that no separate learner portal is used. Confirm complete post-payment access workflow and current course dates.
 - Next action: Verify whether Google Meet, downloadable materials and direct contact are the complete learner workflow, with no LMS/course community.
+
+
+### NextStep Academy
+- Evidence: First-party site advertises paid online courses in Full-Stack Development (45,000 DA), Python (20,000 DA), Digital Marketing (15,000 DA), Video Editing (18,000 DA) and Graphic Design (15,000 DA), delivered 100% online via Google Meet.
+- Sources: https://nextstep-academy.space/ ; https://nextstep-academy.space/pages/full-stack ; https://nextstep-academy.space/pages/python ; https://nextstep-academy.space/pages/digital-marketing ; https://nextstep-academy.space/pages/contact-us
+- Public contacts: WhatsApp 0774 12 94 01; nextstepp.academy@gmail.com.
+- Unresolved: Owner/founder and operating scale not disclosed; site has conflicting FAQ text referring to in-person classes at Café Chergui despite course pages saying 100% online; no dedicated learner-platform status explicitly confirmed.
+- Next action: Identify owner and confirm actual delivery mode and post-payment learner access workflow.
+
+### AZ.ENGLISH Academy
+- Evidence: Ouedkniss listing advertises paid online English lessons via Google Meet: 600 DA for children, 750 DA for general English, 600 DA conversation and 900 DA IELTS/TOEFL preparation; seller claims 4 years' experience and 100+ learners.
+- Source: https://www.ouedkniss.com/ecoles-formations-cours-danglais-en-ligne-enseignant-international-tefol-certified-ielts-band-80-bir-el-djir-oran-algerie-d57466938
+- Public contact: Ouedkniss seller messaging; phone/email fields were not populated. Website name azenglish.academy is mentioned in the ad but no verified active URL was located.
+- Unresolved: Trainer identity, owner-led scale, active offer and no-LMS workflow.
+- Next action: Verify identity, direct business contact, current schedule and exact access tools through the seller profile.
+
+### Algeria English Academy
+- Evidence: First-party site advertises live online English lessons (not recorded), flexible scheduling and learners in eight countries.
+- Source: https://algeriaenglishacademy.com/
+- Public contacts: +213 797 380 940; +213 795 642 798.
+- Unresolved: Course pricing/payment, named founder/decision-maker, operating scale, delivery tool and no-LMS status.
+- Next action: Identify owner and verify paid programme, platform workflow and small-team status.
+
