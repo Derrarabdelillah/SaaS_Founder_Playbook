@@ -388,4 +388,4 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Cible Vision — online training via dedicated platform: https://www.schoolandcollegelistings.com/DZ/Algiers/108279584122702/Centre-de-Formation-Cible-Vision
 - DTRAIN Consulting — industrial engineering/consulting provider with training as one service line and an established team/projects footprint: https://dtrain-consulting.dz/
 
-**Updated totals:** 2 qualified / 23 unverified / 32 excluded / 57 screened / 98 shortfall.
+**Updated totals:** 2 qualified / 22 unverified / 33 excluded / 57 screened / 98 shortfall.
