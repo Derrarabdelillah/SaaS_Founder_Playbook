@@ -403,3 +403,16 @@ Qualification policy updated: third-party hosting, recorded courses, existing ow
 - L-018 Mohammed Benchaa / Somu Raqami: paid Social Media Marketing Strategies online course; Algeria buyers pay 5,000 DZD via BaridiMob and receive access code; founder profile: https://mohammedbenchaa.com/en/course/ ; https://somuraqami.dz/en/
 
 All checked on 2026-11-08. Learner counts are platform-displayed and not independently verified as paying customers. For L-015–L-018, segment relevance is adjacent to e-commerce, not a pure e-commerce course.
+
+
+## L-019–L-024 — 2026-11-08
+- L-019 MMG: e-commerce programme 48,000 DA, 28 days, recorded online lessons, Telegram groups, expert calls, weekly lives, one-year access; contact details +213 556 05 94 63 and contact@mmgmena.com: https://mmgmena.com/fr/programs/e-commerce/ ; https://mmgmena.com/fr/contact ; https://mmgmena.com/en/
+- L-020 GOMYCODE Algeria: e-commerce course 45,000 DZD, 12 weeks, four hours/week, online or in-person, online platform and recorded lessons; +213 541 75 44 33: https://gomycode.com/dz/fr/courses/e-commerce-course-build-your-online-store/ ; https://gomycode.com/dz/fr/
+- L-021 Spira Hub: Marketing Digital programme 52,000 DA intensive masterclass, 72,000 DA one-month format or 130,000 DA bootcamp; online or in-person; contact@spirahub.tech / +213 563 05 80 00: https://spirahub.tech/programs/marketing-digital ; https://spirahub.tech/
+- L-022 OXYCLUB: Shopify guide 2,500 DA, 65-page digital e-book, self-paced and online order; contact oxyclubdz@proton.me / +213 771 16 07 29: https://oxy-club.com/formations/creation-dune-boutique-shopify-de-a-a-z-guide-pratique-6ab96b16eab0e ; https://oxy-club.com/contact
+- L-023 NextStep Academy: Digital Marketing & Media Buying 15,000 DA, 20 hours/10 days, 100% online Google Meet; nextstepp.academy@gmail.com / +213 774 12 94 01: https://nextstep-academy.space/pages/digital-marketing ; https://nextstep-academy.space/pages/contact-us
+- L-024 Learning Academy / Learning Solution Academy: Become Trainer 4.0 course 22,000 DA, four days, Google Meet/Zoom, one-year platform access; lsacademy.team@gmail.com / +213 676 934 318: https://dz.linkedin.com/in/learning-academy-680ab9375
+
+Screened but not counted: MediaSmart Academy (online mode/price not confirmed), IEMA (mode/price not published), Digital Institute of Algiers, Foulchem Academy, Skript Technology and E-COMM Academy (remote mode not verified), EVACT Algérie (in-person only). Sources: https://mediasmart.dz/MSA/subscription.php?c=2 ; https://www.iema.dz/ecommerce-details.php ; https://institute-digital.com/ ; https://foulchemacademy.com/formations.php/?formation=ecommerce&lang=fr ; https://www.skripttechnology.com/formation/e-commerce ; https://evact.net/fr/formation/formation-ecommerce-algerie ; https://www.fashyas.com/DZ/Algiers/100408575739084/Formation-E-commerce
+
+All checked 2026-11-08. First-party claims and platform counts are not independently audited. Adjacent marketing and course-creator prospects are clearly labelled; no pain or willingness to pay for SaaS is validated.
