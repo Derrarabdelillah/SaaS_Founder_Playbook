@@ -632,3 +632,39 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Decision: Excluded — scale outside small owner-led ICP; no separate small online unit evidenced.
 
 **Updated totals:** 3 qualified / 36 unverified / 62 excluded / 101 screened / 97 shortfall.
+
+
+### Ilhem Bounoua — unverified
+- Paid course: PASS — Ouedkniss lists a 22,000 DA WordPress course.
+- Online delivery: PARTIAL — listing title says online; specific tool not stated.
+- Decision-maker: PARTIAL — seller name Ilhem Bounoua; ownership role unverified.
+- Small/independent: UNKNOWN.
+- No dedicated LMS: UNKNOWN.
+- Public contact: PARTIAL — Ouedkniss messaging only.
+- Current activity: PARTIAL — listing dated July/August 2026; next cohort not stated.
+- Source: https://www.ouedkniss.com/schools-training-formation-wordpress-en-ligne-gue-de-constantine-alger-algeria-d47844205?lang=en
+- Decision: Unverified — not counted.
+
+### Khaled Seghirate — unverified
+- Paid courses: PASS historically — Nuke 18,000 DA; ZBrush 20,000 DA.
+- Online delivery: PASS — Zoom/Discord; one month, 8 sessions, 3 hours/session, exercises/homework/corrections.
+- Decision-maker: PASS as trainer; business ownership not verified.
+- Small/independent: UNKNOWN.
+- No dedicated LMS: UNKNOWN — Zoom/Discord named; full workflow not explicit.
+- Public contact: PASS — 0794 72 93 32; k.seghirate@gmail.com.
+- Current activity: UNKNOWN — listings dated December 2025.
+- Sources: https://www.ouedkniss.com/ecoles-formations-formation-en-ligne-compositing-avec-nuke-alger-centre-algerie-d53072996 ; https://www.ouedkniss.com/schools-training-formation-en-ligne-zbrush-3d-alger-centre-algeria-d53077802
+- Decision: Unverified — not counted.
+
+### Abdou Amine / abdou_amine — unverified
+- Paid course: PASS — 15,000 DA Power BI course, six days.
+- Online delivery: PASS — online or in-person; individual or group.
+- Decision-maker: PARTIAL — seller alias only; real identity not confirmed.
+- Small/independent: UNKNOWN.
+- No dedicated LMS: UNKNOWN.
+- Public contact: PASS — 0557 98 03 91; 0542 19 20 43.
+- Current activity: UNKNOWN — ad dated 3 July 2026.
+- Source: https://www.ouedkniss.com/ecoles-formations-formation-power-bi-business-intelligence-ouled-fayet-alger-algerie-d53202266?lang=fr
+- Decision: Unverified — not counted.
+
+**Updated totals:** 3 qualified / 39 unverified / 62 excluded / 104 screened / 97 shortfall.
