@@ -84,8 +84,8 @@ After every batch:
 
 ## Related files
 
-- [ICP definition](../../../01-icp/definition.md)
-- [Evidence quality rules](../../../14-evidence/quality-rules.md)
+- [ICP definition](../../01-icp/definition.md)
+- [Evidence quality rules](../../14-evidence/quality-rules.md)
 - [Excluded leads](./excluded-leads.md)
 - [Research queue](./research-queue.md)
 - [Outreach history](./outreach-history.md)
