@@ -488,3 +488,21 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - RJ Events / InvestCare — event organiser promoting a third-party medical masterclass, not an independent course seller. Source: https://www.schoolandcollegelistings.com/DZ/S%C3%A9tif/108888001759037/RJ-Events
 
 **Updated totals:** 2 qualified / 28 unverified / 42 excluded / 72 screened / 98 shortfall.
+
+
+### Al Academy — unverified
+- Paid course: UNKNOWN — language and BEM/BAC programmes are advertised, but current online prices/payment not published.
+- Online delivery: PASS — page explicitly offers online classes via Zoom and Google Meet.
+- Decision-maker: UNKNOWN — no founder/owner named.
+- Small/independent: UNKNOWN — academy scale not established.
+- No dedicated LMS: UNKNOWN — Zoom/Google Meet named, but full learner workflow not stated.
+- Public contact: PASS — 0654 23 77 32; 0780 07 03 32.
+- Current activity: PASS — current academic-year programmes and online classes advertised.
+- Source: https://www.schoolandcollegelistings.com/DZ/Tizi-Ouzou/1106773189178019/Al-Academy
+- Decision: Unverified — not counted.
+
+### New exclusions
+- INES Prod — current 2026 courses are in-person; no current paid online offer. Source: https://www.schoolandcollegelistings.com/DZ/Beja%C3%AFa/193210684540093/INES-Prod
+- Compass Training Center — current 2026 courses are in-person; no online offer evidenced. Source: https://www.schoolandcollegelistings.com/DZ/Beja%C3%AFa/1757476041225460/Compass-Training-Center
+
+**Updated totals:** 2 qualified / 29 unverified / 44 excluded / 75 screened / 98 shortfall.
