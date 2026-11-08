@@ -170,3 +170,14 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Digital Campus Dz phone number:** displayed as an incomplete placeholder (+213 XX XX XX XX); not recorded as a usable contact.
 
 **Updated accounting:** 64 distinct businesses screened; 2 qualified; 27 unverified; 35 excluded; shortfall 98.
+
+
+## Platform discovery exclusions — 2026-11-08
+
+- **BrainerX:** founder Dahou Meziane identified; 11–50 employees; own mobile app and course catalogue. Excluded. Sources: https://www.wearetech.africa/fr/fils/tech-stars/l-algerien-dahou-meziane-forme-a-la-programmation-au-marketing-numerique-au-design-et-a-l-entrepreneuriat ; https://dz.linkedin.com/company/brainerx
+- **EFC Algérie:** first-party course catalogue has login/register, user account, paid course filters and platform access; FAQ describes self-paced course content and assessments in the platform. Excluded. Sources: https://efc-dz.com/courses/ ; https://medav.net/fr/agreement/faq
+- **SmartnSkilled Algérie:** online learning provider with self-paced video-based professional courses; excluded as platform/provider. Source: https://www.smartnskilled.com/
+- **Groupe Mouhassabati Online:** 2–10 employees but delivers 150+ programmes through a dedicated e-learning platform with Studi Digital Education; excluded. Source: https://dz.linkedin.com/company/groupemouhassabati-online
+- **AcademiaTidz:** first-party FAQ describes an online teacher/course platform and learner account access; excluded as platform rather than ICP customer. Source: https://academiatidz.com/pages/faq
+
+**Updated accounting:** 69 distinct businesses screened; 2 qualified; 27 unverified; 40 excluded; shortfall 98.
