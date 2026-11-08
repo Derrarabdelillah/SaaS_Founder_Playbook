@@ -1,7 +1,7 @@
 # Qualification Audit — Batch 001
 
 **Audit date:** 2026-11-08  
-**Result:** 4 qualified / 42 unverified / 67 excluded  
+**Result:** 4 qualified / 40 unverified / 69 excluded  
 **Rule:** Every mandatory gate must pass with source-backed evidence. Unknown is not a pass.
 
 ## Qualified lead
@@ -725,7 +725,7 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Sources: https://www.megabizdir.com/DZ/Algiers/110870535390555/Haqo-business ; https://haqobusiness.online/
 - Decision: Unverified — not counted.
 
-**Latest reconciliation:** 4 qualified / 41 unverified / 68 excluded / 113 screened / 97 shortfall.
+**Latest reconciliation:** 4 qualified / 40 unverified / 69 excluded / 113 screened / 97 shortfall.
 
 
 ### Linguamaster — unverified
@@ -830,3 +830,10 @@ Three distinct candidates were added to the unverified queue:
 **Decision:** All three remain unverified and are not counted as qualified.
 
 **Working reconciliation after this pass:** 4 qualified / 45 unverified / 67 excluded / 116 screened / 96 remaining to the qualified-lead target. This uses the audit's 42-unverified baseline and adds three candidates; earlier summary sections contain a one-record discrepancy and should be normalized.
+
+
+### New exclusions — 2026-11-08
+- **BANX Engineering Algérie:** mechanical design/engineering bureau with SOLIDWORKS training as a service line, not a separate small training academy. Sources: https://www.ouedkniss.com/store/24936/banx-engineering-algerie/ ; https://fr.linkedin.com/in/ilyas-rouag-5093a0139
+- **HELLO English Center — HEC:** LinkedIn company page lists 51–200 employees; outside small owner-led ICP. Sources: https://dz.linkedin.com/company/helloenglishcenterdz ; https://helloenglishcenter.com/
+
+**Latest reconciliation:** 4 qualified / 40 unverified / 69 excluded / 113 screened / 96 shortfall.
