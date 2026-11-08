@@ -137,3 +137,14 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Santé Neutre:** public directory and first-party references describe a multi-programme institution with e-learning, in-person stages, 1,000+ cumulative practitioners and a 50+ learner group. Excluded because it is outside the small owner-led ICP. Sources: https://www.schoolandcollegelistings.com/DZ/Oran/340742986658611/Sant%C3%A9-Neutre---École-supérieure-de-naturopathie ; https://www.santeneutre.com/
 
 **Updated accounting:** 53 distinct businesses screened; 2 qualified; 22 unverified; 30 excluded; shortfall 98.
+
+
+## Additional source checks — 2026-11-08
+
+- **Dynamic Partners / Dynamic Education:** LinkedIn company page shows 2–10 employees, founded 2021, current online treasury/invoicing training with PDFs and public contact; historical paid Spanish/professional courses at 5,000 DA/month and 8,500–9,500 DA. Owner, separate training-business status and LMS absence unresolved. Added to unverified queue. Sources: https://www.linkedin.com/company/dynamic-partners ; https://www.schoolandcollegelistings.com/DZ/Algiers/110609704917752/Dynamic-Education
+- **Learn More:** first-party site identifies founder Dr Bourbia Moncef and states a dedicated platform for self-paced modules, recordings and forums. Excluded. Source: https://learnmoredz.com/
+- **Cible Vision:** online training advertised through a dedicated platform. Excluded. Source: https://www.schoolandcollegelistings.com/DZ/Algiers/108279584122702/Centre-de-Formation-Cible-Vision
+- **DTRAIN Consulting:** first-party site describes industrial engineering/consulting and technical training as one service line; 100+ projects and team of engineers. Excluded from the small independent trainer/academy ICP. Source: https://dtrain-consulting.dz/
+- **BobTyphon:** Fibladi and Ouedkniss both show small-group online IT/data courses, but no phone/email was published and owner identity remains a pseudonymous seller. Existing unverified record retained; no duplicate added. Sources: https://shop.fibladi.com/fr/professionnels-au-service-des-particuliers/autres-services-et-specialistes-algerie.htm?q=formation+programmation+informatique ; https://www.ouedkniss.com/ecoles-formations-en-ligne-informatique-data-alger-centre-algerie-d53325197
+
+**Updated accounting:** 57 distinct businesses screened; 2 qualified; 23 unverified; 32 excluded; shortfall 98.
