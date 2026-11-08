@@ -129,3 +129,11 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **AI DZ Academy:** official terms confirm an Algerian auto-entrepreneur operator, paid courses, and its own account-based learning platform. Excluded. Source: https://aidzacademy.org/conditions-generales.html
 
 **Updated accounting:** 51 distinct businesses screened; 2 qualified; 20 unverified; 29 excluded; shortfall 98.
+
+
+## Further discovery — 2026-11-08
+
+- **Teach Me:** Ouedkniss lists paid AutoCAD civil-engineering training at 15,000 DA, 10 hours/5 sessions, delivered via Google Meet, with DWG files and exercises; another Robot Structural Analysis online one-to-one offer is listed. Seller identity/contact, owner-led scale, current activity and platform status remain unknown. Added to unverified queue. Sources: https://www.ouedkniss.com/schools-training-formation-autocad-pour-ingenieurs-en-genie-civil-el-eulma-setif-algeria-d50488552?lang=en ; https://www.ouedkniss.com/ecoles-formations-formation-robot-structural-analysis-selon-le-rpa-2024-el-eulma-setif-algerie-d52843640
+- **Santé Neutre:** public directory and first-party references describe a multi-programme institution with e-learning, in-person stages, 1,000+ cumulative practitioners and a 50+ learner group. Excluded because it is outside the small owner-led ICP. Sources: https://www.schoolandcollegelistings.com/DZ/Oran/340742986658611/Sant%C3%A9-Neutre---École-supérieure-de-naturopathie ; https://www.santeneutre.com/
+
+**Updated accounting:** 53 distinct businesses screened; 2 qualified; 22 unverified; 30 excluded; shortfall 98.
