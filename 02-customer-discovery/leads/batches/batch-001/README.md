@@ -2,26 +2,34 @@
 
 **Status:** Research pass completed; target not met  
 **Target:** 100 new, fully qualified leads  
-**Qualified leads saved:** 0  
-**Shortfall:** 100  
-**Lead ID range:** None — no candidate passed every mandatory gate  
+**Qualified leads saved:** 1  
+**Shortfall:** 99  
+**Lead ID range:** L-001  
 **Run date:** 2026-11-08
 
 ## Result
 
-A public-source research pass screened 24 distinct businesses/brands after merging repeated listings for the same operator.
+A public-source research pass screened **31 distinct businesses/brands** after merging repeated listings for the same operator.
 
 | Outcome | Count |
 |---|---:|
-| New fully qualified leads | 0 |
-| Unverified candidates retained for follow-up research | 9 |
-| Excluded candidates | 15 |
+| New fully qualified leads | 1 |
+| Unverified candidates retained for follow-up research | 10 |
+| Excluded candidates | 20 |
 | Qualified target | 100 |
-| Shortfall | 100 |
+| Shortfall | 99 |
 
-No Lead IDs were assigned because no prospect passed every mandatory gate. Unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not leads ready for cold outreach.
+Only L-001 passed every mandatory gate. The ten unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
 
-## Why no candidates qualified
+## Qualified lead
+
+| Lead ID | Business | Offer | Public contact | Status |
+|---|---|---|---|---|
+| [L-001](./leads.csv) | ZN Digital Coaching — Amina | Paid online e-commerce training; 9,000 DA; Google Meet cohort and recorded sessions | WhatsApp: 0781 73 84 13 | Not contacted |
+
+**Qualification confidence:** Medium. The first-party site documents the Google Meet/replay, video/PDF and WhatsApp/payment workflow, with no separate course portal described. Confirm this exact workflow during discovery.
+
+## Why the target was not reached
 
 The main blockers were:
 - No reliable evidence establishing that the business does not use a dedicated LMS/course-community platform.
@@ -33,17 +41,17 @@ The qualification bar was not reduced to reach 100.
 
 ## Files
 
-- [Qualified leads CSV](./leads.csv) — header only; no qualified records
-- [Qualification audit](./qualification-audit.md) — candidate-by-candidate gate assessment
-- [Sources and search log](./sources.md) — source coverage, queries, candidate accounting
-- [Manual outreach tracker](./outreach-tracker.md) — no new contacts; all user outreach remains manual
+- [Qualified leads CSV](./leads.csv)
+- [Qualification audit](./qualification-audit.md)
+- [Sources and search log](./sources.md)
+- [Manual outreach tracker](./outreach-tracker.md)
 
 ## Contact dashboard
 
 | Status | Count |
 |---|---:|
-| Qualified leads | 0 |
-| Not contacted | 0 |
+| Qualified leads | 1 |
+| Not contacted | 1 |
 | Contacted — awaiting response | 0 |
 | Follow-up due | 0 |
 | Replied | 0 |
@@ -54,4 +62,4 @@ The qualification bar was not reduced to reach 100.
 
 ## Manual task
 
-There are no qualified new leads in this batch to contact. Do not cold-contact the nine unverified candidates as if their fit were confirmed. The next research pass must resolve the missing gates or discover new businesses.
+Contact L-001 manually. Start with a discovery conversation, not a product pitch. Confirm how enrolment, payments, learner records, course materials and access removal are handled. Do not assume that the workflow is painful or that the business wants software.
