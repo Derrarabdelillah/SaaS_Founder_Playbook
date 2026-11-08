@@ -1,13 +1,13 @@
 ---
 name: algerian-saas-lead-generation
-description: Find, verify, score, and organize up to 50 real Algerian prospects matching the current independent online course trainer / small academy ICP. Use for lead generation, founder identification, prospect research, public business contact discovery, and prioritized outreach lists.
+description: Find and verify 50 qualified Algerian prospects matching the current independent online course trainer / small academy ICP. Use for rigorous multi-source lead generation, founder identification, prospect research, public business contact discovery, and prioritized outreach lists.
 ---
 
 # Algerian SaaS Lead Generation
 
 ## Mission
 
-Build a source-backed prospect list for the user's current B2B SaaS discovery project. The target is **50 qualified Algerian prospects**, not 50 names scraped from the internet. Never pad a list to reach 50. If fewer than 50 can be verified, return the verified number, explain the shortfall, and provide a separate clearly labelled unverified research queue.
+Build a source-backed list of **50 fully qualified Algerian prospects** for the user's current B2B SaaS discovery project. The required target is 50, not 'up to 50' and not 50 scraped names. Do not stop after finding 50 candidates: continue researching and verifying until 50 unique businesses pass every mandatory ICP gate. Search broadly and iteratively across source families, course categories, platforms, and public business communities. Never lower qualification standards, invent evidence, or count likely/unknown prospects as qualified to hit the target. If 50 cannot be verified after exhaustive reasonable research, state exactly how many passed, show the remaining gap, explain which qualification gate/source constraint prevented completion, and provide a separate unqualified research queue. A skill cannot guarantee that 50 qualifying businesses exist or expose enough public evidence; it must guarantee rigorous effort and honest reporting.
 
 ## Current ICP (source of truth)
 
@@ -120,16 +120,17 @@ Capture the signal date and source. A signal means “timely to investigate,” 
 
 1. Restate the ICP and exclusions before searching.
 2. Build a seed list from at least 5 different source families (e.g. Instagram, Facebook/Meta Ad Library, Google Search/Maps, LinkedIn, YouTube/TikTok, directories, events/referrals).
-3. Search by specialty and geography. Aim for broad coverage across Algeria; record wilaya/city and avoid claiming full national coverage if not achieved.
+3. Search across Algeria by specialty, language, platform, and business model. Do not require or include city/wilaya in the final lead records. Use location only as an optional search aid where it helps discover businesses.
 4. Deduplicate by business, founder, website, phone, and linked social profiles. Keep aliases and related accounts together.
 5. Verify each course offer using a first-party source.
 6. Verify online selling/delivery using a separate source if possible.
 7. Investigate platform usage. Search the website, course portal, app links, student login pages, community links, FAQs, and public posts. If no platform is visible, mark **Unknown**, not “No platform.”
 8. Identify the owner/founder/decision-maker from first-party About pages, LinkedIn, public interviews, event biographies, or direct confirmation. Do not guess from a page name.
 9. Collect only business contact details deliberately published for public business contact: business email, business phone/WhatsApp, website contact form, or official social DM. Never expose private personal data or infer email patterns.
-10. Score and rank. Put verified ICP leads above likely leads. If fewer than 50 qualify, do not weaken criteria to fill the quota.
-11. Produce an evidence-backed report and a CSV-ready table. Include search date and sources.
-12. Add the leads to the project's tracker only when the user asks to update it; preserve prior contact status and notes.
+10. Score and rank. Only count a prospect toward the target of 50 when all mandatory ICP gates pass. Likely/unknown prospects belong in a separate research queue and never count toward 50.
+11. If fewer than 50 have passed, run additional discovery rounds: (a) broaden specialty keywords and synonyms in Arabic, French, English and Darija; (b) search every listed platform/source family independently; (c) follow public tags, collaborators, speakers, course affiliates and referrals; (d) inspect Meta Ad Library advertisers and landing pages; (e) search trainer names and course brands discovered in earlier rounds; (f) revisit official/sector directories only as seed sources; (g) search additional course verticals while preserving the same ICP. Keep a search log and avoid repeating the same ineffective queries. Continue until 50 pass or the available evidence is exhausted.
+12. Produce an evidence-backed report and CSV-ready table. Include search date and sources.
+13. Add the leads to the project's tracker only when the user asks to update it; preserve prior contact status and notes.
 
 ## Qualification scoring (100 points)
 
@@ -161,36 +162,35 @@ One row per unique business/operator:
 7. LinkedIn profile URL
 8. Website / course page URL
 9. YouTube / TikTok URL if relevant
-10. City and wilaya
-11. Course categories
-12. Evidence of own paid course
-13. Evidence of online sales/delivery
-14. Current platform / tools (Confirmed / Unknown)
-15. Dedicated platform exclusion check
-16. Public business email
-17. Public business phone / WhatsApp
-18. Preferred public contact channel
-19. Recent signal and date
-20. Source URLs for each key claim
-21. ICP status
-22. Evidence confidence
-23. Score and score rationale
-24. Contact status / last contact date / next action
-25. Notes and unresolved questions
+10. Course categories
+11. Evidence of own paid course
+12. Evidence of online sales/delivery
+13. Current platform / tools (Confirmed / Unknown)
+14. Dedicated platform exclusion check
+15. Public business email
+16. Public business phone / WhatsApp
+17. Preferred public contact channel
+18. Recent signal and date
+19. Source URLs for each key claim
+20. ICP status
+21. Evidence confidence
+22. Score and score rationale
+23. Contact status / last contact date / next action
+24. Notes and unresolved questions
 
 If a field is not public or not verified, write **Not found** or **Unknown**. Do not leave a misleading blank.
 
 ## 50-lead output requirements
 
 Deliver:
-- **A. 50-lead table** sorted by fit and confidence.
-- **B. Verified ICP count** and **Likely ICP count**; never blend them.
+- **A. Exactly 50 qualified leads** in the main table, sorted by qualification confidence and score. Every one must pass all mandatory ICP gates. If exhaustive research cannot verify 50, do not fabricate or dilute the list; report the exact verified count and shortfall prominently.
+- **B. Qualification audit** for every lead: evidence of own paid course, online selling/delivery, owner-led/small operation, and credible evidence that no dedicated platform is used.
 - **C. Top 10 to contact first**, with one specific reason and best public channel for each.
-- **D. Source coverage**: number found from each source family and wilaya coverage.
+- **D. Source coverage**: number found from each source family and gaps in the research.
 - **E. Excluded list** with exclusion reason (e.g. proprietary LMS, third-party dedicated platform, offline-only, no paid course evidence).
-- **F. Unknowns** that require direct qualification.
+- **F. Separate unverified research queue** for candidates that could not pass a mandatory gate; these do not count toward 50.
 - **G. Outreach-ready research snippets**: one factual personalization detail per lead, sourced and non-creepy.
-- **H. Search log**: query, platform/source, date, result count if available, and what was learned.
+- **H. Search log**: query, platform/source, date, result count if available, what was learned, and next search expansion.
 
 Do not send messages, follow, connect, submit forms, or contact prospects. Lead discovery is research only unless the user separately authorizes outreach.
 
@@ -252,5 +252,7 @@ Use these as method references, not as proof that the same conversion rates will
 - [ ] Duplicate businesses/accounts are merged.
 - [ ] Dedicated-platform users and offline-only providers are excluded.
 - [ ] Every lead has a reason for its score.
-- [ ] 50 is never reached by lowering qualification standards.
+- [ ] The main table contains 50 unique prospects only if all 50 pass every mandatory ICP gate; otherwise the exact shortfall is reported.
+- [ ] The research loop expanded across all useful source families and keyword variants before declaring the search exhausted.
+- [ ] City/wilaya is not required or included in the final lead records.
 - [ ] No outreach was sent without explicit authorization.
