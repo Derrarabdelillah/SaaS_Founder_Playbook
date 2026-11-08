@@ -388,3 +388,12 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: No founder/decision-maker or staff size published; current cohort dates not shown; no dedicated LMS described but confirm full access workflow and whether any private course portal exists.
 - Next action: Identify the owner and confirm current paid enrolments, group size and whether Telegram/PDF/recordings are the full learner workflow.
 
+
+
+### HELLO English Center — HEC
+- Evidence: First-party site advertises paid English programmes for children, teens and adults, IELTS/TOEFL preparation, corporate English and live online classes using interactive learning tools and virtual classroom support. Ouedkniss listing dated July 2026 also advertises online general English courses.
+- Sources: https://helloenglishcenter.com/ ; https://helloenglishcenter.com/contact-us/ ; https://www.ouedkniss.dz/store/33850/hello-english-center-hec/annonce/50268982
+- Public contacts: +213 770 13 70 17; contact@helloenglishcenter.com.
+- Unresolved: No pricing found in online listing (1 DA placeholder); operating scale/owner unknown; exact online classroom and learner-access workflow unknown; confirm whether any dedicated course portal is used.
+- Next action: Verify online tuition, team size, founder/decision-maker and post-payment course access workflow.
+
