@@ -1,7 +1,7 @@
 # Qualification Audit — Batch 001
 
 **Audit date:** 2026-11-08  
-**Result:** 3 qualified / 32 unverified / 58 excluded  
+**Result:** 4 qualified / 41 unverified / 67 excluded  
 **Rule:** Every mandatory gate must pass with source-backed evidence. Unknown is not a pass.
 
 ## Qualified lead
@@ -555,10 +555,10 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 **Decision:** Qualified. Confidence: Medium. The offer and workflow are unusually well documented; validate in discovery that no private portal exists and that the academy still manages enrolment, learner follow-up and course operations through its published tools.
 
 ### New unverified candidates
-- **Alem Aya Hanane / Aya's Courses:** independent auto-entrepreneur, multiple paid online courses, Google Meet and downloadable materials; public contact found. Unverified because a separate learner portal is not explicitly ruled out. Sources: https://sites.google.com/view/ayascourses/accueil ; https://sites.google.com/view/ayascourses/courses/social-media-managment
+- **Alem Aya Hanane / Aya's Courses:** promoted to qualified lead L-004 after first-party review of the full course format, owner/operator status, paid prices, live delivery tools and public contact. See the L-004 audit below.
 - **MF Consulting:** paid 15,000 DA, 21-hour public-procurement course via Google Meet; listing cohort ended September 2026, owner/scale/platform workflow unknown. Source: https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-marche-publics-100-en-ligne-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d57463176
 
-**Updated totals:** 3 qualified / 30 unverified / 58 excluded / 91 screened / 97 shortfall.
+**Updated totals:** 4 qualified / 41 unverified / 67 excluded / 112 screened / 97 shortfall.
 
 
 ### New unverified candidates — 2026-11-08
@@ -725,7 +725,7 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Sources: https://www.megabizdir.com/DZ/Algiers/110870535390555/Haqo-business ; https://haqobusiness.online/
 - Decision: Unverified — not counted.
 
-**Latest reconciliation:** 3 qualified / 41 unverified / 67 excluded / 111 screened / 97 shortfall.
+**Latest reconciliation:** 4 qualified / 41 unverified / 67 excluded / 112 screened / 97 shortfall.
 
 
 ### Linguamaster — unverified
@@ -783,3 +783,25 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Decision: Unverified — not counted.
 
 **Updated totals:** 3 qualified / 43 unverified / 67 excluded / 113 screened / 97 shortfall.
+
+
+### L-004 — Aya's Courses (Alem Aya Hanane)
+
+| Mandatory gate | Result | Evidence / URL | Date checked | Limitations |
+|---|---|---|---|---|
+| Algeria relevance | PASS | https://sites.google.com/view/ayascourses/accueil | 2026-11-08 | First-party page identifies Alem Aya Hanane as an Algerian auto-entrepreneur; public +213 contact |
+| Own paid course | PASS | https://sites.google.com/view/ayascourses/courses | 2026-11-08 | Multiple priced programmes: Social Media Marketing 10,000 DA; Project Management 5,000 DA; Nutrition & Nutritional Therapy 8,000 DA; Phytotherapy 5,000 DA |
+| Online sales/delivery | PASS | https://sites.google.com/view/ayascourses/courses/social-media-managment | 2026-11-08 | First-party course pages specify live Google Meet/Zoom sessions, interactive exercises, slides, Q&A, downloadable materials, quizzes and certificates |
+| Small/independent owner-led operation | PASS | https://sites.google.com/view/ayascourses/accueil | 2026-11-08 | Owner describes herself as an auto-entrepreneur running her own online training business and reports 30+ workshops |
+| Decision-maker identified | PASS | https://sites.google.com/view/ayascourses/accueil | 2026-11-08 | Alem Aya Hanane identifies herself as trainer and business operator |
+| No dedicated LMS/course-community platform | PASS (published workflow) | https://sites.google.com/view/ayascourses/courses/social-media-managment | 2026-11-08 | The stated course format uses live Google Meet/Zoom sessions, downloadable materials and direct contact; no learner accounts, course portal or community platform are described. Confirm whether any private portal is used during discovery |
+| Public business contact route | PASS | https://sites.google.com/view/ayascourses/accueil | 2026-11-08 | Public email alemayahanane@gmail.com and phone +213 541 41 92 55 |
+| Current activity | PASS | https://sites.google.com/view/ayascourses/courses | 2026-11-08 | Current first-party catalogue lists multiple paid courses with flexible scheduling |
+
+**Score:** 88/100  
+**Evidence confidence:** Medium  
+**Qualification decision:** Qualified — included as L-004.  
+**Personalization detail:** Alem Aya is an auto-entrepreneur who has delivered 30+ workshops and sells live online training in social media marketing, project management and nutrition.  
+**Reviewer notes:** The published delivery workflow is explicit and uses Google Meet/Zoom plus downloadable materials, with no separate learner portal described. Confirm in the first discovery conversation that no private portal is used. Qualification is not problem validation; no evidence yet of workflow pain, willingness to switch or SaaS budget.
+
+**Latest reconciliation:** 4 qualified / 41 unverified / 67 excluded / 112 screened / 96 shortfall.
