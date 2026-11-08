@@ -222,3 +222,12 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Current price, team size/owner-led operating scale, exact learner-access platform for the self-paced course; whether the online course uses a dedicated LMS.
 - Next action: Inspect online course enrollment and learner access before qualification.
 
+
+
+### École privée de langues étrangères / Iksir Al Loughat — Sidi Bel Abbès
+- Evidence: Public page advertises paid online TOEFL preparation at 6,000 DA, English A1/A2 at 8,000 DA, IELTS preparation at 6,000 DA, online German courses and advanced Excel via Zoom; small groups (some groups capped at five).
+- Source: https://www.schoolandcollegelistings.com/DZ/Sidi-Bel-Abb%C3%A8s/109049648548968/%C3%89cole-priv%C3%A9e-de-langues-%C3%A9trang%C3%A8res%2CFormation-%26Conseil-Humain-SBA
+- Public contact: 0793 40 76 86; Facebook page https://www.facebook.com/iksirolorat2021/
+- Unresolved: Latest paid offers are May 2026 and no current November/December cohort found; owner/founder and small owner-led scale unknown; confirm Zoom/Google Meet is the complete delivery workflow and no dedicated portal is used.
+- Next action: Inspect the Facebook page for a current cohort and identify the owner/operator.
+
