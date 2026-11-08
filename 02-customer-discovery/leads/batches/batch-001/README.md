@@ -9,13 +9,13 @@
 
 ## Result
 
-Research pass screened **64 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **69 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 2 |
 | Unverified candidates retained for follow-up research | 27 |
-| Excluded candidates | 35 |
+| Excluded candidates | 40 |
 | Qualified target | 100 |
 | Shortfall | 98 |
 
@@ -89,7 +89,7 @@ A further search pass screened five additional distinct providers:
 - Score: 90/100; confidence: High for ICP fit, medium for exact current pricing/cohort terms.
 - Status: Not contacted.
 
-**Updated totals:** 2 qualified / 27 unverified / 35 excluded / 64 distinct businesses screened. Shortfall: 98.
+**Updated totals:** 2 qualified / 27 unverified / 40 excluded / 69 distinct businesses screened. Shortfall: 98.
 
 
 ## Additional research queue additions — 2026-11-08
@@ -154,3 +154,14 @@ Updated totals: 2 qualified / 24 unverified / 34 excluded / 60 screened. Shortfa
 - **Engline Academy:** excluded. LinkedIn describes 11–50 employees, 100+ students and 30+ teachers; its site provides account-based video courses and platform functionality.
 
 Updated totals: 2 qualified / 27 unverified / 35 excluded / 64 screened. Shortfall: 98.
+
+
+## Platform / scale exclusions — 2026-11-08
+
+- **BrainerX:** own mobile learning app/course catalogue; LinkedIn company size 11–50, founder Dahou Meziane. Excluded.
+- **EFC Algérie:** paid course catalogue, learner accounts, course modules and account-based distance-learning platform. Excluded.
+- **SmartnSkilled Algérie:** e-learning provider with self-paced video-based learning. Excluded.
+- **Groupe Mouhassabati Online:** 150+ programmes delivered via a dedicated e-learning platform through Studi partnership. Excluded.
+- **AcademiaTidz:** teacher/course marketplace platform, not an independent course seller. Excluded.
+
+Updated totals: 2 qualified / 27 unverified / 40 excluded / 69 screened. Shortfall: 98.
