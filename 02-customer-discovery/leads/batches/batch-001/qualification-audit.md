@@ -389,3 +389,33 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - DTRAIN Consulting — industrial engineering/consulting provider with training as one service line and an established team/projects footprint: https://dtrain-consulting.dz/
 
 **Updated totals:** 2 qualified / 22 unverified / 33 excluded / 57 screened / 98 shortfall.
+
+
+### HR Management — unverified
+- Paid course: PASS — 2,500 DA Beinx Paie training.
+- Online delivery: PASS — 100% Google Meet.
+- Decision-maker: UNKNOWN — seller identity is only “HR Management”.
+- Small/independent: UNKNOWN.
+- No dedicated LMS: UNKNOWN — Meet named but full learner workflow not described.
+- Public contact: PARTIAL — Ouedkniss messaging only.
+- Current activity: UNKNOWN — ad dated December 2025.
+- Sources: https://www.ouedkniss.dz/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-logiciel-beinx-paie-%D8%A8%D8%AC%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d52725389 ; https://shop.fibladi.com/ar/algerie.htm?q=logiciel+paie
+- Decision: Unverified — not counted.
+
+### Rahim Bradai — unverified
+- Paid course: PASS — online Revit/BIM course listed at 10,000 DA.
+- Online delivery: PASS — offer title says online; exact live/digital delivery tool not specified.
+- Decision-maker: PARTIAL — seller name Rahim Bradai.
+- Small/independent: UNKNOWN.
+- No dedicated LMS: UNKNOWN.
+- Public contact: PARTIAL — Ouedkniss messaging only.
+- Current activity: UNKNOWN — ad dated December 2025.
+- Source: https://www.ouedkniss.dz/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-en-ligne-revit-%D8%A8%D9%86-%D8%B9%D9%83%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d45435979
+- Decision: Unverified — not counted.
+
+### Cisco CCNA 1/2/3 instructor — excluded
+- Offer advertises an official account and one-year class access, consistent with dedicated course platform use.
+- Source: https://www.ouedkniss.dz/schools-training-formation-cisco-ccna-1-2-et-3-100-en-ligne-bejaia-algeria-d54256046?lang=en
+- Decision: Excluded pending contrary evidence.
+
+**Updated totals:** 2 qualified / 24 unverified / 34 excluded / 60 screened / 98 shortfall.
