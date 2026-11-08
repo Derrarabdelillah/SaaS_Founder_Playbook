@@ -1,7 +1,7 @@
 # Qualification Audit — Batch 001
 
 **Audit date:** 2026-11-08  
-**Result:** 3 qualified / 41 unverified / 67 excluded  
+**Result:** 3 qualified / 32 unverified / 58 excluded  
 **Rule:** Every mandatory gate must pass with source-backed evidence. Unknown is not a pass.
 
 ## Qualified lead
@@ -583,7 +583,7 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Sources: https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408 ; https://lnk.bio/The_English_circle
 - Decision: Unverified — not counted.
 
-**Latest reconciliation:** 3 qualified / 41 unverified / 67 excluded / 111 screened / 97 shortfall.
+**Latest reconciliation:** 3 qualified / 32 unverified / 58 excluded / 93 screened / 97 shortfall.
 
 
 ### ALTRUVIA — unverified
@@ -751,3 +751,21 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Decision: Unverified — not counted.
 
 **Updated totals:** 3 qualified / 41 unverified / 62 excluded / 106 screened / 97 shortfall.
+
+
+### HELLO English Center — unverified
+- Paid course: PARTIAL — online English programmes and paid tuition model are advertised; exact online price not published.
+- Online delivery: PASS — first-party FAQ states live online lessons with interactive tools and virtual classroom support.
+- Decision-maker: UNKNOWN — no founder/owner named.
+- Small/independent: UNKNOWN — institution's team size not found.
+- No dedicated LMS: UNKNOWN — online learner access and support infrastructure not fully described.
+- Public contact: PASS — +213 770 13 70 17; contact@helloenglishcenter.com.
+- Current activity: PASS — first-party website and July 2026 online course listing.
+- Sources: https://helloenglishcenter.com/ ; https://helloenglishcenter.com/contact-us/ ; https://www.ouedkniss.dz/store/33850/hello-english-center-hec/annonce/50268982
+- Decision: Unverified — not counted.
+
+### New exclusions
+- Essal Institute — first-party site describes student portal, course materials, progress, student services and student cards; broad institution. Sources: https://essal.dz/en ; https://essal.dz/en/contact
+- Canny School — current public catalogue shows language courses and exam prep, but no online course delivery evidence. Source: https://www.ouedkniss.dz/store/10518/canny-school/accueil
+
+**Updated totals:** 3 qualified / 42 unverified / 64 excluded / 109 screened / 97 shortfall.
