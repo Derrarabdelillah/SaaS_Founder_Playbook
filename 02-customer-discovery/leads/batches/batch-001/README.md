@@ -1,25 +1,42 @@
 # Batch 001 — Lead Generation
 
-**Status:** Not generated yet  
+**Status:** Research pass completed; target not met  
 **Target:** 100 new, fully qualified leads  
 **Qualified leads saved:** 0  
-**Lead ID range:** To be assigned after qualification  
-**Run date:** Pending
+**Shortfall:** 100  
+**Lead ID range:** None — no candidate passed every mandatory gate  
+**Run date:** 2026-11-08
 
-## Batch rules
+## Result
 
-- This batch contains only new leads that pass every mandatory ICP gate.
-- If fewer than 100 can be verified, record the actual number and shortfall; do not weaken qualification.
-- All records must be new relative to the global CRM, previous batches, suppression list and outreach history.
-- New leads start as **Not contacted**. The user performs outreach manually.
-- No city/wilaya field is collected or displayed.
+A public-source research pass screened 24 distinct businesses/brands after merging repeated listings for the same operator.
+
+| Outcome | Count |
+|---|---:|
+| New fully qualified leads | 0 |
+| Unverified candidates retained for follow-up research | 9 |
+| Excluded candidates | 15 |
+| Qualified target | 100 |
+| Shortfall | 100 |
+
+No Lead IDs were assigned because no prospect passed every mandatory gate. Unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not leads ready for cold outreach.
+
+## Why no candidates qualified
+
+The main blockers were:
+- No reliable evidence establishing that the business does not use a dedicated LMS/course-community platform.
+- Owner/founder or small owner-led operation could not be verified.
+- Some offers were stale, offline-only, coaching services rather than paid courses, or operated by agencies/larger organizations.
+- Some businesses already operate their own course platforms.
+
+The qualification bar was not reduced to reach 100.
 
 ## Files
 
-- [Qualified leads CSV](./leads.csv)
-- [Qualification audit](./qualification-audit.md)
-- [Sources and search log](./sources.md)
-- [Manual outreach tracker](./outreach-tracker.md)
+- [Qualified leads CSV](./leads.csv) — header only; no qualified records
+- [Qualification audit](./qualification-audit.md) — candidate-by-candidate gate assessment
+- [Sources and search log](./sources.md) — source coverage, queries, candidate accounting
+- [Manual outreach tracker](./outreach-tracker.md) — no new contacts; all user outreach remains manual
 
 ## Contact dashboard
 
@@ -37,4 +54,4 @@
 
 ## Manual task
 
-Once this batch is populated, contact the leads manually using the sourced personalization detail and public business channel. Report each contact outcome so the CRM can be updated. The skill must never mark a lead contacted without your report.
+There are no qualified new leads in this batch to contact. Do not cold-contact the nine unverified candidates as if their fit were confirmed. The next research pass must resolve the missing gates or discover new businesses.
