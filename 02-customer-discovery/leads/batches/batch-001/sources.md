@@ -3,7 +3,7 @@
 **Research date:** 2026-11-08  
 **Geography:** Algeria  
 **Target:** 100 new fully qualified prospects  
-**Outcome (latest reconciliation):** 3 qualified; 32 unverified; 58 excluded; 93 screened; shortfall 97
+**Outcome (latest reconciliation):** 4 qualified; 42 unverified; 67 excluded; 113 screened; shortfall 96
 
 ## Source coverage
 
@@ -229,7 +229,7 @@ The next pass should prioritize direct first-party owner/platform checks for the
 ## Further search pass — 2026-11-08
 
 - **Almikatro:** first-party site confirms five live engineering courses, 150+ cumulative paying students, founder Achraf Sai, three specialist instructors, public phone/contact, paid offers (ESP32 15,000 DA student; PCB 13,000 DA student; STM32 13,500 DA/module; Arduino 7,000 DA student), monthly cohorts, live Google Meet/Zoom, recordings, WhatsApp support and BaridiMob/CCP/SofizPay. Qualified as L-003. Sources: https://almikatro.com/fr/about ; https://almikatro.com/fr/ ; https://almikatro.com/fr/esp32 ; https://almikatro.com/fr/arduino ; https://almikatro.com/fr/contact
-- **Alem Aya Hanane / Aya's Courses:** first-party Google Site names owner as Algerian auto-entrepreneur; several paid online courses priced 5,000–10,000 DA, Google Meet/Zoom, downloadable material, deposit-based booking; phone +213 541 41 92 55 and email. Retained unverified because separate LMS absence is not explicitly confirmed. Sources: https://sites.google.com/view/ayascourses/accueil ; https://sites.google.com/view/ayascourses/courses/social-media-managment ; https://sites.google.com/view/ayascourses/courses/project-managment
+- **Alem Aya Hanane / Aya's Courses — L-004:** first-party Google Site identifies her as an Algerian auto-entrepreneur running her own online training business, with 30+ workshops. Paid courses priced 5,000–10,000 DA; live Zoom/Google Meet, downloadable materials, quizzes and certificates; phone +213 541 41 92 55 and email. Qualified based on the explicitly stated live delivery workflow; confirm no private portal during discovery. Sources: https://sites.google.com/view/ayascourses/accueil ; https://sites.google.com/view/ayascourses/courses/social-media-managment ; https://sites.google.com/view/ayascourses/courses/project-managment Sources: https://sites.google.com/view/ayascourses/accueil ; https://sites.google.com/view/ayascourses/courses/social-media-managment ; https://sites.google.com/view/ayascourses/courses/project-managment
 - **MF Consulting:** same Ouedkniss seller already present in the research queue; its 15,000 DA, 21-hour public-procurement course via Google Meet was rechecked. The cohort dates 4–10 September 2026 are past, and no current offer/owner/scale/platform workflow was verified. Kept as one unverified record; no duplicate added. Source: https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-marche-publics-100-en-ligne-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d57463176
 
 **Updated accounting:** 91 distinct businesses screened; 3 qualified; 30 unverified; 58 excluded; shortfall 97.
@@ -250,7 +250,7 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Almikatro — L-003:** first-party site confirms founder Achraf Sai, three specialist instructors, five live engineering courses, 150+ cumulative paying students, current November cohorts, published prices, Google Meet/Zoom live sessions, recordings, WhatsApp support and local payment methods. Qualified as L-003. Sources: https://almikatro.com/fr/about ; https://almikatro.com/fr/ ; https://almikatro.com/fr/courses ; https://almikatro.com/fr/contact
 - **The English Circle:** Ouedkniss ad advertises paid A1–B2, IELTS and conversation programmes at 6,500–8,000 DA per level, 48 live hours over six weeks, Google Meet and groups capped at six. Seller name Mohamed Elhadi Aidoud and email theenglishcircle.dz@gmail.com. Link-in-bio describes it as an online platform, so LMS status and current cohort require verification. Added to unverified queue. Sources: https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408 ; https://lnk.bio/The_English_circle
 
-**Latest accounting:** 93 distinct businesses screened; 3 qualified; 32 unverified; 58 excluded; shortfall 97.
+**Latest accounting:** 113 distinct businesses screened; 4 qualified; 42 unverified; 67 excluded; shortfall 96.
 
 
 ## Additional screening — 2026-11-08
@@ -310,3 +310,15 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - Google Play describes a branded The English Circle app for class data, online attendance, fee management, homework submissions and performance reports, with 5K+ downloads. This is a dedicated learner/class-management platform, so the provider is excluded from this ICP.
 - Sources: https://play.google.com/store/apps/details?id=co.jarvis.tecr ; https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408
 
+
+
+## L-004 source note — Aya's Courses
+
+- First-party About page identifies Alem Aya Hanane as an Algerian auto-entrepreneur running her own online training business and reports 30+ workshops: https://sites.google.com/view/ayascourses/accueil
+- First-party Social Media Marketing course lists live online Google Meet sessions, 15 hours over three days, downloadable materials, quiz, certificate, 10,000 DA and a 50% deposit: https://sites.google.com/view/ayascourses/courses/social-media-managment
+- First-party Project Management course lists live Google Meet sessions, downloadable templates/materials, final review and certificate, 5,000 DA: https://sites.google.com/view/ayascourses/courses/project-managment
+- First-party Nutrition & Nutritional Therapy and Phytotherapy pages list live Zoom/Google Meet, downloadable materials and course prices of 8,000 DA and 5,000 DA: https://sites.google.com/view/ayascourses/health-corner/nutrition-and-nutritional-therapy ; https://sites.google.com/view/ayascourses/health-corner/phytotherapy
+- Public business contact: alemayahanane@gmail.com; +213 541 41 92 55.
+- Qualification note: the published format is live video sessions plus downloadable materials and direct contact; no separate LMS or learner portal is described. Confirm during first discovery conversation that no private portal is used.
+
+**Latest accounting:** 113 distinct businesses screened; 4 qualified; 42 unverified; 67 excluded; shortfall 96.
