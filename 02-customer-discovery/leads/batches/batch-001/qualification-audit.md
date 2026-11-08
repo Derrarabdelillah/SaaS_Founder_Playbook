@@ -320,3 +320,34 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Decision: Excluded — dedicated learning/community platform violates the no-platform gate.
 
 **Updated totals:** 2 qualified / 18 unverified / 28 excluded / 48 screened / 98 shortfall.
+
+
+### Guessar Ines — unverified
+- Paid course: UNKNOWN — Ouedkniss listing price field shows 70 DA, likely a placeholder; actual course price not stated.
+- Online delivery: PASS — eight 2.5-hour sessions via Google Meet; recordings, projects and support.
+- Decision-maker: PARTIAL — seller profile name “guessar ines”; no verified business identity.
+- Small/independent operation: UNKNOWN.
+- No dedicated LMS: UNKNOWN — Google Meet described, but full learner-access workflow not stated.
+- Public contact: PARTIAL — Ouedkniss messaging only; no phone/email.
+- Current activity: PARTIAL — listing posted August/September 2026; cohort dates not shown.
+- Source: https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-sketchup-en-ligne-%D8%A7%D9%84%D8%A8%D9%84%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d57265296
+- Decision: Unverified — not counted.
+
+### Khawla — online programming classes for children
+- Paid offer: PASS — monthly rates 2,800–4,000 DA for 8 sessions/month.
+- Online delivery: PASS — Zoom/Google Meet; weekly support materials and individual follow-up.
+- Decision-maker: PARTIAL — Ouedkniss seller “khawla1307”; real name not found.
+- Small/independent: UNKNOWN — profile suggests individual tutor, but business structure/scale not established.
+- No dedicated LMS: UNKNOWN — Meet/Zoom described, no explicit statement that no separate portal exists.
+- Public contact: PASS — khawla1377@gmail.com and Ouedkniss messaging.
+- Current activity: UNKNOWN — ads from May/June 2026; new cohort not confirmed.
+- Sources: https://www.ouedkniss.com/ecoles-formations-cours-de-programmation-pour-enfants-et-adolescents-9-17ans-en-ligne-google-meet-jijel-algerie-d55687984 ; https://www.ouedkniss.dz/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%AF%D8%B1%D9%88%D8%B3-%D8%AF%D8%B9%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d56024464
+- Decision: Unverified — not counted.
+
+### AI DZ Academy — excluded
+- Official terms identify operator Rahim Mohammed Aymen as an Algerian auto-entrepreneur and list paid monthly courses.
+- The same terms describe AI DZ Academy as a proprietary platform with account-based access to courses, notebooks, exercises, replays and course resources.
+- Source: https://aidzacademy.org/conditions-generales.html
+- Decision: Excluded — dedicated learning platform.
+
+**Updated totals:** 2 qualified / 20 unverified / 29 excluded / 51 screened / 98 shortfall.
