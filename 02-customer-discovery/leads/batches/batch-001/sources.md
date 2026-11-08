@@ -233,3 +233,13 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **MF Consulting:** same Ouedkniss seller already present in the research queue; its 15,000 DA, 21-hour public-procurement course via Google Meet was rechecked. The cohort dates 4–10 September 2026 are past, and no current offer/owner/scale/platform workflow was verified. Kept as one unverified record; no duplicate added. Source: https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-marche-publics-100-en-ligne-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d57463176
 
 **Updated accounting:** 91 distinct businesses screened; 3 qualified; 30 unverified; 58 excluded; shortfall 97.
+
+
+## Additional provider screening — 2026-11-08
+
+- **NextStep Academy:** first-party site lists paid 100% online Google Meet courses: Full-Stack 45,000 DA; Python 20,000 DA; Digital Marketing 15,000 DA; Video Editing 18,000 DA; Graphic Design 15,000 DA. Public WhatsApp 0774 12 94 01 and email nextstepp.academy@gmail.com. Owner/scale/platform status unknown; FAQ contradicts course pages by describing in-person classes. Unverified. Sources: https://nextstep-academy.space/ ; https://nextstep-academy.space/pages/full-stack ; https://nextstep-academy.space/pages/python ; https://nextstep-academy.space/pages/digital-marketing ; https://nextstep-academy.space/pages/contact-us
+- **AZ.ENGLISH Academy:** Ouedkniss ad dated 12 September 2026 advertises Google Meet lessons at 600–900 DA/session, 4 years' experience and 100+ learners; no phone/email populated and trainer identity not named. Unverified. Source: https://www.ouedkniss.com/ecoles-formations-cours-danglais-en-ligne-enseignant-international-tefol-certified-ielts-band-80-bir-el-djir-oran-algerie-d57466938
+- **Algeria English Academy:** first-party website advertises live unrecorded online English lessons, flexible schedules and learners in eight countries; phone +213 797 380 940 / +213 795 642 798. Price, owner, scale and platform workflow unknown. Unverified. Source: https://algeriaenglishacademy.com/
+- **Sila Academy:** first-party site offers 23 courses, structured learning paths and trainer/white-label academy platform services. Excluded as platform/provider. Sources: https://sila-academy.net/ ; https://sila-academy.net/courses ; https://sila-academy.net/learning-paths
+
+**Updated accounting:** 95 distinct businesses screened; 3 qualified; 33 unverified; 59 excluded; shortfall 97.
