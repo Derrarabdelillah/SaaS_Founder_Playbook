@@ -231,3 +231,35 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - AlloCode — software/e-learning provider, not an independent small trainer under the strict ICP: https://www.linkedin.com/company/allocode and https://www.allocode.com/en/academy/
 
 **Updated totals:** 41 screened / 1 qualified / 13 unverified / 27 excluded / 99 shortfall. No additional qualified lead was found.
+
+
+## L-002 — Leela Home eLearning (Leila Khansaa Benamar)
+
+| Mandatory gate | Result | Evidence / URL | Date checked | Limitations |
+|---|---|---|---|---|
+| Algeria relevance | PASS | https://sites.google.com/view/leelahomeelearning/faq | 2026-11-08 | First-party site identifies Algerian operations and local business contact/payment details |
+| Own paid course/programme | PASS | https://dz.linkedin.com/company/leela-home-elearning | 2026-11-08 | Public offer advertises a 100-hour online English communication programme at 350 DA/hour; recent posts advertise paid professional-English programmes, but current cohort price should be reconfirmed |
+| Online sales/delivery | PASS | https://sites.google.com/view/leelahomeelearning/faq | 2026-11-08 | FAQ names Google Meet as online learning tool; LinkedIn offer describes 100% online programme, group sessions and WhatsApp speaking practice |
+| Small/independent owner-led operation | PASS | https://dz.linkedin.com/company/leela-home-elearning | 2026-11-08 | LinkedIn company page lists one employee, self-employed type, founded 2022; owner named as Leila Khansaa B. |
+| Decision-maker identified | PASS | https://dz.linkedin.com/jobs/view/esp-online-tutor-at-leela-home-elearning-4463979160 | 2026-11-08 | Owner/administrator Leila Khansaa B. named as job poster; first-party FAQ publishes account/payment details under Benamar Leila Khansaa |
+| No dedicated LMS/course-community platform | PASS | https://sites.google.com/view/leelahomeelearning/faq | 2026-11-08 | FAQ explicitly says Google Meet is used for online learning; published learner guidance and WhatsApp practice support are described; no dedicated LMS/member portal is described |
+| Public business contact route | PASS | https://sites.google.com/view/leelahomeelearning/faq | 2026-11-08 | Phone 0540-325-192 and email leelahome.elearning@gmail.com |
+| Current activity | PASS | https://dz.linkedin.com/company/leela-home-elearning | 2026-11-08 | Recent posts advertise current one-to-one professional English programmes and tutor recruitment |
+**Score:** 90/100  
+**Evidence confidence:** High for Algeria, owner-led scale, delivery tool and contact; Medium for current price/cohort details.  
+**Qualification decision:** Qualified — included as L-002.  
+**Personalization detail:** The offer is focused on professional English (including business, medical and engineering English); the FAQ says lessons use Google Meet and learner practice is supported through WhatsApp.  
+**Reviewer notes:** The public 350 DA/hour, 100-hour group pack is an older indexed offer; recent posts show active paid programmes but not a current published price. Confirm the current commercial package and whether any extra course portal is used. Qualification is not problem validation.
+
+### Newly added unverified candidate — Douaa Moussaoui
+- Paid course: PASS — DIALux evo online training advertised at 9,500 DA.
+- Online delivery: PASS — Google Meet; WhatsApp registration group.
+- Decision-maker: PARTIAL — Douaa posts the offer in first person.
+- Small/independent operation: UNKNOWN — her profile also shows employment at SOMIZ; independent training-business structure is not established.
+- No dedicated LMS: UNKNOWN — Google Meet/WhatsApp are named but no explicit complete learner workflow.
+- Public contact: PARTIAL — WhatsApp registration link; direct public phone not exposed in indexed post.
+- Current activity: PARTIAL — post surfaced in current search index, exact cohort date absent.
+- Source: https://dz.linkedin.com/in/douaa-moussaoui-99320319a
+- Decision: Unverified; not counted.
+
+**Updated totals:** 2 qualified / 14 unverified / 27 excluded / 43 screened / 98 shortfall.
