@@ -19,7 +19,7 @@ Research pass screened **36 distinct businesses/brands** after merging repeated 
 | Qualified target | 100 |
 | Shortfall | 99 |
 
-Only L-001 passed every mandatory gate. The twelve unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
+Only L-001 passed every mandatory gate. The thirteen unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
 
 ## Qualified lead
 
@@ -63,3 +63,15 @@ The qualification bar was not reduced to reach 100.
 ## Manual task
 
 Contact L-001 manually. Start with a discovery conversation, not a product pitch. Confirm how enrolment, payments, learner records, course materials and access removal are handled. Do not assume that the workflow is painful or that the business wants software.
+
+
+## Extended research addendum — 2026-11-08
+
+A further search pass screened five additional distinct providers:
+- **BobTyphon** — retained as unverified: paid status/price, real identity, current activity and platform workflow are unresolved. No public phone/email found; Ouedkniss messaging is the only visible contact route.
+- **Yacine Academy** — excluded: own catalogue and learner login/member area.
+- **IDASM** — excluded: own course catalogue, paid course enrolment and learner platform.
+- **Chomsky School** — excluded: advertised virtual campus with digital resources and learner tracking.
+- **AlloCode** — excluded from this strict ICP: software/e-learning provider; the Academy's live delivery page says no learner account, but the company itself describes an interactive e-learning website and training is a service line of a software business.
+
+**Updated batch totals:** 1 qualified / 13 unverified / 27 excluded / 41 distinct businesses screened. **Shortfall remains 99.** No new prospect passed every mandatory gate.
