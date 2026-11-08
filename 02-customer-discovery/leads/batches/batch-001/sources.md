@@ -302,3 +302,11 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **English With Miss Aya.Rbh:** SchoolAndCollegeListings page identifies a TEFL-certified English instructor and says online courses are delivered via Telegram and Zoom. Posts in October 2026 show current teaching activity, but no paid online course price or payment terms were found. Public phone on page appears to belong to associated school; direct contact/independent business status not verified. Added as unverified. Source: https://www.schoolandcollegelistings.com/DZ/Khenchela/107937862125281/English-With-Miss-Aya.Rbh
 
 **Updated accounting:** 113 distinct businesses screened; 3 qualified; 43 unverified; 67 excluded; shortfall 97.
+
+
+## Platform verification — The English Circle — 2026-11-08
+
+- Ouedkniss lists paid English courses (6,500–8,000 DA), Google Meet delivery, 48 live hours over six weeks, groups capped at six, seller Mohamed Elhadi Aidoud and email theenglishcircle.dz@gmail.com.
+- Google Play describes a branded The English Circle app for class data, online attendance, fee management, homework submissions and performance reports, with 5K+ downloads. This is a dedicated learner/class-management platform, so the provider is excluded from this ICP.
+- Sources: https://play.google.com/store/apps/details?id=co.jarvis.tecr ; https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408
+
