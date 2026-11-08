@@ -25,7 +25,7 @@ L-001, L-002 and L-003 passed every mandatory gate. The thirty-three unverified 
 
 | Lead ID | Business | Offer | Public contact | Status |
 |---|---|---|---|---|
-| [L-001](./leads.csv) | ZN Digital Coaching — Amina | Paid online e-commerce training; 9,000 DA; Google Meet cohort and recorded sessions | WhatsApp: 0781 73 84 13 | Not contacted |\n| [L-002](./leads.csv) | Leela Home eLearning — Leila Khansaa Benamar | Online English programmes; 100-hour group pack publicly priced at 350 DA/hour; Google Meet and WhatsApp practice | Phone/WhatsApp: 0540 325 192; leelahome.elearning@gmail.com | Not contacted |
+| [L-001](./leads.csv) | ZN Digital Coaching — Amina | Paid online e-commerce training; 9,000 DA; Google Meet cohort and recorded sessions | WhatsApp: 0781 73 84 13 | Not contacted |\n| [L-002](./leads.csv) | Leela Home eLearning — Leila Khansaa Benamar | Online English programmes; 100-hour group pack publicly priced at 350 DA/hour; Google Meet and WhatsApp practice | Phone/WhatsApp: 0540 325 192; leelahome.elearning@gmail.com | Not contacted |\n| [L-003](./leads.csv) | Almikatro — Achraf Sai | Paid live engineering courses (ESP32, STM32, PCB, Arduino); 7,000–15,000 DA; Google Meet/Zoom, recordings and WhatsApp support | WhatsApp: +213 540 401 638 | Not contacted |
 
 **Qualification confidence:** Medium. The first-party site documents the Google Meet/replay, video/PDF and WhatsApp/payment workflow, with no separate course portal described. Confirm this exact workflow during discovery.
 
@@ -50,8 +50,8 @@ The qualification bar was not reduced to reach 100.
 
 | Status | Count |
 |---|---:|
-| Qualified leads | 2 |
-| Not contacted | 2 |
+| Qualified leads | 3 |
+| Not contacted | 3 |
 | Contacted — awaiting response | 0 |
 | Follow-up due | 0 |
 | Replied | 0 |
@@ -62,7 +62,7 @@ The qualification bar was not reduced to reach 100.
 
 ## Manual task
 
-Contact L-001 and L-002 manually. Start with a discovery conversation, not a product pitch. Confirm how enrolment, payments, learner records, course materials and access removal are handled. Do not assume that the workflow is painful or that the business wants software.
+Contact L-001, L-002 and L-003 manually. Start with a discovery conversation, not a product pitch. Confirm how enrolment, payments, learner records, course materials and access removal are handled. Do not assume that the workflow is painful or that the business wants software.
 
 
 ## Extended research addendum — 2026-11-08
