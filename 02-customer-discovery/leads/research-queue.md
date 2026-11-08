@@ -336,3 +336,39 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Ad dated July 2026; current cohort, named owner, independent scale and full online access workflow unknown. Do not merge other “abdou_amine” offers until identity is confirmed.
 - Next action: Verify identity, current online cohort and whether Google Meet/Zoom/files are the complete learner workflow.
 
+
+
+### WH Training Center — online and in-person language training
+- Evidence: Public business listing describes modern language and practical training programmes offered both in-person and online.
+- Sources: https://www.megabizdir.com/DZ/Algiers/65251-10/genre/191533400865548/ ; https://dz.linkedin.com/in/mohamed-haouchine-4879437b
+- Public contacts: 0561 533 888; 0770 360 359; training.center.wh@gmail.com.
+- Unresolved: Current paid online course/price; owner/operator role of Mohamed Haouchine; team size; whether online learners use only live tools or a dedicated LMS.
+- Next action: Verify current paid online course and identify the owner/operator and learner access workflow.
+
+### SARL Insight Academy — remote professional and language training
+- Evidence: Public listing describes professional training and foreign-language education in-person or remotely worldwide; 2026 activity and trainer recruitment posts.
+- Source: https://www.schoolandcollegelistings.com/DZ/Algiers/2219759861678176/SARL-Insight-Academy
+- Public contacts: 0549 075 229; 0542 404 434; 0542 314 975; email published on the page.
+- Unresolved: Current paid online course catalogue/prices; owner/decision-maker and small-team status; whether remote delivery uses a dedicated LMS.
+- Next action: Identify the operator and confirm a current paid online cohort and learner workflow.
+
+### My Corner — online English classes
+- Evidence: Public page describes online English classes and posts current English-learning content; July 2026 activity found.
+- Source: https://www.findglocal.com/DZ/Oran/142191498970772/My-corner
+- Public contact: Page messaging; no public phone/email found.
+- Unresolved: Whether paid structured courses are sold (rather than informal tutoring/content); owner identity; current cohort; platform status.
+- Next action: Identify the teacher and verify paid course offer, contact and delivery tools.
+
+### Apprendre l'anglais par téléconférence
+- Evidence: Public listing describes English-learning sessions by teleconference and practical speaking approach.
+- Source: https://www.findglocal.com/DZ/Oran/65812-10/genre/2250/Formation
+- Public contact: No phone/email found; page messaging may be available.
+- Unresolved: Paid structured course vs informal tutoring; owner identity; price; current activity; platform and learner-access workflow.
+- Next action: Identify the instructor and find a current paid offer with a public business contact.
+
+### Haqo Business — online clothing-commerce course
+- Evidence: Public page advertises a course on selling clothing online and reports 72 current students; June 2026 posts discuss e-commerce sales techniques.
+- Sources: https://www.megabizdir.com/DZ/Algiers/110870535390555/Haqo-business ; https://haqobusiness.online/
+- Public contact: Website/page messaging; no public phone/email found in indexed sources.
+- Unresolved: Course price; founder/trainer identity; learner access workflow and whether a dedicated platform is used; current cohort after June 2026.
+- Next action: Identify the course owner and public business contact and inspect the learner-access workflow.
