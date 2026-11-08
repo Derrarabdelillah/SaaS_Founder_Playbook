@@ -147,4 +147,4 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **DTRAIN Consulting:** first-party site describes industrial engineering/consulting and technical training as one service line; 100+ projects and team of engineers. Excluded from the small independent trainer/academy ICP. Source: https://dtrain-consulting.dz/
 - **BobTyphon:** Fibladi and Ouedkniss both show small-group online IT/data courses, but no phone/email was published and owner identity remains a pseudonymous seller. Existing unverified record retained; no duplicate added. Sources: https://shop.fibladi.com/fr/professionnels-au-service-des-particuliers/autres-services-et-specialistes-algerie.htm?q=formation+programmation+informatique ; https://www.ouedkniss.com/ecoles-formations-en-ligne-informatique-data-alger-centre-algerie-d53325197
 
-**Updated accounting:** 57 distinct businesses screened; 2 qualified; 23 unverified; 32 excluded; shortfall 98.
+**Updated accounting:** 57 distinct businesses screened; 2 qualified; 22 unverified; 33 excluded; shortfall 98.
