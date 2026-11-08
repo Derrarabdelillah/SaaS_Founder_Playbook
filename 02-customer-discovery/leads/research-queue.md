@@ -165,3 +165,12 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Course vs recurring tutoring classification; no real name or independent training-business scale; latest visible offers May/June 2026 and current cohort not confirmed; no-platform workflow not fully established.
 - Next action: Verify whether Khawla runs a structured paid course business (not only tutoring) and whether the same online workflow remains active.
 
+
+
+### Teach Me — AutoCAD / Robot Structural Analysis training
+- Evidence: Ouedkniss ads advertise paid online AutoCAD training for civil engineers (15,000 DA, 10 hours/5 sessions, Google Meet, DWG files and exercises) and a one-to-one online Robot Structural Analysis course via Google Meet.
+- Sources: https://www.ouedkniss.com/schools-training-formation-autocad-pour-ingenieurs-en-genie-civil-el-eulma-setif-algeria-d50488552?lang=en ; https://www.ouedkniss.com/ecoles-formations-formation-robot-structural-analysis-selon-le-rpa-2024-el-eulma-setif-algerie-d52843640
+- Public contact route: Ouedkniss seller messaging under “Teach Me”; no phone/email published.
+- Unresolved: Real instructor/founder identity; small owner-led operation; current active offer (ads date June 2026 and December 2025); no-platform workflow beyond Google Meet; actual seller contact.
+- Next action: Inspect seller profile and ask through the public listing whether the instructor is the owner and whether a current online cohort is active.
+
