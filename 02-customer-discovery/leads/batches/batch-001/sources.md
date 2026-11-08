@@ -3,7 +3,7 @@
 **Research date:** 2026-11-08  
 **Geography:** Algeria  
 **Target:** 100 new fully qualified prospects  
-**Outcome (latest reconciliation):** 3 qualified; 41 unverified; 67 excluded; 111 screened; shortfall 97
+**Outcome (latest reconciliation):** 3 qualified; 32 unverified; 58 excluded; 93 screened; shortfall 97
 
 ## Source coverage
 
@@ -250,7 +250,7 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Almikatro — L-003:** first-party site confirms founder Achraf Sai, three specialist instructors, five live engineering courses, 150+ cumulative paying students, current November cohorts, published prices, Google Meet/Zoom live sessions, recordings, WhatsApp support and local payment methods. Qualified as L-003. Sources: https://almikatro.com/fr/about ; https://almikatro.com/fr/ ; https://almikatro.com/fr/courses ; https://almikatro.com/fr/contact
 - **The English Circle:** Ouedkniss ad advertises paid A1–B2, IELTS and conversation programmes at 6,500–8,000 DA per level, 48 live hours over six weeks, Google Meet and groups capped at six. Seller name Mohamed Elhadi Aidoud and email theenglishcircle.dz@gmail.com. Link-in-bio describes it as an online platform, so LMS status and current cohort require verification. Added to unverified queue. Sources: https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408 ; https://lnk.bio/The_English_circle
 
-**Latest accounting:** 111 distinct businesses screened; 3 qualified; 41 unverified; 67 excluded; shortfall 97.
+**Latest accounting:** 93 distinct businesses screened; 3 qualified; 32 unverified; 58 excluded; shortfall 97.
 
 
 ## Additional screening — 2026-11-08
@@ -286,3 +286,12 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Lingua Language Academy:** first-party site lists paid 100% online courses in four languages, 3,000–4,000 DA/month, small groups, Telegram follow-up, digital books/PDFs and recordings on request. Public phone +213 655 029 719 and email acadlingua@gmail.com. Founder, scale and full learner-access workflow unresolved. Unverified. Sources: https://linguacademy.org/ ; https://linguacademy.org/courses/spanish
 
 **Updated accounting:** 106 distinct businesses screened; 3 qualified; 41 unverified; 62 excluded; shortfall 97.
+
+
+## Additional language-center checks — 2026-11-08
+
+- **HELLO English Center (HEC):** first-party website describes live online lessons using interactive tools and virtual classroom support; Ouedkniss July 2026 listing advertises online general English courses. Contact +213 770 13 70 17 / contact@helloenglishcenter.com. Price, owner, scale and platform workflow unresolved. Unverified. Sources: https://helloenglishcenter.com/ ; https://helloenglishcenter.com/contact-us/ ; https://www.ouedkniss.dz/store/33850/hello-english-center-hec/annonce/50268982
+- **Essal Institute:** first-party website explicitly mentions student portal, course materials, progress tracking, student services and student card; broad institute with multiple divisions and corporate training. Excluded. Sources: https://essal.dz/en ; https://essal.dz/en/contact
+- **Canny School:** current Ouedkniss store lists language and exam-preparation programmes but no online delivery evidence. Excluded. Source: https://www.ouedkniss.dz/store/10518/canny-school/accueil
+
+**Updated accounting:** 109 distinct businesses screened; 3 qualified; 42 unverified; 64 excluded; shortfall 97.
