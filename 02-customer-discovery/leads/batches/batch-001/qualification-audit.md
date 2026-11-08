@@ -668,3 +668,61 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Decision: Unverified — not counted.
 
 **Updated totals:** 3 qualified / 39 unverified / 62 excluded / 104 screened / 97 shortfall.
+
+
+### WH Training Center — unverified
+- Paid course: UNKNOWN — online/offline language and practical programmes are described, but course pricing/paid cohort not found.
+- Online delivery: PASS — public business listing says in-person and online.
+- Decision-maker: PARTIAL — Mohamed Haouchine appears on a LinkedIn profile sharing WH Training Center recruitment, but owner role is not confirmed.
+- Small/independent: UNKNOWN — team size not found.
+- No dedicated LMS: UNKNOWN — online delivery tool not specified.
+- Public contact: PASS — 0561 533 888; 0770 360 359; training.center.wh@gmail.com.
+- Current activity: PARTIAL — current business listing and recent social page; exact online cohort not found.
+- Sources: https://www.megabizdir.com/DZ/Algiers/65251-10/genre/191533400865548/ ; https://dz.linkedin.com/in/mohamed-haouchine-4879437b
+- Decision: Unverified — not counted.
+
+### SARL Insight Academy — unverified
+- Paid course: UNKNOWN — professional/language training advertised; current online course prices not found.
+- Online delivery: PASS — public page says in-person or remote worldwide.
+- Decision-maker: UNKNOWN — no owner/founder named; academy recruits trainers.
+- Small/independent: UNKNOWN — second branch and trainer recruitment indicate a team, but scale not established.
+- No dedicated LMS: UNKNOWN — online learner workflow not described.
+- Public contact: PASS — 0549 075 229; 0542 404 434; 0542 314 975; email on listing.
+- Current activity: PASS — 2026 posts and recruitment announcements.
+- Source: https://www.schoolandcollegelistings.com/DZ/Algiers/2219759861678176/SARL-Insight-Academy
+- Decision: Unverified — not counted.
+
+### My Corner — unverified
+- Paid course: UNKNOWN — online English classes advertised, but no course price or paid cohort evidence.
+- Online delivery: PASS — page explicitly says online English classes.
+- Decision-maker: UNKNOWN — teacher/owner not identified.
+- Small/independent: UNKNOWN.
+- No dedicated LMS: UNKNOWN.
+- Public contact: PARTIAL — page messaging only; no phone/email found.
+- Current activity: PASS — July 2026 content.
+- Source: https://www.findglocal.com/DZ/Oran/142191498970772/My-corner
+- Decision: Unverified — not counted.
+
+### Apprendre l'anglais par téléconférence — unverified
+- Paid course: UNKNOWN — teleconference English sessions described; no price/paid programme found.
+- Online delivery: PASS — page explicitly describes teleconference-based language learning.
+- Decision-maker: UNKNOWN.
+- Small/independent: UNKNOWN.
+- No dedicated LMS: UNKNOWN.
+- Public contact: PARTIAL — no public phone/email found.
+- Current activity: UNKNOWN.
+- Source: https://www.findglocal.com/DZ/Oran/65812-10/genre/2250/Formation
+- Decision: Unverified — not counted.
+
+### Haqo Business — unverified
+- Paid course: PARTIAL — public page says it has a course on selling clothing online and 72 current students, but no price or payment proof.
+- Online delivery: UNKNOWN — online course is implied by the business page but the learner delivery method is not specified.
+- Decision-maker: UNKNOWN.
+- Small/independent: UNKNOWN.
+- No dedicated LMS: UNKNOWN — website is live; learner access workflow not found.
+- Public contact: PARTIAL — website/page messaging; no public phone/email.
+- Current activity: PASS — June 2026 business posts.
+- Sources: https://www.megabizdir.com/DZ/Algiers/110870535390555/Haqo-business ; https://haqobusiness.online/
+- Decision: Unverified — not counted.
+
+**Latest reconciliation:** 3 qualified / 41 unverified / 67 excluded / 111 screened / 97 shortfall.
