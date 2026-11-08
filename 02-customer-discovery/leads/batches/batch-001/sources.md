@@ -3,7 +3,7 @@
 **Research date:** 2026-11-08  
 **Geography:** Algeria  
 **Target:** 100 new fully qualified prospects  
-**Outcome:** 1 qualified; 13 unverified; 27 excluded; shortfall 99
+**Outcome (latest reconciliation):** 3 qualified; 32 unverified; 58 excluded; 93 screened; shortfall 97
 
 ## Source coverage
 
@@ -243,3 +243,11 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Sila Academy:** first-party site offers 23 courses, structured learning paths and trainer/white-label academy platform services. Excluded as platform/provider. Sources: https://sila-academy.net/ ; https://sila-academy.net/courses ; https://sila-academy.net/learning-paths
 
 **Updated accounting:** 95 distinct businesses screened; 3 qualified; 33 unverified; 59 excluded; shortfall 97.
+
+
+## Latest reconciliation — 2026-11-08
+
+- **Almikatro — L-003:** first-party site confirms founder Achraf Sai, three specialist instructors, five live engineering courses, 150+ cumulative paying students, current November cohorts, published prices, Google Meet/Zoom live sessions, recordings, WhatsApp support and local payment methods. Qualified as L-003. Sources: https://almikatro.com/fr/about ; https://almikatro.com/fr/ ; https://almikatro.com/fr/courses ; https://almikatro.com/fr/contact
+- **The English Circle:** Ouedkniss ad advertises paid A1–B2, IELTS and conversation programmes at 6,500–8,000 DA per level, 48 live hours over six weeks, Google Meet and groups capped at six. Seller name Mohamed Elhadi Aidoud and email theenglishcircle.dz@gmail.com. Link-in-bio describes it as an online platform, so LMS status and current cohort require verification. Added to unverified queue. Sources: https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408 ; https://lnk.bio/The_English_circle
+
+**Latest accounting:** 93 distinct businesses screened; 3 qualified; 32 unverified; 58 excluded; shortfall 97.
