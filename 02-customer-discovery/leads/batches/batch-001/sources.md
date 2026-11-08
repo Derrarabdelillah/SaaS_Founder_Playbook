@@ -3,7 +3,7 @@
 **Research date:** 2026-11-08  
 **Geography:** Algeria  
 **Target:** 100 new fully qualified prospects  
-**Outcome:** 1 qualified; 10 unverified; 22 excluded; shortfall 99
+**Outcome:** 1 qualified; 13 unverified; 22 excluded; shortfall 99
 
 ## Source coverage
 
@@ -12,8 +12,10 @@
 - **LinkedIn — accessed.** Inspected named trainer/course-launch posts and company pages. Found Abdellatif Ben Kaida, DEEP ALGERIA, Smart Skill and other candidate signals. No additional qualified leads.
 - **Telegram — accessed.** Inspected public channels and course announcements. Found Medical Training in DZ, Rich Digital DZ, FuturesDZ and Amine Zeddoun/Zad Academy signals. Some were linked to a separate proprietary app/platform.
 - **Ouedkniss — accessed.** Searched online CCNA and paid online training listings. CorePath Academy ads were repeated across listings and merged into one business.
-- **SchoolAndCollegeListings — accessed.** Searched online courses, Zoom, Telegram, WhatsApp and paid training. Found Medical Training in DZ, Practice Science Academy, ABC School Ettafawok and Union of Education.
-- **Instagram — search-index queries attempted; profiles not directly inspected.** Direct profile access/indexing was insufficient. Do not treat this as a completed Instagram audit.
+- **SchoolAndCollegeListings — accessed.** Searched online courses, Zoom, Telegram, WhatsApp and paid training. Found Medical Training in DZ, Practice Science Academy, ABC School Ettafawok, Union of Education and Centre Rayane.
+- **Google Forms — accessed.** Inspected Centre Rayane's paid training pre-registration form and delivery options.
+- **B2BCO directory — accessed.** Found Diresk Energy's renewable-energy training/PVsyst listing; current first-party site primarily describes paid consultations.
+- **Instagram — search-index queries attempted; profiles not directly inspected.** Direct profile access/indexing was insufficient.
 - **Facebook — search-index queries attempted; pages not directly inspected.** Direct page access/indexing was insufficient.
 - **Meta Ad Library — not accessed** in this pass.
 - **YouTube/TikTok — search-index queries attempted.** TikTok access was blocked by robots; no comprehensive profile review was completed.
@@ -29,7 +31,10 @@
 - 2026-11-08 — LinkedIn: DEEP ALGERIA and Smart Skill company pages. Added two unverified training-provider candidates.
 - 2026-11-08 — Telegram: searched Algerian paid online courses, Telegram, DA, registration and trainer terms. Some results led to dedicated course apps.
 - 2026-11-08 — Ouedkniss: searched online CCNA and paid online training. Identified CorePath Academy; duplicate advertisements merged.
-- 2026-11-08 — SchoolAndCollegeListings: searched online courses, Zoom, Telegram and WhatsApp. Identified Medical Training in DZ, Practice Science Academy, ABC School Ettafawok and Union of Education.
+- 2026-11-08 — SchoolAndCollegeListings: searched online courses, Zoom, Telegram and WhatsApp. Identified Medical Training in DZ, Practice Science Academy, ABC School Ettafawok, Union of Education and Centre Rayane.
+- 2026-11-08 — Google Forms: inspected Centre Rayane's pre-registration form. Confirmed paid course, online/Zoom options and public contact; owner/platform/current cohort unresolved.
+- 2026-11-08 — Diresk Energy: inspected first-party website and B2BCO listing. Found paid online engineering consultations and PVsyst/renewable-energy training signals; structured course and owner-led operation unresolved.
+- 2026-11-08 — BLCI: inspected first-party programme and FAQ. Found paid hybrid football-analysis masterclass and named founder; current cohort has ended and platform use needs clarification.
 - 2026-11-08 — Business listings: searched online training centers, independent trainers and private academies. Twenty results were screened; most did not meet the current ICP.
 - 2026-11-08 — Final Google search: searched online course sellers using WhatsApp, Zoom, CCP and BaridiMob. Repeated CorePath listings merged; EduCours and Zakyr identified as learning platforms, not ICP customers.
 - 2026-11-08 — LinkedIn/first-party websites: inspected Limitless Learning, Pioneer School, Learning Academy, Netformaw and My Coach-in. Confirmed dedicated platform use or scale outside the small owner-led ICP; excluded.
@@ -47,6 +52,9 @@
 - Union of Education: https://www.schoolandcollegelistings.com/DZ/Algiers/101995451204675/
 - DEEP ALGERIA: https://dz.linkedin.com/in/deep-algeria-330a073aa
 - Smart Skill: https://www.linkedin.com/company/smart-skilldz
+- Centre Rayane: https://docs.google.com/forms/d/e/1FAIpQLSceePJH71eNt7ARx_TwGpaTB0jappq9XQcgSngoUOap2PfUCw/viewform
+- Diresk Energy: https://www.direskenergy.com/
+- BLCI: https://blci-platform.vercel.app/fr
 - 365English platform exclusion: https://www.schoolandcollegelistings.com/DZ/Tlemcen/255405622044640/The-365English
 - Zad Academy platform exclusion: https://t.me/s/amine_zeddoun
 - EduCours platform exclusion: https://www.educours.online/pricing.html
@@ -54,9 +62,9 @@
 
 ## Candidate accounting
 
-- Distinct businesses/brands screened after merging repeated listings: 33
+- Distinct businesses/brands screened after merging repeated listings: 36
 - Qualified: 1
-- Unverified candidates added/updated from this pass: 10
+- Unverified candidates added/updated from this pass: 13
 - Excluded: 22
 - New qualified leads: 1 / 100
 - Shortfall: 99
@@ -70,4 +78,4 @@
 4. Some course offers are old or seasonal; a historic paid offer is not proof of current activity.
 5. This pass is a verified research floor, not a complete census of Algerian course sellers.
 
-The next pass should prioritize direct first-party owner/platform checks for the ten candidates in the research queue, then expand discovery through Meta Ad Library and direct public social profiles if accessible.
+The next pass should prioritize direct first-party owner/platform checks for the thirteen candidates in the research queue, then expand discovery through Meta Ad Library and direct public social profiles if accessible.
