@@ -4,7 +4,7 @@
 
 | Lead ID | Business | Public channel | Personalization detail | Status | Last contact date | Last action / result | Next action | Due date |
 |---|---|---|---|---|---|---|---|---|
-| No leads generated yet | — | — | — | — | — | — | — | — |
+| L-001 | ZN Digital Coaching — Amina | WhatsApp 0781 73 84 13 | Founder-led e-commerce training; online cohort uses Google Meet with recorded sessions, videos and PDFs | Not contacted | Not applicable | Not contacted | User to send first discovery message and confirm exact workflow | Not set |
 
 ## Allowed statuses
 
