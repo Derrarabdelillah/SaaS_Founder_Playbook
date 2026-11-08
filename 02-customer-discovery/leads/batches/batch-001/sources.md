@@ -217,3 +217,10 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Drosly:** education operating system for academies/trainers, a SaaS platform rather than a prospect. Source: https://drosly.com/
 
 **Updated accounting:** 89 distinct businesses screened; 2 qualified; 29 unverified; 58 excluded; shortfall 98.
+
+
+## First-party online school discovery — 2026-11-08
+
+- **NEO VISION:** official website lists three paid 100% online programmes: graphic design (8,000 DA), video editing (10,000 DA), WordPress (12,000 DA), 7–9 guided sessions, projects, downloadable guides/resources and feedback. Contact page explicitly describes WhatsApp/form registration, private BaridiMob transfer, receipt sent through WhatsApp and course materials sent before first session; no LMS/member portal described. Public WhatsApp 0564 12 73 64 and email Neovisiondz@gmail.com. Owner/instructor identity and team size not found; added to unverified queue. Sources: https://neovisiondz.com/ ; https://neovisiondz.com/courses ; https://neovisiondz.com/contact
+
+**Updated accounting:** 90 distinct businesses screened; 2 qualified; 30 unverified; 58 excluded; shortfall 98.
