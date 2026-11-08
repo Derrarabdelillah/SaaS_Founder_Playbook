@@ -1,7 +1,7 @@
 # Qualification Audit — Batch 001
 
 **Audit date:** 2026-11-08  
-**Result:** 1 qualified / 13 unverified / 22 excluded  
+**Result:** 1 qualified / 12 unverified / 23 excluded  
 **Rule:** Every mandatory gate must pass with source-backed evidence. Unknown is not a pass.
 
 ## Qualified lead
@@ -125,20 +125,6 @@
 | Current activity | UNKNOWN | Same listing | Visible paid online course evidence is from 2022–2023 |
 **Decision:** Unverified — not counted.
 
-### Union of Education
-
-| Mandatory gate | Result | Evidence / URL | Notes |
-|---|---|---|---|
-| Algeria relevance | PASS | https://www.schoolandcollegelistings.com/DZ/Algiers/101995451204675/ | Algerian accredited school listing |
-| Own paid course | PASS | Same listing | Paid training offers advertised |
-| Online sales/delivery | PASS | Same listing | Live online courses via Telegram |
-| Small/independent owner-led operation | UNKNOWN | Same listing | Hiring three B2B salespeople suggests a larger operation; size not conclusively established |
-| Decision-maker identified | UNKNOWN | Same listing | No owner/founder identified |
-| No dedicated LMS/course-community platform | UNKNOWN | Same listing | Separate business listing describes an LMS; verify current system before reconsideration |
-| Public business contact route | PASS | Same listing | Public WhatsApp/phone: 0770 80 07 65; 0550 08 08 85 |
-| Current activity | PASS | Same listing | September 2026 online-course and recruitment posts |
-**Decision:** Unverified — not counted.
-
 ### DEEP ALGERIA / deep algeria academy
 
 | Mandatory gate | Result | Evidence / URL | Notes |
@@ -210,14 +196,14 @@
 
 ## Excluded candidates screened
 
-See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register and evidence. Twenty-two businesses/brands were excluded from the batch because they already use dedicated platforms, are platforms themselves, are too large/enterprise-oriented, are not online course sellers, or fail another mandatory ICP criterion.
+See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register and evidence. Twenty-three businesses/brands were excluded from the batch because they already use dedicated platforms, are platforms themselves, are too large/enterprise-oriented, are not online course sellers, or fail another mandatory ICP criterion.
 
 ## Batch audit summary
 
 - Distinct businesses/brands screened after merging repeated listings: 36
 - Qualified leads: 1
-- Unverified candidates: 13
-- Excluded candidates: 22
+- Unverified candidates: 12
+- Excluded candidates: 23
 - Duplicate listings merged: repeated CorePath Academy, ZN Digital Coaching and other multi-page results
 - Lead IDs assigned: L-001
 - Target shortfall: 99
