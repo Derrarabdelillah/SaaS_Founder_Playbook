@@ -295,3 +295,10 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Canny School:** current Ouedkniss store lists language and exam-preparation programmes but no online delivery evidence. Excluded. Source: https://www.ouedkniss.dz/store/10518/canny-school/accueil
 
 **Updated accounting:** 109 distinct businesses screened; 3 qualified; 42 unverified; 64 excluded; shortfall 97.
+
+
+## Independent English instructor discovery — 2026-11-08
+
+- **English With Miss Aya.Rbh:** SchoolAndCollegeListings page identifies a TEFL-certified English instructor and says online courses are delivered via Telegram and Zoom. Posts in October 2026 show current teaching activity, but no paid online course price or payment terms were found. Public phone on page appears to belong to associated school; direct contact/independent business status not verified. Added as unverified. Source: https://www.schoolandcollegelistings.com/DZ/Khenchela/107937862125281/English-With-Miss-Aya.Rbh
+
+**Updated accounting:** 113 distinct businesses screened; 3 qualified; 43 unverified; 67 excluded; shortfall 97.
