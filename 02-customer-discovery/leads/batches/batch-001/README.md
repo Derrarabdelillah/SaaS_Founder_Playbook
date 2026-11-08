@@ -9,17 +9,17 @@
 
 ## Result
 
-Research pass screened **33 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **36 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 1 |
-| Unverified candidates retained for follow-up research | 10 |
+| Unverified candidates retained for follow-up research | 13 |
 | Excluded candidates | 22 |
 | Qualified target | 100 |
 | Shortfall | 99 |
 
-Only L-001 passed every mandatory gate. The ten unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
+Only L-001 passed every mandatory gate. The thirteen unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
 
 ## Qualified lead
 
