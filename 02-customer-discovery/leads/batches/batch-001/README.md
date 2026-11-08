@@ -9,13 +9,13 @@
 
 ## Result
 
-Research pass screened **69 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **72 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 2 |
-| Unverified candidates retained for follow-up research | 27 |
-| Excluded candidates | 40 |
+| Unverified candidates retained for follow-up research | 28 |
+| Excluded candidates | 42 |
 | Qualified target | 100 |
 | Shortfall | 98 |
 
@@ -89,7 +89,7 @@ A further search pass screened five additional distinct providers:
 - Score: 90/100; confidence: High for ICP fit, medium for exact current pricing/cohort terms.
 - Status: Not contacted.
 
-**Updated totals:** 2 qualified / 27 unverified / 40 excluded / 69 distinct businesses screened. Shortfall: 98.
+**Updated totals:** 2 qualified / 28 unverified / 42 excluded / 72 distinct businesses screened. Shortfall: 98.
 
 
 ## Additional research queue additions — 2026-11-08
@@ -165,3 +165,12 @@ Updated totals: 2 qualified / 27 unverified / 35 excluded / 64 screened. Shortfa
 - **AcademiaTidz:** teacher/course marketplace platform, not an independent course seller. Excluded.
 
 Updated totals: 2 qualified / 27 unverified / 40 excluded / 69 screened. Shortfall: 98.
+
+
+## Latest directory research — 2026-11-08
+
+- **Iksir Al Loughat / École privée de langues étrangères, Formation & Conseil Humain SBA:** unverified. Public page advertises paid online TOEFL, English, IELTS, German and Excel courses via Zoom/online, with prices and public phone. Owner, current cohort and platform workflow unresolved.
+- **ULFR Académie:** excluded. First-party site reports 500 students, 22 experts, 72 courses, 200+ hours of video and a member learning portal with courses, exams, forums and replay access.
+- **RJ Events / InvestCare:** excluded. The page is for an event organiser promoting a guest-instructor medical masterclass, not its own independent course business.
+
+Updated totals: 2 qualified / 28 unverified / 42 excluded / 72 screened. Shortfall: 98.
