@@ -250,3 +250,19 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Founder/trainer/owner identity and operating scale are not published; no direct evidence of who runs the school.
 - Next action: Identify the instructor/owner behind the brand through public social profiles or company information before qualification.
 
+
+
+### Alem Aya Hanane — Aya's Courses
+- Evidence: First-party Google Site identifies Alem Aya Hanane as an Algerian auto-entrepreneur running her own online training business; she reports 30+ workshops. Paid online courses include Social Media Marketing (10,000 DA, 15 hours over 3 days, Google Meet, slides/materials, 50% deposit), Project Management (5,000 DA), Sports Nutrition (6,000 DA), Nutrition & Nutritional Therapy (8,000 DA), and Phytotherapy (5,000 DA).
+- Sources: https://sites.google.com/view/ayascourses/accueil ; https://sites.google.com/view/ayascourses/courses/social-media-managment ; https://sites.google.com/view/ayascourses/courses/project-managment
+- Public contacts: alemayahanane@gmail.com; +213 541 41 92 55.
+- Unresolved: The site describes live Google Meet delivery and downloadable materials but does not explicitly confirm that no separate learner portal is used. Confirm complete post-payment access workflow and current course dates.
+- Next action: Verify whether Google Meet, downloadable materials and direct contact are the complete learner workflow, with no LMS/course community.
+
+### MF Consulting — public-procurement training
+- Evidence: Ouedkniss advertises a paid 21-hour course on Algerian public procurement at 15,000 DA, 100% online via Google Meet, with practical case studies and instructor interaction.
+- Source: https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-marche-publics-100-en-ligne-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d57463176
+- Public contact: Ouedkniss seller messaging under “Mef consulting”; no phone/email found.
+- Unresolved: Listing cohort dates were 4–10 September 2026 and are now past; no current cohort, named owner, small owner-led scale or full post-payment learner workflow verified.
+- Next action: Verify whether MF Consulting is a small owner-led training business, whether a new cohort is active and how learners access content after payment.
+
