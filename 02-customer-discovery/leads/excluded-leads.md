@@ -5,10 +5,24 @@ Permanent or conditional exclusions. Check this file before every lead-generatio
 | Person / business | Identifier(s) | Reason | Evidence / context | Date recorded | Reconsideration rule |
 |---|---|---|---|---|---|
 | Zaid | Name; identity not confirmed with @zeyd.ferhat | Uses Mighty Networks; not ICP | User-reported prior conversation; approximately 150 students reported | 2026-11-08 | Reconsider only if user supplies materially new evidence that the business has stopped using the dedicated platform and wants to be reconsidered |
-| Ranobit Academy | Ranobit Academy | Own course catalogue and certificate-verification platform | Prior research sources: Prior research source refs: turn520841search0 and turn520841search3 (re-fetch current first-party URL before reconsideration) | 2026-11-08 | Excluded from current ICP |
-| Code 213 | Code 213 | Own course catalogue / learning resources / online payment and course content | Prior research source refs: turn520841search12 and turn520841search15 | 2026-11-08 | Excluded from current ICP |
-| DZ Business Academy / Kamal Ouchenir | Brand and founder | Explicit e-learning platform | Prior research source ref: turn601857search2 | 2026-11-08 | Excluded from current ICP |
-| Spira Hub | Spira Hub | Structured programme catalogue and application flow; excluded from target lead pool | Prior research source refs: turn520841search6 and turn520841search8 | 2026-11-08 | Reconsider only if new evidence establishes fit with all current ICP gates |
+| Ranobit Academy | Ranobit Academy | Own course catalogue and certificate-verification platform | Prior research refs: turn520841search0 and turn520841search3; re-fetch current first-party URL before reconsideration | 2026-11-08 | Excluded from current ICP |
+| Code 213 | Code 213 | Own course catalogue / learning resources / online payment and course content | Prior research refs: turn520841search12 and turn520841search15 | 2026-11-08 | Excluded from current ICP |
+| DZ Business Academy / Kamal Ouchenir | Brand and founder | Explicit e-learning platform | Prior research ref: turn601857search2 | 2026-11-08 | Excluded from current ICP |
+| Spira Hub | Spira Hub | Structured programme catalogue and application flow; excluded from target lead pool | Prior research refs: turn520841search6 and turn520841search8 | 2026-11-08 | Reconsider only if new evidence establishes fit with all current ICP gates |
+| 365English | 365English | Dedicated self-learning platform with structured courses, interactive tools and learner accounts; independent teachers are invited to use it | https://www.schoolandcollegelistings.com/DZ/Tlemcen/255405622044640/The-365English | 2026-11-08 | Excluded while using its own platform |
+| Zad Academy / Amine Zeddoun | @amine_zeddoun; @zededu | Paid course content and cohorts are promoted through the Zad app/platform | https://t.me/s/amine_zeddoun | 2026-11-08 | Excluded while course delivery uses the dedicated app |
+| Mohammed Benchaa / Somu Raqami | mohammedbenchaa.com | Course access code unlocks lessons through the seller's own course website; not a manual-only workflow | https://www.mohammedbenchaa.com/en/course/ | 2026-11-08 | Excluded from current ICP |
+| Younes Siyoucef | younessiyoucef.com | Online training includes video lessons, quizzes and an online course/community environment | https://younessiyoucef.com/formations/ | 2026-11-08 | Excluded while using dedicated course infrastructure |
+| Dakira Formations | Dakira Formations | Dedicated Dakira app and digital course ecosystem | https://fr.linkedin.com/posts/dakira-formations_formation-caneco-bt-activity-7415661015306084352-BN80 | 2026-11-08 | Excluded while using its own platform |
+| Dr Ahmed Halloub / Digital Trendz | ahmedhalloub.com | Large international consulting firm / enterprise training operation; not a small owner-led training business | https://www.ahmedhalloub.com/resume | 2026-11-08 | Excluded from current ICP |
+| Houssem Academy | Houssem Academy | Advertised programme is primarily in-person; remote option is consultation, not an online course offer | https://avantshop.online/lp/operateur | 2026-11-08 | Reconsider only if a current paid online course is evidenced |
+| Serir Gym & Nutrition | @serirgym | Online fitness coaching service, not a paid course/academy offer | https://www.findhealthclinics.org/DZ/Algiers/1924663424449162/Serir-gym-%26-nutrition | 2026-11-08 | Reconsider only if a distinct paid course business is launched |
+| Coach Sofiane | coachsofiane.com | Public site indicates US location and stale booking information; Algeria/current-activity gates fail | https://coachsofiane.com/ | 2026-11-08 | Reconsider only with current Algeria-based paid online course evidence |
+| AXIR | axir3.vercel.app | Paid online personal coaching packages, not an online course/academy offer | https://axir3.vercel.app/programs | 2026-11-08 | Reconsider only if a distinct paid course offer is launched |
+| Lilix Consulting | Lilix Consulting | Training appears to be a business line of a software/consulting agency; excluded by ICP rule | https://lilixconsulting.dz/ | 2026-11-08 | Reconsider only if training is shown to be a separate independent paid business |
+| Institut Najah | Institut Najah | France-based and advertises its own course platform/learning space; Algeria relevance fails | https://institut-najah.com/ | 2026-11-08 | Excluded from Algerian ICP |
+| Formaxi | Formaxi | Third-party education marketplace/platform; trainers using it already use a dedicated learning platform | https://formaxi.app/ | 2026-11-08 | Do not target trainers specifically operating their course business through this platform |
+| MMG | MMG | Own proprietary course platform | https://mmgmena.com/fr/community | 2026-11-08 | Excluded from current ICP |
 
 ## Contact suppression
 
@@ -20,7 +34,7 @@ Previously contacted people are not fresh leads. Their existing statuses and his
 - @truecode_space
 - M.A. Productions / M.A. Academy
 
-Do not infer identity matches. In particular, Zaid is not confirmed to be @zeyd.ferhat.
+Do not infer identity matches. In particular, Zaid is not confirmed to be @zeyd.ferhat. Amine Zeddoun / @amine_zeddoun is a separate person from Amine / @af.coder.
 
 ## Rules
 
