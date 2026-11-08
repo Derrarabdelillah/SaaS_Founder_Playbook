@@ -2,9 +2,9 @@
 
 **Status:** Extended research pass; target not met  
 **Target:** 100 new, fully qualified leads  
-**Qualified leads saved:** 3  
-**Shortfall:** 97  
-**Lead ID range:** L-001–L-003  
+**Qualified leads saved:** 4  
+**Shortfall:** 96  
+**Lead ID range:** L-001–L-004  
 **Run date:** 2026-11-08
 
 ## Result
@@ -13,19 +13,19 @@ Research pass screened **113 distinct businesses/brands** after merging repeated
 
   Outcome | Count |
 |---|---:|
-| New fully qualified leads | 3 |
-| Unverified candidates retained for follow-up research | 42 |
+| New fully qualified leads | 4 |
+| Unverified candidates retained for follow-up research | 41 |
 | Excluded candidates | 68 |
 | Qualified target | 100 |
-| Shortfall | 97 |
+| Shortfall | 96 |
 
-L-001, L-002 and L-003 passed every mandatory gate. The forty-two unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
+L-001, L-002, L-003 and L-004 passed every mandatory gate. The forty-one unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
 
 ## Qualified lead
 
 | Lead ID | Business | Offer | Public contact | Status |
 |---|---|---|---|---|
-| [L-001](./leads.csv) | ZN Digital Coaching — Amina | Paid online e-commerce training; 9,000 DA; Google Meet cohort and recorded sessions | WhatsApp: 0781 73 84 13 | Not contacted |\n| [L-002](./leads.csv) | Leela Home eLearning — Leila Khansaa Benamar | Online English programmes; 100-hour group pack publicly priced at 350 DA/hour; Google Meet and WhatsApp practice | Phone/WhatsApp: 0540 325 192; leelahome.elearning@gmail.com | Not contacted |\n| [L-003](./leads.csv) | Almikatro — Achraf Sai | Paid live engineering courses (ESP32, STM32, PCB, Arduino); 7,000–15,000 DA; Google Meet/Zoom, recordings and WhatsApp support | WhatsApp: +213 540 401 638 | Not contacted |
+| [L-001](./leads.csv) | ZN Digital Coaching — Amina | Paid online e-commerce training; 9,000 DA; Google Meet cohort and recorded sessions | WhatsApp: 0781 73 84 13 | Not contacted |\n| [L-002](./leads.csv) | Leela Home eLearning — Leila Khansaa Benamar | Online English programmes; 100-hour group pack publicly priced at 350 DA/hour; Google Meet and WhatsApp practice | Phone/WhatsApp: 0540 325 192; leelahome.elearning@gmail.com | Not contacted |\n| [L-003](./leads.csv) | Almikatro — Achraf Sai | Paid live engineering courses (ESP32, STM32, PCB, Arduino); 7,000–15,000 DA; Google Meet/Zoom, recordings and WhatsApp support | WhatsApp: +213 540 401 638 | Not contacted |\n| [L-004](./leads.csv) | Aya's Courses — Alem Aya Hanane | Paid online social media, project management and nutrition programmes; 5,000–10,000 DA; Google Meet/Zoom with downloadable materials | WhatsApp: +213 541 41 92 55; alemayahanane@gmail.com | Not contacted |
 
 **Qualification confidence:** Medium. The first-party site documents the Google Meet/replay, video/PDF and WhatsApp/payment workflow, with no separate course portal described. Confirm this exact workflow during discovery.
 
@@ -50,8 +50,8 @@ The qualification bar was not reduced to reach 100.
 
 | Status | Count |
 |---|---:|
-| Qualified leads | 3 |
-| Not contacted | 3 |
+| Qualified leads | 4 |
+| Not contacted | 4 |
 | Contacted — awaiting response | 0 |
 | Follow-up due | 0 |
 | Replied | 0 |
@@ -62,7 +62,7 @@ The qualification bar was not reduced to reach 100.
 
 ## Manual task
 
-Contact L-001, L-002 and L-003 manually. Start with a discovery conversation, not a product pitch. Confirm how enrolment, payments, learner records, course materials and access removal are handled. Do not assume that the workflow is painful or that the business wants software.
+Contact L-001, L-002, L-003 and L-004 manually. Start with a discovery conversation, not a product pitch. Confirm how enrolment, payments, learner records, course materials and access removal are handled. Do not assume that the workflow is painful or that the business wants software.
 
 
 ## Extended research addendum — 2026-11-08
@@ -216,10 +216,10 @@ Updated totals: 2 qualified / 30 unverified / 58 excluded / 90 screened. Shortfa
 ## Latest research additions — 2026-11-08
 
 - **Almikatro:** qualified as L-003. First-party site names founder Achraf Sai, three specialist instructors, five live courses and 150+ cumulative paying students. Current paid offers include ESP32, PCB, STM32 and beginner Arduino; delivery is live Google Meet/Zoom with recordings and WhatsApp support. No dedicated LMS is described. Public WhatsApp: +213 540 401 638.
-- **Aya's Courses / Alem Aya Hanane:** unverified. Independent auto-entrepreneur with several paid online courses and public contact; confirm that no dedicated learner portal is used.
+- **Aya's Courses / Alem Aya Hanane:** promoted to qualified lead L-004 after verifying paid online courses, auto-entrepreneur ownership, live Google Meet/Zoom delivery, downloadable materials and public contact. Confirm no private learner portal during discovery.
 - **MF Consulting:** unverified. Paid Google Meet public-procurement course advertised at 15,000 DA, but the published cohort ended in September and owner/scale/platform status remain unresolved.
 
-Updated totals: 3 qualified / 41 unverified / 67 excluded / 111 screened. Shortfall: 97.
+Updated totals: 4 qualified / 41 unverified / 68 excluded / 113 screened. Shortfall: 97.
 
 
 ## Additional online language provider — 2026-11-08
