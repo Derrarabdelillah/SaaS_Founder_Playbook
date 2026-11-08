@@ -100,3 +100,14 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - Additional searches covered LinkedIn profiles/posts, Instagram/Facebook indexed results, Ouedkniss training ads and Telegram public channels. Direct Instagram/Facebook/Meta Ad Library inspection remains incomplete; indexed results alone were not treated as direct profile verification.
 
 **Updated accounting:** 43 distinct businesses screened; 2 qualified; 14 unverified in Batch 001; 27 excluded; 98-lead shortfall.
+
+
+## Further search pass — 2026-11-08
+
+- **MF Consulting:** found paid online 21-hour public procurement course, 15,000 DA, delivered 100% via Google Meet; related 35-hour offer names Mohamed Meflah. Public email and WhatsApp verified on AlgerieAnnonces. Current cohort and small owner-led operation unresolved. Added to unverified queue. Sources: https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-marche-publics-100-en-ligne-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d57463176 ; https://www.algerieannonces.com/categorie/389/Formations/annonce/61146/Formation-March%C3%A9s-publics-et-cahier-des-charges.html
+- **Lingua Language Academy:** first-party site advertises 3,000–4,000 DA/month paid online language programmes, small groups, Telegram follow-up and recordings. Contact details published. Owner/team and delivery-platform checks unresolved. Added to unverified queue. Sources: https://linguacademy.org/ ; https://linguacademy.org/courses/spanish
+- **Linguamaster:** Ouedkniss and LinkedIn show an Algerian online language school with group/individual courses, 2–10 employee size signal and public phone/email. Founder and platform status unresolved. Added to unverified queue. Sources: https://www.ouedkniss.com.dz/ecoles-formations-formation-cours-de-langue-anglaise-english-courses-kouba-alger-algerie-d45609710 ; https://www.linkedin.com/company/linguamasterofficial
+- **Additional exclusions / not retained:** Ouedkniss result for Ly na was a job/training ad with no course price or business contact; not a lead. Older individual ads for Blender, web development and Houssem edinne were not promoted because current course and identity/contact evidence were inadequate. Repeated CorePath ads remained one business.
+- Searches covered Google-indexed LinkedIn, Ouedkniss, first-party websites, AlgerieAnnonces and Telegram. Direct Instagram/Facebook/Meta Ad Library inspection remains unavailable/incomplete.
+
+**Updated accounting:** 46 distinct businesses screened; 2 qualified; 17 unverified; 27 excluded; 98 shortfall.
