@@ -148,3 +148,14 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **BobTyphon:** Fibladi and Ouedkniss both show small-group online IT/data courses, but no phone/email was published and owner identity remains a pseudonymous seller. Existing unverified record retained; no duplicate added. Sources: https://shop.fibladi.com/fr/professionnels-au-service-des-particuliers/autres-services-et-specialistes-algerie.htm?q=formation+programmation+informatique ; https://www.ouedkniss.com/ecoles-formations-en-ligne-informatique-data-alger-centre-algerie-d53325197
 
 **Updated accounting:** 57 distinct businesses screened; 2 qualified; 22 unverified; 33 excluded; shortfall 98.
+
+
+## Further Ouedkniss / Fibladi pass — 2026-11-08
+
+- **HR Management:** Fibladi/Ouedkniss listing advertises 2,500 DA Beinx Paie training, 100% online via Google Meet. Seller is pseudonymous; no public phone/email; ad date December 2025. Added to unverified queue. Sources: https://www.ouedkniss.dz/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-logiciel-beinx-paie-%D8%A8%D8%AC%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d52725389 ; https://shop.fibladi.com/ar/algerie.htm?q=logiciel+paie
+- **Rahim Bradai:** Ouedkniss listing advertises 10,000 DA online Revit/BIM training. Seller name is published, but ad is December 2025 and no phone/email/current cohort was found. Added to unverified queue. Source: https://www.ouedkniss.dz/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-en-ligne-revit-%D8%A8%D9%86-%D8%B9%D9%83%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d45435979
+- **Cisco CCNA 1/2/3 instructor:** Ouedkniss advertises a Cisco official account and one-year class access. Excluded as likely dedicated platform use. Source: https://www.ouedkniss.dz/schools-training-formation-cisco-ccna-1-2-et-3-100-en-ligne-bejaia-algeria-d54256046?lang=en
+- **Fibladi Revit listing:** same Rahim Bradai Ouedkniss offer; treated as one seller, not duplicate.
+- **Beinx Paie listing:** HR Management brand retained as one seller; no duplicate from the broader Ouedkniss keyword result.
+
+**Updated accounting:** 60 distinct businesses screened; 2 qualified; 24 unverified; 34 excluded; shortfall 98.
