@@ -1,7 +1,7 @@
 # Qualification Audit — Batch 001
 
 **Audit date:** 2026-11-08  
-**Result:** 4 qualified / 41 unverified / 67 excluded  
+**Result:** 4 qualified / 42 unverified / 67 excluded  
 **Rule:** Every mandatory gate must pass with source-backed evidence. Unknown is not a pass.
 
 ## Qualified lead
@@ -558,7 +558,7 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - **Alem Aya Hanane / Aya's Courses:** promoted to qualified lead L-004 after first-party review of the full course format, owner/operator status, paid prices, live delivery tools and public contact. See the L-004 audit below.
 - **MF Consulting:** paid 15,000 DA, 21-hour public-procurement course via Google Meet; listing cohort ended September 2026, owner/scale/platform workflow unknown. Source: https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-marche-publics-100-en-ligne-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d57463176
 
-**Updated totals:** 4 qualified / 41 unverified / 67 excluded / 112 screened / 97 shortfall.
+**Updated totals:** 4 qualified / 42 unverified / 67 excluded / 113 screened / 97 shortfall.
 
 
 ### New unverified candidates — 2026-11-08
