@@ -174,3 +174,12 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Real instructor/founder identity; small owner-led operation; current active offer (ads date June 2026 and December 2025); no-platform workflow beyond Google Meet; actual seller contact.
 - Next action: Inspect seller profile and ask through the public listing whether the instructor is the owner and whether a current online cohort is active.
 
+
+
+### Dynamic Partners Algeria / Dynamic Education
+- Evidence: LinkedIn describes a small Algerian business consultancy and training office, founded 2021, company size 2–10 employees. Dynamic Education offers online professional training (treasury, invoicing, finance) with real case studies, exercises, PDF materials and certificates; earlier paid course offers were 8,500–9,500 DA. Spanish classes also offered online in small groups.
+- Sources: https://www.linkedin.com/company/dynamic-partners ; https://www.schoolandcollegelistings.com/DZ/Algiers/110609704917752/Dynamic-Education
+- Public contacts: 0659 17 13 75; dynamicpartners.office@gmail.com.
+- Unresolved: Whether Dynamic Education is a separately operated small academy or merely a training service line of the consulting bureau; current course price; whether delivery uses only live tools and PDFs or a dedicated learner platform.
+- Next action: Identify the training decision-maker and verify exact learner access workflow and current paid programme terms.
+
