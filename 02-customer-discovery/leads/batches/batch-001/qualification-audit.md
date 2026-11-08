@@ -460,3 +460,13 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Decision: Excluded — scale and dedicated learner platform fail ICP.
 
 **Updated totals:** 2 qualified / 27 unverified / 35 excluded / 64 screened / 98 shortfall.
+
+
+### New exclusions — platform or scale mismatch
+- **BrainerX:** own learning app and course catalogue; 11–50 employee company. Sources: https://www.wearetech.africa/fr/fils/tech-stars/l-algerien-dahou-meziane-forme-a-la-programmation-au-marketing-numerique-au-design-et-a-l-entrepreneuriat ; https://dz.linkedin.com/company/brainerx
+- **EFC Algérie:** paid course catalogue with login, account and own distance-learning platform. Sources: https://efc-dz.com/courses/ ; https://medav.net/fr/agreement/faq
+- **SmartnSkilled Algérie:** e-learning provider with self-paced video learning; excluded as platform/provider. Source: https://www.smartnskilled.com/
+- **Groupe Mouhassabati Online:** 150+ e-learning programmes through a platform partnership with Studi Digital Education. Source: https://dz.linkedin.com/company/groupemouhassabati-online
+- **AcademiaTidz:** teacher/course marketplace and online-learning platform. Source: https://academiatidz.com/pages/faq
+
+**Updated totals:** 2 qualified / 27 unverified / 40 excluded / 69 screened / 98 shortfall.
