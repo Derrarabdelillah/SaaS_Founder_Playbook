@@ -1,0 +1,29 @@
+# Manual Outreach Tracker — Batch 001
+
+**All leads begin as Not contacted.** Only the user can report a contact action. Never infer contact from a draft or research activity.
+
+| Lead ID | Business | Public channel | Personalization detail | Status | Last contact date | Last action / result | Next action | Due date |
+|---|---|---|---|---|---|---|---|---|
+| No leads generated yet | — | — | — | — | — | — | — | — |
+
+## Allowed statuses
+
+- Not contacted
+- Contacted — awaiting response
+- Follow-up due
+- Replied
+- Interview booked
+- Interview completed
+- Not interested
+- Not a fit
+- Do not contact
+
+## Manual workflow
+
+1. Use the public contact channel and factual personalization detail.
+2. Contact prospects manually; do not send identical mass messages.
+3. Tell ChatGPT the Lead ID and outcome after each contact or group of contacts.
+4. Update this tracker, the global dashboard and append-only outreach history.
+5. Respect refusals and do-not-contact requests.
+
+Interview status and problem validation are separate from outreach status and ICP qualification.
