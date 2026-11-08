@@ -15,7 +15,7 @@ Research pass screened **104 distinct businesses/brands** after merging repeated
 |---|---:|
 | New fully qualified leads | 3 |
 | Unverified candidates retained for follow-up research | 39 |
-| Excluded candidates | 62 |
+| Excluded candidates | 67 |
 | Qualified target | 100 |
 | Shortfall | 97 |
 
@@ -264,3 +264,12 @@ Updated totals: 3 qualified / 36 unverified / 62 excluded / 101 screened. Shortf
 - **Abdou Amine / abdou_amine:** unverified. 15,000 DA, six-day Power BI course offered online or in-person; public phone numbers found, but listing is July 2026 and identity/scale/platform status remain unresolved.
 
 Updated totals: 3 qualified / 39 unverified / 62 excluded / 104 screened. Shortfall: 97.
+
+
+## Additional screening — 2026-11-08
+
+Five more candidates were retained as unverified: WH Training Center, SARL Insight Academy, My Corner, Apprendre l'anglais par téléconférence and Haqo Business. Each has a public online-learning signal, but paid course terms, owner/operator, current activity, public contact and/or dedicated-platform status remain unresolved.
+
+Five further exclusions were recorded: E-Planet Algeria (own e-learning platform and international scale), English with Safa (donation/free project), Daridja avec Aya (Systeme.io course platform), Noor Academy (no online course evidence), and Zest Academy (no online delivery evidence).
+
+Updated totals: 3 qualified / 41 unverified / 67 excluded / 111 screened. Shortfall: 97.
