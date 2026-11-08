@@ -240,3 +240,13 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Whether the paid online language programmes are a distinct course business rather than school tutoring/exam support; actual online prices; owner/founder and team size; confirm no dedicated course platform; current cohort dates.
 - Next action: Identify the owner and verify a current paid online course and its post-payment delivery workflow.
 
+
+
+### NEO VISION — online IT training school
+- Evidence: First-party website advertises three paid 100% online programmes: graphic design (8,000 DA), video editing (10,000 DA), WordPress development (12,000 DA). Seven to nine guided sessions per programme, project work, downloadable guides/resources, feedback and certificate.
+- Sources: https://neovisiondz.com/ ; https://neovisiondz.com/courses ; https://neovisiondz.com/contact
+- Public contacts: WhatsApp 0564 12 73 64; Neovisiondz@gmail.com.
+- Workflow: registration by WhatsApp/form; BaridiMob transfer; learner sends receipt on WhatsApp; business confirms seat and sends materials before first session. No learner portal/LMS is described in the published workflow.
+- Unresolved: Founder/trainer/owner identity and operating scale are not published; no direct evidence of who runs the school.
+- Next action: Identify the instructor/owner behind the brand through public social profiles or company information before qualification.
+
