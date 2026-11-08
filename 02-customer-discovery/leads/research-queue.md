@@ -305,3 +305,12 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Ad dated 24 December 2025; no current course activity, independent business identity, no-LMS workflow or direct business contact confirmed.
 - Next action: Verify current cohort, seller identity and complete learner-access workflow.
 
+
+
+### BANX Engineering Algérie — Ilyas Rouag
+- Evidence: Ouedkniss store describes a mechanical-design/engineering bureau and lists paid SOLIDWORKS Pro training, including an online option at 19,900 DA for four days; course includes videos and PDF files. LinkedIn identifies Ilyas Rouag as a SOLIDWORKS trainer and publishes his business contact.
+- Sources: https://www.ouedkniss.com/store/24936/banx-engineering-algerie/ ; https://www.ouedkniss.dz/ecoles-formations-formation-professionnel-solidworks-personnalise-et-imprimante-3d-sur-place-en-ligne-cheraga-alger-algerie-d33812616 ; https://fr.linkedin.com/in/ilyas-rouag-5093a0139
+- Public contacts: 0657 00 19 33; rouagilyass@gmail.com.
+- Unresolved: Whether training is an independently operated course business or a service line of the engineering bureau; owner/founder and small-team status; no dedicated LMS status; current cohort dates and exact online learner workflow.
+- Next action: Verify the decision-maker, operating scale, current online course schedule and whether Google Meet/Zoom/files are the full learner workflow.
+
