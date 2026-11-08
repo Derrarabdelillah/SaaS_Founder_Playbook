@@ -9,17 +9,17 @@
 
 ## Result
 
-Research pass screened **51 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **53 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 2 |
-| Unverified candidates retained for follow-up research | 20 |
-| Excluded candidates | 29 |
+| Unverified candidates retained for follow-up research | 22 |
+| Excluded candidates | 30 |
 | Qualified target | 100 |
 | Shortfall | 98 |
 
-L-001 and L-002 passed every mandatory gate. The twenty unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
+L-001 and L-002 passed every mandatory gate. The twenty-two unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
 
 ## Qualified lead
 
@@ -89,7 +89,7 @@ A further search pass screened five additional distinct providers:
 - Score: 90/100; confidence: High for ICP fit, medium for exact current pricing/cohort terms.
 - Status: Not contacted.
 
-**Updated totals:** 2 qualified / 20 unverified / 29 excluded / 51 distinct businesses screened. Shortfall: 98.
+**Updated totals:** 2 qualified / 22 unverified / 30 excluded / 53 distinct businesses screened. Shortfall: 98.
 
 
 ## Additional research queue additions — 2026-11-08
@@ -117,3 +117,11 @@ Updated batch totals: 2 qualified / 18 unverified / 28 excluded / 48 screened. S
 - **AI DZ Academy:** excluded. Its terms identify an Algerian auto-entrepreneur operator and a proprietary learning platform with paid courses and learner accounts.
 
 Updated totals: 2 qualified / 20 unverified / 29 excluded / 51 screened. Shortfall: 98.
+
+
+## Additional screening — 2026-11-08
+
+- **Teach Me:** retained as unverified. Two online engineering-software course offers (AutoCAD 15,000 DA via Google Meet; Robot Structural Analysis one-to-one via Google Meet) were found. The seller's real instructor identity, current activity, owner-led scale and contact details are unknown.
+- **Santé Neutre:** excluded from this strict small owner-led ICP. Public pages describe an established institution with 1,000+ trained practitioners, multiple programmes and a 50+ learner exchange group.
+
+Updated totals: 2 qualified / 22 unverified / 30 excluded / 53 screened. Shortfall: 98.
