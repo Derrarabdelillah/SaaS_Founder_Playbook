@@ -251,3 +251,13 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **The English Circle:** Ouedkniss ad advertises paid A1–B2, IELTS and conversation programmes at 6,500–8,000 DA per level, 48 live hours over six weeks, Google Meet and groups capped at six. Seller name Mohamed Elhadi Aidoud and email theenglishcircle.dz@gmail.com. Link-in-bio describes it as an online platform, so LMS status and current cohort require verification. Added to unverified queue. Sources: https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408 ; https://lnk.bio/The_English_circle
 
 **Latest accounting:** 93 distinct businesses screened; 3 qualified; 32 unverified; 58 excluded; shortfall 97.
+
+
+## Additional screening — 2026-11-08
+
+- **ALTRUVIA:** first-party site lists paid programmes (financial education 8,000–12,000 DA; soft skills 12,000–18,000 DA; entrepreneurship 30,000–45,000 DA) and a Zoom online financial-education session dated 18 July 2026. No current online cohort, owner, scale or platform workflow verified; public contact phone numbers differ between pages. Unverified. Sources: https://www.altruvia-dz.com/formations ; https://www.altruvia-dz.com/contact
+- **Mohamed Akram Benali:** Ouedkniss listing dated 24 December 2025 advertises 4,000 DA web-development training via Zoom/Google Meet, small-group or individual. No current activity or direct contact. Unverified. Source: https://www.ouedkniss.com/ecoles-formations-formation-developpement-web-visio-angular-react-vue-html-css-javascript-typescript-ain-naadja-alger-alg-d53048372?lang=fr
+- **Initiative Academy:** first-party detailed catalogue labels programmes in-person; one online financial-education session was dated July 2026. Organization reports 423 active members, 38 courses and 17 companies. Excluded. Sources: https://www.initiativeacademy.dz/ ; https://www.initiativeacademy.dz/formations.html
+- **Samarsal:** only located paid online training post dates to February 2024; no current activity found. Excluded. Source: https://www.schoolandcollegelistings.com/DZ/T%C3%A9bessa/100917709351177/المؤسسة-الخاصة-المعتمدة-للتكوين-المهني-صمرصال
+
+**Updated accounting:** 99 distinct businesses screened; 3 qualified; 35 unverified; 61 excluded; shortfall 97.
