@@ -2,9 +2,9 @@
 
 **Status:** Extended research pass; target not met  
 **Target:** 100 new, fully qualified leads  
-**Qualified leads saved:** 2  
-**Shortfall:** 98  
-**Lead ID range:** L-001–L-002  
+**Qualified leads saved:** 3  
+**Shortfall:** 97  
+**Lead ID range:** L-001–L-003  
 **Run date:** 2026-11-08
 
 ## Result
@@ -13,13 +13,13 @@ Research pass screened **90 distinct businesses/brands** after merging repeated 
 
   Outcome | Count |
 |---|---:|
-| New fully qualified leads | 2 |
+| New fully qualified leads | 3 |
 | Unverified candidates retained for follow-up research | 30 |
 | Excluded candidates | 58 |
 | Qualified target | 100 |
-| Shortfall | 98 |
+| Shortfall | 97 |
 
-L-001 and L-002 passed every mandatory gate. The twenty-four unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
+L-001 and L-002 passed every mandatory gate. The thirty-one unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
 
 ## Qualified lead
 
@@ -209,3 +209,14 @@ Updated totals: 2 qualified / 29 unverified / 58 excluded / 89 screened. Shortfa
 - **NEO VISION:** retained as unverified. First-party website advertises three paid 100% online programmes at 8,000–12,000 DA, guided sessions, projects, downloadable materials and feedback. Payment and access workflow uses WhatsApp and BaridiMob; no learner portal is described. Public WhatsApp/email are available. The owner/instructor identity and operating scale are not published, so it cannot be qualified yet.
 
 Updated totals: 2 qualified / 30 unverified / 58 excluded / 90 screened. Shortfall: 98.
+
+
+| [L-003](./leads.csv) | Almikatro — Achraf Sai | Paid live engineering courses; ESP32 15,000 DA student price; Google Meet/Zoom, recordings and WhatsApp support | WhatsApp: +213 540 401 638 | Not contacted |
+
+## Latest research additions — 2026-11-08
+
+- **Almikatro:** qualified as L-003. First-party site names founder Achraf Sai, three specialist instructors, five live courses and 150+ cumulative paying students. Current paid offers include ESP32, PCB, STM32 and beginner Arduino; delivery is live Google Meet/Zoom with recordings and WhatsApp support. No dedicated LMS is described. Public WhatsApp: +213 540 401 638.
+- **Aya's Courses / Alem Aya Hanane:** unverified. Independent auto-entrepreneur with several paid online courses and public contact; confirm that no dedicated learner portal is used.
+- **MF Consulting:** unverified. Paid Google Meet public-procurement course advertised at 15,000 DA, but the published cohort ended in September and owner/scale/platform status remain unresolved.
+
+Updated totals: 3 qualified / 31 unverified / 58 excluded / 92 screened. Shortfall: 97.
