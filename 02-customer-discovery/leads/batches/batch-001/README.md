@@ -9,13 +9,13 @@
 
 ## Result
 
-Research pass screened **75 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **89 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 2 |
 | Unverified candidates retained for follow-up research | 29 |
-| Excluded candidates | 44 |
+| Excluded candidates | 58 |
 | Qualified target | 100 |
 | Shortfall | 98 |
 
@@ -89,7 +89,7 @@ A further search pass screened five additional distinct providers:
 - Score: 90/100; confidence: High for ICP fit, medium for exact current pricing/cohort terms.
 - Status: Not contacted.
 
-**Updated totals:** 2 qualified / 29 unverified / 44 excluded / 75 distinct businesses screened. Shortfall: 98.
+**Updated totals:** 2 qualified / 29 unverified / 58 excluded / 89 distinct businesses screened. Shortfall: 98.
 
 
 ## Additional research queue additions — 2026-11-08
@@ -183,3 +183,22 @@ Updated totals: 2 qualified / 28 unverified / 42 excluded / 72 screened. Shortfa
 - **Compass Training Center:** excluded; current 2026 offers are in-person only, with no online course delivery evidenced.
 
 Updated totals: 2 qualified / 29 unverified / 44 excluded / 75 screened. Shortfall: 98.
+
+
+## Broad directory and local-business screening — 2026-11-08
+
+Fourteen additional providers were screened:
+- **LingoLab+ Academy:** excluded; 2,400+ learners and an e-learning environment with live sessions, replays and 24/7 materials access.
+- **Essal Institute:** excluded; campus-based state BTS/bootcamps with an interactive learning platform and hybrid lab sessions.
+- **The Source — NLP Algeria:** excluded; public evidence shows in-person workshops/coaching, no current paid online course.
+- **Orbit Coworking & Training Space:** excluded; coworking/training-space operator, no independent online course business.
+- **Formini:** excluded; official IT/vendor training center, no small owner-led online course offer.
+- **Boost Training Center:** excluded; corporate/professional training center, no current online course evidence.
+- **IN Academy:** excluded; multi-domain professional training hub, no online course and owner-led scale evidence.
+- **Online Academy DZ:** excluded; school-support e-learning platform.
+- **British Council Algeria, Berlitz Algeria, Wall Street English:** excluded; large international language-school organisations/platforms.
+- **CNFEPD:** excluded; public national distance-learning institution.
+- **Chartered Managers:** excluded; international corporate training provider.
+- **Drosly:** excluded; education operating system/SaaS vendor.
+
+Updated totals: 2 qualified / 29 unverified / 58 excluded / 89 screened. Shortfall: 98.
