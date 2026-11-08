@@ -26,8 +26,8 @@
 - Duplicates/suppressed: 0
 - Excluded: 0
 - Unverified queue: 0
-- New qualified leads: 0 / 50
-- Shortfall: 50
+- New qualified leads: 0 / 100
+- Shortfall: 100
 
 ## Research limitations
 
