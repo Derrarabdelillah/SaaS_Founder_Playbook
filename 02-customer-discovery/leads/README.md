@@ -20,14 +20,14 @@
 
 | Batch | Date | Qualified leads | Lead IDs | Status |
 |---|---|---:|---|---|
-| [Batch 001](./batches/batch-001/) | 2026-11-08 | 2 | L-001–L-002 | Extended research pass; 17 unverified candidates; 27 excluded; 98 shortfall |
+| [Batch 001](./batches/batch-001/) | 2026-11-08 | 2 | L-001–L-002 | Extended research pass; 18 unverified candidates; 28 excluded; 98 shortfall |
 
 ## Global pipeline
 
 | Metric | Count |
 |---|---:|
 | Qualified leads generated | 2 |
-| Unverified candidates in research queue | 23 |
+| Unverified candidates in research queue | 24 |
 | Not contacted | 2 |
 | Contacted — awaiting response | 0 |
 | Follow-up due | 0 |
@@ -39,7 +39,7 @@
 | Problem-evidence cases | 0 |
 | Paid pilots | 0 |
 
-Update these totals from batch trackers and outreach history on every run. Do not treat a generated lead as contacted. The unverified queue includes seventeen candidates added/updated during Batch 001 plus six earlier candidate records/individual trainers; it is not a qualified-lead count.
+Update these totals from batch trackers and outreach history on every run. Do not treat a generated lead as contacted. The unverified queue includes eighteen candidates added/updated during Batch 001 plus six earlier candidate records/individual trainers; it is not a qualified-lead count.
 
 ## Existing records and suppression list
 
