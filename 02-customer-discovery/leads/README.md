@@ -20,13 +20,14 @@
 
 | Batch | Date | Qualified leads | Lead IDs | Status |
 |---|---|---:|---|---|
-| No generated batches yet | — | 0 | — | Awaiting first automated batch |
+| [Batch 001](./batches/batch-001/) | 2026-11-08 | 0 | None | Research pass completed; 9 unverified candidates; 100 shortfall |
 
 ## Global pipeline
 
 | Metric | Count |
 |---|---:|
 | Qualified leads generated | 0 |
+| Unverified candidates in research queue | 16 |
 | Not contacted | 0 |
 | Contacted — awaiting response | 0 |
 | Follow-up due | 0 |
@@ -38,7 +39,7 @@
 | Problem-evidence cases | 0 |
 | Paid pilots | 0 |
 
-Update these totals from batch trackers and outreach history on every run. Do not treat a generated lead as contacted.
+Update these totals from batch trackers and outreach history on every run. Do not treat a generated lead as contacted. The unverified queue includes nine candidates added/updated during Batch 001 plus seven earlier candidate records/groups; it is not a qualified-lead count.
 
 ## Existing records and suppression list
 
@@ -54,7 +55,7 @@ These records predate the batch CRM. Preserve their history and never include th
 | M.A. Productions / M.A. Academy | Initial message sent; awaiting response | Existing outreach |
 | Zaid | Not a fit; uses Mighty Networks | Dedicated platform; exclude, no migration pitch |
 
-**Identity rules:** Amine and @af.coder are the same person. Zaid and @zeyd.ferhat are not confirmed to be the same person.
+**Identity rules:** Amine and @af.coder are the same person. Zaid and @zeyd.ferhat are not confirmed to be the same person. Amine Zeddoun / @amine_zeddoun is a separate person from Amine / @af.coder.
 
 ## Qualification definitions
 
