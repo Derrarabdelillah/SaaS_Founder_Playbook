@@ -314,3 +314,25 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Whether training is an independently operated course business or a service line of the engineering bureau; owner/founder and small-team status; no dedicated LMS status; current cohort dates and exact online learner workflow.
 - Next action: Verify the decision-maker, operating scale, current online course schedule and whether Google Meet/Zoom/files are the full learner workflow.
 
+
+
+### Ilhem Bounoua — online WordPress training
+- Evidence: Ouedkniss ad advertises an online WordPress course for 22,000 DA, structured as six 3-hour sessions covering WordPress setup, Elementor, WooCommerce, blogging, SEO and deployment. Seller is named Ilhem Bounoua.
+- Source: https://www.ouedkniss.com/schools-training-formation-wordpress-en-ligne-gue-de-constantine-alger-algeria-d47844205?lang=en
+- Public contact: Ouedkniss seller messaging; no phone/email published.
+- Unresolved: Exact delivery tool, owner/decision-maker status, small independent operation, current cohort and dedicated LMS status.
+- Next action: Verify live online format, seller identity, contact details and complete post-payment workflow.
+
+### Khaled Seghirate — 3D/VFX online training
+- Evidence: Ouedkniss ads advertise paid online Nuke compositing (18,000 DA) and ZBrush 3D training (20,000 DA), each one month, eight sessions / six hours weekly; Zoom/Discord, exercises, homework and personalized corrections. First session free. Instructor claims 8+ years of 3D/VFX experience.
+- Sources: https://www.ouedkniss.com/ecoles-formations-formation-en-ligne-compositing-avec-nuke-alger-centre-algerie-d53072996 ; https://www.ouedkniss.com/schools-training-formation-en-ligne-zbrush-3d-alger-centre-algeria-d53077802
+- Public contacts: 0794 72 93 32; k.seghirate@gmail.com; Ouedkniss messaging.
+- Unresolved: Ads date December 2025; no current cohort or current activity verified; independent business/owner scale and no-LMS workflow not established.
+- Next action: Verify whether a current cohort exists and whether the trainer runs the course independently with Zoom/Discord and no dedicated platform.
+
+### Abdou Amine / abdou_amine — Power BI and data training
+- Evidence: Ouedkniss listing advertises a 15,000 DA, six-day Power BI course, online or in-person, individual or group; seller alias “abdou_amine”. Contact numbers 0557 98 03 91 and 0542 19 20 43. A possible same-seller listing for an ANAE-approved Power BI/Python/Data Science/SPSS/R training catalogue also appears, but seller identity is not conclusively matched.
+- Sources: https://www.ouedkniss.com/ecoles-formations-formation-power-bi-business-intelligence-ouled-fayet-alger-algerie-d53202266?lang=fr ; https://www.ouedkniss.com/formation-excel_services_ecoles-formations-r?lang=fr
+- Unresolved: Ad dated July 2026; current cohort, named owner, independent scale and full online access workflow unknown. Do not merge other “abdou_amine” offers until identity is confirmed.
+- Next action: Verify identity, current online cohort and whether Google Meet/Zoom/files are the complete learner workflow.
+
