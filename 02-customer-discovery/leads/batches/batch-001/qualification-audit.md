@@ -584,3 +584,32 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Decision: Unverified — not counted.
 
 **Latest reconciliation:** 3 qualified / 32 unverified / 58 excluded / 93 screened / 97 shortfall.
+
+
+### ALTRUVIA — unverified
+- Paid courses: PASS — public prices include financial education 8,000–12,000 DA, soft skills 12,000–18,000 DA and entrepreneurship 30,000–45,000 DA.
+- Online delivery: PARTIAL — financial education listed via Zoom, 20 hours, but published date was 18 July 2026 and is past.
+- Decision-maker: UNKNOWN.
+- Small/independent scale: UNKNOWN — site reports 200+ professionals and 15-seat cohorts, but ownership/team size not found.
+- No dedicated LMS: UNKNOWN.
+- Public contact: PASS — contact@altruvia-dz.com; homepage lists +213 560 30 76 41, contact page another number.
+- Current activity: PARTIAL — current site/catalogue but no current online cohort found.
+- Sources: https://www.altruvia-dz.com/formations ; https://www.altruvia-dz.com/contact
+- Decision: Unverified — not counted.
+
+### Mohamed Akram Benali — unverified
+- Paid course: PASS historically — Ouedkniss listing at 4,000 DA for web development training.
+- Online delivery: PASS historically — Zoom/Google Meet; individual/small groups, support and exercises.
+- Decision-maker: PARTIAL — seller name Mohamed Akram Benali.
+- Small/independent: UNKNOWN.
+- No dedicated LMS: UNKNOWN.
+- Public contact: PARTIAL — Ouedkniss seller messaging only.
+- Current activity: FAIL/UNKNOWN — listing dated 24 December 2025; no recent cohort found.
+- Source: https://www.ouedkniss.com/ecoles-formations-formation-developpement-web-visio-angular-react-vue-html-css-javascript-typescript-ain-naadja-alger-alg-d53048372?lang=fr
+- Decision: Unverified — not counted.
+
+### New exclusions
+- Initiative Academy — detailed catalogue says current programmes are in-person; only online finance session found was July 2026. Organization reports 423 active members, 38 courses and 17 companies. Sources: https://www.initiativeacademy.dz/ ; https://www.initiativeacademy.dz/formations.html
+- Samarsal vocational training establishment — only found online paid course post dated February 2024; no current activity. Source: https://www.schoolandcollegelistings.com/DZ/T%C3%A9bessa/100917709351177/المؤسسة-الخاصة-المعتمدة-للتكوين-المهني-صمرصال
+
+**Updated totals:** 3 qualified / 35 unverified / 61 excluded / 99 screened / 97 shortfall.
