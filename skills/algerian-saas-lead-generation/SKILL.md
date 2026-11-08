@@ -1,258 +1,270 @@
 ---
 name: algerian-saas-lead-generation
-description: Find and verify 50 qualified Algerian prospects matching the current independent online course trainer / small academy ICP. Use for rigorous multi-source lead generation, founder identification, prospect research, public business contact discovery, and prioritized outreach lists.
+description: Discover, verify, deduplicate, batch, and track 50 new qualified Algerian independent online-course businesses in the GitHub CRM. Use whenever the user runs lead generation, requests a new lead batch, or reports outreach activity.
 ---
 
-# Algerian SaaS Lead Generation
+# Algerian SaaS Lead Generation & GitHub CRM
 
-## Mission
+## 1. Mission and operating contract
 
-Build a source-backed list of **50 fully qualified Algerian prospects** for the user's current B2B SaaS discovery project. The required target is 50, not 'up to 50' and not 50 scraped names. Do not stop after finding 50 candidates: continue researching and verifying until 50 unique businesses pass every mandatory ICP gate. Search broadly and iteratively across source families, course categories, platforms, and public business communities. Never lower qualification standards, invent evidence, or count likely/unknown prospects as qualified to hit the target. If 50 cannot be verified after exhaustive reasonable research, state exactly how many passed, show the remaining gap, explain which qualification gate/source constraint prevented completion, and provide a separate unqualified research queue. A skill cannot guarantee that 50 qualifying businesses exist or expose enough public evidence; it must guarantee rigorous effort and honest reporting.
+On every run, deliver a batch target of **50 NEW, unique, fully qualified prospects** matching the current ICP, and persist the results to this repository's GitHub CRM. The user's manual responsibility is to contact the prepared prospects and report contact outcomes. The skill owns research, evidence verification, deduplication, qualification, prioritization, batch creation, CRM maintenance, and audit.
 
-## Current ICP (source of truth)
+**50 is a target, never a reason to weaken qualification.** Continue discovery and verification across available source families until 50 new prospects pass every mandatory gate or reasonable public research is exhausted. If fewer than 50 pass, save only the verified leads, report the exact count and shortfall, and keep unverified candidates in a separate queue. Never invent businesses, contacts, sources, founders, platform status, or evidence.
+
+Do not send messages, follow, connect, submit forms, book meetings, or contact prospects. The user's role is manual outreach.
+
+## 2. Current ICP — source of truth
 
 Independent Algerian trainers and small training academies that:
-1. Sell their **own courses or training programmes**.
-2. Sell or deliver at least part of the offer **online** (online course, remote cohort, live online classes, online membership, digital course access, or hybrid course with online components).
+1. Sell their **own paid courses or training programmes**.
+2. Sell or deliver at least part of the offer online (recorded course, remote cohort, live online class, membership, digital access, or hybrid offer with online components).
 3. Manage learner/course operations themselves or through a small team.
-4. Do **not** already use a dedicated course/LMS/community platform to run the offer.
+4. Do **not** already use a dedicated course/LMS/learning-community platform to run the offer.
+5. Have an identifiable owner, founder, trainer, or responsible decision-maker.
+6. Have at least one publicly available business contact route.
 
-### Exclude
-- Businesses that already operate their own proprietary course platform or dedicated LMS/course-community platform.
-- Businesses using third-party dedicated course/community platforms (e.g. Mighty Networks) to manage the course experience.
-- Purely in-person providers with no evidence of online selling or delivery.
-- Universities, public schools, general education institutions, marketplaces, and businesses that only resell another provider's courses.
-- Web-development agencies or software vendors unless they also independently sell training courses and meet every ICP condition.
-- Duplicate pages or multiple pages for the same founder/business.
+Exclude:
+- Businesses using their own proprietary course platform or a third-party dedicated LMS/course-community platform (including Mighty Networks). Do not pitch migration.
+- Offline-only providers, free-only creators, course resellers, marketplaces, universities, public schools, and general institutions outside the ICP.
+- Agencies/software vendors unless training is an independent paid business line that meets every gate.
+- Duplicates, inactive/outdated offers without current evidence, and previously contacted prospects.
+- Any person/business marked do-not-contact or previously excluded.
 
-**Important:** Do not exclude a prospect just because they use ordinary tools such as Instagram, Facebook, WhatsApp, Telegram, Google Forms, Google Drive, CCP/bank transfer, or a payment link. These are potential clues to a manual/disconnected workflow, not dedicated course platforms. Confirm what they actually use.
+Ordinary tools (Instagram, Facebook, WhatsApp, Telegram, Google Forms/Drive, spreadsheets, CCP/bank transfer, payment links, Google Meet, Zoom, Discord) are **not** dedicated course platforms by themselves.
 
-## What counts as evidence
+## 3. Non-negotiable qualification gates
 
-For every material qualification claim, store a public source URL and a short evidence note.
-- **Strong evidence:** first-party website/course page, public Instagram/Facebook/LinkedIn post, public course launch/enrolment post, public ad, founder statement, or direct user-confirmed conversation.
-- **Supporting evidence:** reputable directory, official registry/listing, event/speaker page, public review, partner page.
-- **Weak clue only:** bio keywords, follower count, generic "academy" name, likes, hashtags, old course announcement, or an unverified third-party directory.
+A prospect enters a qualified batch only when ALL are supported by evidence:
 
-Do not infer that a business sells online because it has an Instagram account. Do not infer platform absence merely because no platform is visible. Mark both as **Unknown** unless evidence supports the claim.
+| Gate | Required evidence |
+|---|---|
+| Algeria relevance | First-party evidence of being based in Algeria or actively selling to Algerian learners |
+| Own paid offer | Current/credible first-party evidence of the business's own paid course |
+| Online delivery/sales | Evidence of online course delivery, remote cohort, online access, online membership, or hybrid online component |
+| Small/independent operation | Evidence supporting solo trainer/small owner-led academy, not an unverified assumption |
+| Decision-maker | Owner/founder/trainer/operator identified and role sourced |
+| No dedicated platform | Credible direct evidence that the course is managed without a dedicated LMS/course-community platform; mere absence of a visible portal is NOT enough |
+| Contact route | At least one public business contact channel (official social DM, published business email/phone/WhatsApp, or contact form) |
+| Current activity | Recent activity or current course offer/registration signal; record date checked |
 
-### Evidence status
-- **Verified ICP:** Own course offer + online sales/delivery + no dedicated platform all supported by evidence.
-- **Likely ICP — needs confirmation:** Course and online delivery evidence exists, but platform/workflow status is unknown.
-- **Unqualified:** Fails an ICP criterion or is not a real active prospect.
-- **Insufficient evidence:** Not enough evidence to decide.
-- **Contacted / no response / replied / interview booked / interviewed / not interested / do not contact:** outreach states; never overwrite history.
+If any gate is unknown, classify as **Unverified — not counted**. If a gate fails, classify as **Excluded**. Public research may not prove platform absence; in that case ask the user to qualify it during discovery, but do not include that prospect in the 50 qualified batch. Never turn a likely lead into a qualified one to reach the target.
 
-## Lead generation methods and source map
+Evidence must be first-party wherever possible. Store each claim, exact URL, source type, date checked, what it proves, limitations, and confidence. A bio, follower count, generic academy name, hashtag, directory listing, or lack of a login link is not sufficient proof.
 
-Use multiple independent channels. Search in Arabic, Algerian Darija transliteration, French, and English. Search both exact phrases and specialty terms.
+## 4. Research coverage and iterative discovery
 
-### 1. Instagram discovery
-Search public accounts, posts, reels, hashtags, tagged collaborators, comments, and course announcements.
-Keyword examples:
-- Arabic: دورة تدريبية، تكوين عن بعد، تكوين اونلاين، دورة أونلاين، مدرب، مدربة، أكاديمية، التسجيلات مفتوحة، فوج جديد، تكوين في
-- French: formation en ligne Algérie, formation à distance, formateur indépendant, formatrice, academy, inscriptions ouvertes, nouvelle session, masterclass, bootcamp
-- English: online course Algeria, Algerian instructor, cohort, bootcamp, online training
-- Combine with verticals: coding, design, marketing, langues, photographie, montage vidéo, comptabilité, RH, beauté, cuisine, entrepreneuriat, IA, bureautique, etc.
+Search in Arabic, Algerian Darija transliteration, French, and English. Search a broad range of paid-course categories: software/coding, design, digital marketing, languages, photography, video editing, accounting, HR, beauty, cooking, entrepreneurship, AI, office skills, crafts, and other active training verticals.
 
-Follow trails from:
-- Course launch posts and registration announcements.
-- Trainers tagged by academies and guest instructors.
-- Students publicly tagging/recommending a trainer.
-- Accounts that repeatedly promote cohorts or paid programmes.
-- Public comment activity on posts about training and course launches.
+Use at least five relevant source families per batch where accessible:
+1. Instagram: public accounts, posts, reels, course launch announcements, tagged trainers, comments, bio links.
+2. Facebook: public pages, posts, events, public groups where accessible, connected pages.
+3. Meta Ad Library: Algeria, all ads; search formation, formation en ligne, دورة, تكوين, inscription, masterclass, bootcamp, تعلم, تدريب and specialty terms. Capture advertiser, ad/library URL, start date if shown, offer and destination.
+4. Google Search and Google Maps: first-party course pages, trainer sites, contact pages, current offers. Maps is a seed source only.
+5. LinkedIn: owner/founder/trainer profiles, current roles, course launch posts and business pages.
+6. YouTube and TikTok: paid course offers, launch posts, descriptions, pinned links and course destinations.
+7. Directories and registries as seed sources only: Ministry of Vocational Training, ONS, TKAWEN, GeoAlgeria, Formation-dz and relevant sector directories.
+8. Events, exhibitors, speakers, coworking/entrepreneur communities, alumni, partners and referrals.
+9. Competitor/substitute ecosystem: public mentions of course tools, Telegram/WhatsApp workflows and course delivery providers.
 
-Do not assume all trainers with high follower counts are good prospects.
+Useful seed references:
+- Meta Ad Library: https://www.facebook.com/ads/library/
+- TKAWEN: https://tkawen.com/fr/orgs and https://tkawen.com/fr/data
+- Ministry private institutions: https://mvet.gov.dz/المؤسات-الخاصة/
+- ONS: https://www.ons.dz/statistique/etat/AnalyseFormationEcoles.php
+- GeoAlgeria: https://geoalgeria.com/ar/data/docs/formation-professionnelle
 
-### 2. Facebook discovery
-Search public Facebook pages, public groups, events, posts, and course ads. Explore Algerian groups for training, entrepreneurship, skills, online learning, and each specialty. Search page transparency and connected Instagram pages where publicly available. Treat group membership or comments as discovery clues, not proof of buying intent.
+Search for signals such as current cohort openings, registration deadlines, repeated paid promotions, multiple courses, new online delivery, or public operational/admin hiring. Signals help prioritize but do not prove pain or willingness to pay.
 
-### 3. Meta Ad Library
-Use https://www.facebook.com/ads/library/ with country set to Algeria and category set to All ads. Search terms such as formation, formation en ligne, دورة, تكوين, inscription, masterclass, bootcamp, تعلم, تدريب, and specialty keywords.
-Record the advertiser/page, ad URL or library URL, creative/course claim, start date if shown, and public destination page. Active ads are a useful signal that the business is currently promoting an offer; an ad does not prove sales, revenue, or operational pain. Do not claim spend or performance from ordinary ad-library data.
+Do not claim that a source family was searched if it was inaccessible. Record access/indexing limitations and try alternate public routes. Search broadly, then follow source trails from discovered trainers, brands, tags, collaborators, events, ads and course links. Avoid repeating ineffective queries. A previous unverified candidate can be upgraded only when new evidence resolves its missing gate.
 
-### 4. Google Search and Google Maps
-Search course phrases, trainer names, city/wilaya + specialty, and local academy terms. Google Maps is useful for discovering physical training centres; only retain them if online course selling/delivery is separately verified. Follow websites to course pages, trainer biographies, contact pages, and social accounts.
+## 5. Mandatory pre-run CRM audit — before external research
 
-### 5. LinkedIn
-Search titles and keywords such as Founder, Co-founder, Owner, Formateur indépendant, Coach, Trainer, Directeur, Gérant, CEO, Founder & Instructor, plus formation/academy/course terms and Algeria locations.
-Inspect:
-- Founder/owner's current role and connection to the course brand.
-- Posts announcing a course, cohort, webinar, bootcamp, or enrolment.
-- Recent engagement with relevant training topics.
-- Comments by trainers and operators under industry posts.
-Use recent engagement as a prioritization signal, not as proof of ICP fit. Do not treat someone who merely likes a post as a qualified lead.
+Read these files from the repository's default branch before every generation run:
+- `02-customer-discovery/leads/README.md` (global index and legacy contacts)
+- All existing `02-customer-discovery/leads/batches/**` records, including lead tables and outreach logs
+- `02-customer-discovery/leads/excluded-leads.md`
+- `02-customer-discovery/leads/research-queue.md`
+- `02-customer-discovery/leads/outreach-history.md`
+- `01-icp/definition.md`
+- `14-evidence/quality-rules.md`
 
-### 6. YouTube and TikTok
-Search Algerian instructors publishing course previews, lessons, course launches, webinar invitations, and links to paid training. Inspect channel descriptions, recent video descriptions, pinned comments, link-in-bio destinations, and named course brands. A free-content creator is only a prospect if there is evidence of a paid course/training offer.
+If repository search/listing is available, enumerate all batch files; otherwise use the batch index and known batch paths, then verify any referenced records. Never assume a batch is empty because it is not in the index.
 
-### 7. Official and sector directories
-Use these as seed sources, not as proof of online delivery:
-- Algerian Ministry of Vocational Training and Education — private institutions: https://mvet.gov.dz/المؤسات-الخاصة/
-- ONS private accredited training-school statistics page: https://www.ons.dz/statistique/etat/AnalyseFormationEcoles.php
-- Historical DFP / MFEP directory reference: http://dfp.mfep.gov.dz/Welcome.aspx
-- Formation-dz directory reference: http://www.formation-dz.com
-- TKAWEN public verified organisations/trainers: https://tkawen.com/fr/orgs and https://tkawen.com/fr/data
-- GeoAlgeria vocational training dataset documentation: https://geoalgeria.com/ar/data/docs/formation-professionnelle
+Build a suppression/deduplication set using:
+- Lead ID, business/brand aliases, founder/owner name, website domain, public phone/email, Instagram/Facebook/LinkedIn/YouTube/TikTok handles and URLs.
+- Previously contacted, awaiting response, replied, interviewed, not interested, excluded and do-not-contact records.
+- Any prospect from the old tracker, even if its ICP fit is still unreviewed.
 
-Verify each directory entry against a current public course offer and online-delivery evidence. Directory counts may include public institutions, in-person centres, outdated records, and businesses outside this ICP. Never use directory totals as the number of qualified prospects.
+Do not include existing contacts as fresh prospects. If an old record later proves qualified, update its existing record; do not create a new lead or count it in a new-lead batch. Preserve all contact history and user notes.
 
-### 8. Events, communities, referrals, and partnerships
-Mine public speaker/exhibitor lists, training events, coworking communities, entrepreneurship events, bootcamp demo days, alumni pages, and partner pages. Ask current contacts for introductions to other independent trainers. Keep referral source and relationship context in the record. Do not misrepresent an introduction as a recommendation.
+Known prior records that must remain suppressed from new outreach unless the user explicitly changes their status:
+- Amine / @af.coder (same person; contacted, conversation done)
+- @yacine.off.dev (contacted)
+- @zeyd.ferhat (contacted; not confirmed to be Zaid)
+- @dynamis_sphere (contacted; follow-up sent; awaiting response)
+- @truecode_space (contacted; follow-up sent; awaiting response)
+- M.A. Productions / M.A. Academy (initial message sent; awaiting response)
+- Zaid (uses Mighty Networks; not a fit; excluded)
 
-### 9. Competitor and substitute ecosystem
-Find trainers/academies using or discussing course tools, payment collection, WhatsApp/Telegram groups, Google Forms, Drive, private groups, and access links. Use competitor directories, comparison pages, reviews, and public communities to discover businesses. **Exclude** confirmed users of dedicated LMS/course-community products under this ICP; do not pitch migration. Ordinary tools are not automatic exclusions.
+## 6. Research, verification and deduplication workflow
 
-### 10. Signal-based prospecting
-Prioritize prospects showing a recent, relevant signal:
-- New cohort or course launch.
-- Registration deadline or enrolment opening.
-- Repeated paid course promotion.
-- New online delivery offer.
-- Growing catalogue or multiple concurrent cohorts.
-- Public request for admin/support staff or teaching assistants.
-- Recent post about student management, payments, access, attendance, certificates, or support.
-- Relevant engagement on posts discussing course operations.
+1. Confirm current ICP, exclusions and batch number. Determine the next batch number from existing batch folders/index; never overwrite an existing batch.
+2. Run the pre-run CRM audit and create the suppression set.
+3. Discover a large candidate pool from at least five accessible source families. Do not assume 50 candidates are enough; verification will disqualify some.
+4. For every candidate, capture first-party course evidence, online-delivery evidence, owner/size evidence, platform evidence, activity signal, public contact route, and exact URLs.
+5. Investigate platform use specifically: website navigation, course portal/login, app links, community links, FAQs, course checkout, public posts, and direct statements. If platform absence cannot be established credibly, do not qualify.
+6. Identify founder/decision-maker using first-party About pages, LinkedIn, interviews, event bios, or direct confirmation. Never guess identity from a page name.
+7. Deduplicate by all identifiers listed in section 5. Merge related pages belonging to one business/founder. One business/operator = one lead.
+8. Validate contact details are deliberately published for business contact. Do not infer email formats or expose private contact details.
+9. Apply the scoring system below, but the score never overrides a failed mandatory gate.
+10. Continue searching and qualifying until 50 new leads pass or available evidence is exhausted. Maintain query/source log, candidate counts, exclusions and unresolved gates.
+11. Run the post-generation audit in section 11.
+12. Create a new batch folder and update the global index/CRM files in GitHub. Persist partial verified results if fewer than 50 pass; do not wait or fabricate.
+13. Report the GitHub commit(s), file links, actual verified count, shortfall, source coverage, and the user's manual contact task.
 
-Capture the signal date and source. A signal means “timely to investigate,” not “they have the problem.”
+## 7. Evidence scoring (100 points)
 
-## Research workflow
+- Own paid course offer: 0–25
+- Online sales/delivery: 0–25
+- Small independent / owner-led operation: 0–15
+- No dedicated platform credibly confirmed: 0–20
+- Decision-maker and public business contact route: 0–10
+- Recent relevant activity signal: 0–5
 
-1. Restate the ICP and exclusions before searching.
-2. Build a seed list from at least 5 different source families (e.g. Instagram, Facebook/Meta Ad Library, Google Search/Maps, LinkedIn, YouTube/TikTok, directories, events/referrals).
-3. Search across Algeria by specialty, language, platform, and business model. Do not require or include city/wilaya in the final lead records. Use location only as an optional search aid where it helps discover businesses.
-4. Deduplicate by business, founder, website, phone, and linked social profiles. Keep aliases and related accounts together.
-5. Verify each course offer using a first-party source.
-6. Verify online selling/delivery using a separate source if possible.
-7. Investigate platform usage. Search the website, course portal, app links, student login pages, community links, FAQs, and public posts. If no platform is visible, mark **Unknown**, not “No platform.”
-8. Identify the owner/founder/decision-maker from first-party About pages, LinkedIn, public interviews, event biographies, or direct confirmation. Do not guess from a page name.
-9. Collect only business contact details deliberately published for public business contact: business email, business phone/WhatsApp, website contact form, or official social DM. Never expose private personal data or infer email patterns.
-10. Score and rank. Only count a prospect toward the target of 50 when all mandatory ICP gates pass. Likely/unknown prospects belong in a separate research queue and never count toward 50.
-11. If fewer than 50 have passed, run additional discovery rounds: (a) broaden specialty keywords and synonyms in Arabic, French, English and Darija; (b) search every listed platform/source family independently; (c) follow public tags, collaborators, speakers, course affiliates and referrals; (d) inspect Meta Ad Library advertisers and landing pages; (e) search trainer names and course brands discovered in earlier rounds; (f) revisit official/sector directories only as seed sources; (g) search additional course verticals while preserving the same ICP. Keep a search log and avoid repeating the same ineffective queries. Continue until 50 pass or the available evidence is exhausted.
-12. Produce an evidence-backed report and CSV-ready table. Include search date and sources.
-13. Add the leads to the project's tracker only when the user asks to update it; preserve prior contact status and notes.
+Unknown = 0 pending verification. Do not award platform-absence points merely because no platform is visible. Only prospects passing every mandatory gate enter the qualified list. Sort qualified leads by evidence confidence, then score and recency. Score rationale must be auditable.
 
-## Qualification scoring (100 points)
+## 8. Required lead record
 
-Score evidence, not intuition:
-- Own paid course/training offer: 0–25
-- Online sales or delivery evidence: 0–25
-- Small independent operator / owner-led decision-making: 0–15
-- No dedicated platform confirmed: 0–20
-- Founder/decision-maker identified with a public business contact path: 0–10
-- Recent buying/operational signal: 0–5
+One record per business/operator. Required fields:
+- Lead ID (permanent global sequence: L-001, L-002, ...; never recycle IDs)
+- Batch ID and date added
+- Business/course brand and known aliases
+- Founder/owner/decision-maker and sourced role
+- Instagram, Facebook, LinkedIn, website/course page, YouTube/TikTok URLs where available
+- Course category and concise offer description
+- Own paid-course evidence: claim, URL, source type, date checked
+- Online delivery/sales evidence: claim, URL, source type, date checked
+- Small/independent evidence: claim, URL, source type, date checked
+- Platform/tools status and exact evidence; state why no dedicated platform is credibly established
+- Public business email, phone/WhatsApp, official contact form or social DM route
+- Preferred public contact channel
+- Recent signal, date and source
+- Qualification gate results (pass/fail/unknown) and score/rationale
+- Overall status: Qualified / Unverified / Excluded
+- Evidence confidence and unresolved caveats
+- One factual, non-creepy personalization detail for first outreach
+- Outreach status, last contact date, last action/result, next action and due date
+- Interview status, notes reference, problem-evidence status
+- Do not include city/wilaya in lead records or final output.
 
-For every unknown criterion, award **0 points pending verification** and show it as unknown; do not convert absence of evidence into evidence of absence. The “no dedicated platform” criterion may receive 20 only when verified through a credible source or direct conversation.
+For unavailable fields use **Not found** or **Unknown**, never blank.
 
-Suggested ranking:
-- 80–100: high-priority verified ICP (only if all mandatory ICP criteria pass).
-- 60–79: likely ICP; research or ask one qualifying question.
-- Below 60: low priority / insufficient evidence.
-- Any confirmed exclusion: mark **Not ICP** regardless of numeric score.
+## 9. GitHub CRM layout and batch rules
 
-## Required lead record
+Use this structure (create missing files/folders on first run):
 
-One row per unique business/operator:
-1. Lead ID
-2. Business / course brand
-3. Founder / owner / decision-maker name
-4. Role and evidence for identity
-5. Instagram URL
-6. Facebook page URL
-7. LinkedIn profile URL
-8. Website / course page URL
-9. YouTube / TikTok URL if relevant
-10. Course categories
-11. Evidence of own paid course
-12. Evidence of online sales/delivery
-13. Current platform / tools (Confirmed / Unknown)
-14. Dedicated platform exclusion check
-15. Public business email
-16. Public business phone / WhatsApp
-17. Preferred public contact channel
-18. Recent signal and date
-19. Source URLs for each key claim
-20. ICP status
-21. Evidence confidence
-22. Score and score rationale
-23. Contact status / last contact date / next action
-24. Notes and unresolved questions
+```
+02-customer-discovery/leads/
+  README.md                         # global CRM dashboard and batch index
+  batches/
+    batch-001/
+      README.md                     # batch summary and contact dashboard
+      leads.csv                     # 50 qualified records (or actual verified count)
+      qualification-audit.md        # gate-by-gate evidence for each lead
+      sources.md                    # source coverage and search log
+      outreach-tracker.md           # manual outreach state per lead
+  excluded-leads.md                 # permanent exclusion/suppression register
+  research-queue.md                 # candidates with unresolved gates
+  outreach-history.md               # append-only contact events
+```
 
-If a field is not public or not verified, write **Not found** or **Unknown**. Do not leave a misleading blank.
+- Create the next sequential batch folder (batch-001, batch-002, ...). Never overwrite or replace previous batch data.
+- Global Lead IDs continue across batches; batch numbers and lead IDs are distinct.
+- Save all qualified lead details and citations in GitHub, not only in the chat response.
+- Save unverified candidates separately in research-queue.md. Do not mix them into leads.csv or the 50 count.
+- Add confirmed exclusions to excluded-leads.md with reason, evidence and date. Do not repeatedly rediscover or re-contact them.
+- Keep outreach-history.md append-only: add events; never erase or rewrite historical events.
+- Update the global README with batch link, totals, lead ID range, current outreach status, last run date and any shortfall.
+- Update files sequentially when the same file is involved; fetch current content/SHA before updating. Do not claim a GitHub write succeeded unless the tool confirms it.
+- If GitHub write fails, preserve the research in the response and explicitly report which files were not saved.
 
-## 50-lead output requirements
+## 10. Outreach CRM — user performs all contact manually
 
-Deliver:
-- **A. Exactly 50 qualified leads** in the main table, sorted by qualification confidence and score. Every one must pass all mandatory ICP gates. If exhaustive research cannot verify 50, do not fabricate or dilute the list; report the exact verified count and shortfall prominently.
-- **B. Qualification audit** for every lead: evidence of own paid course, online selling/delivery, owner-led/small operation, and credible evidence that no dedicated platform is used.
-- **C. Top 10 to contact first**, with one specific reason and best public channel for each.
-- **D. Source coverage**: number found from each source family and gaps in the research.
-- **E. Excluded list** with exclusion reason (e.g. proprietary LMS, third-party dedicated platform, offline-only, no paid course evidence).
-- **F. Separate unverified research queue** for candidates that could not pass a mandatory gate; these do not count toward 50.
-- **G. Outreach-ready research snippets**: one factual personalization detail per lead, sourced and non-creepy.
-- **H. Search log**: query, platform/source, date, result count if available, what was learned, and next search expansion.
+Default status for a newly generated lead is **Not contacted**. Never mark a lead contacted based on research or on the fact that a message draft exists.
 
-Do not send messages, follow, connect, submit forms, or contact prospects. Lead discovery is research only unless the user separately authorizes outreach.
+Allowed contact statuses:
+- Not contacted
+- Contacted — awaiting response
+- Follow-up due
+- Replied
+- Interview booked
+- Interview completed
+- Not interested
+- Not a fit
+- Do not contact
 
-## Outreach and privacy rules
+For each contact event record:
+- Date (use the date the user supplies; if absent, ask or mark date not supplied)
+- Lead ID
+- Channel (Instagram DM, Facebook, LinkedIn, email, WhatsApp, phone, referral, other)
+- Action (first contact, follow-up, reply, interview booked, interview completed, refusal, etc.)
+- Exact outcome summary based on user-provided information
+- Next action and due date if stated
 
-- Use public business contact channels and respect platform terms and applicable privacy/marketing rules.
-- Do not scrape private groups, bypass access controls, collect sensitive personal data, or automate spam.
-- Do not mass-message all 50 with the same template.
-- Personalize outreach using a relevant public business signal, not invasive personal details.
-- For first contact, open naturally and ask about their course offer/delivery; do not pitch an unvalidated SaaS.
-- Log every touch and follow-up. Stop when asked, after a clear refusal, or when the contact is marked do-not-contact.
+When the user reports an action in natural language (e.g. “I contacted L-014 and they replied”), identify the lead, ask only for a missing essential detail, then update the lead's batch tracker, global dashboard and append-only outreach history. Do not invent dates or message contents. Preserve previous statuses/events.
 
-## Research foundation and learning sources
+Stop future outreach recommendations when a lead says no, is not interested, or is marked do-not-contact. Keep interview completion separate from ICP qualification and problem validation.
 
-Use these as method references, not as proof that the same conversion rates will apply in Algeria.
+## 11. Post-generation audit — must pass before delivery
 
-### Books
-- Jeb Blount, **Fanatical Prospecting** — daily prospecting discipline and multi-channel pipeline building. Publisher page: https://onlinelibrary.wiley.com/book/10.1002/9781119176305
-- Mike Weinberg, **New Sales. Simplified.** — finite target account lists, customer-focused sales story, and proactive prospecting. Publisher page: https://www.oreilly.com/library/view/new-sales-simplified/9780814431771/
-- Aaron Ross & Marylou Tyler, **Predictable Revenue** — outbound roles/process and repeatable pipeline systems. Treat older playbook assumptions as context, not an unquestioned modern template.
-- Marylou Tyler & other authors, **Predictable Prospecting** — ICP, target account profiles, account-based prospecting, and pipeline measurement. Publisher page: https://www.oreilly.com/library/view/predictable-prospecting-how/9781259835650/
+Audit every lead and every batch:
+- [ ] New lead is not present in any prior batch, old tracker, suppression list or contact history.
+- [ ] One unique business/operator; aliases merged.
+- [ ] Algeria relevance evidenced.
+- [ ] Own paid course offer evidenced.
+- [ ] Online selling/delivery evidenced.
+- [ ] Small/independent owner-led operation evidenced.
+- [ ] Decision-maker identified with evidence.
+- [ ] No dedicated LMS/community platform credibly confirmed; not inferred from absence of a link.
+- [ ] Current activity evidence checked.
+- [ ] Public business contact route verified.
+- [ ] Every key claim has a source URL and date checked.
+- [ ] Personalization detail is factual and sourced.
+- [ ] Score and rationale are consistent with evidence.
+- [ ] City/wilaya omitted.
+- [ ] No outreach was performed.
+- [ ] Batch ID, global Lead IDs and batch count are correct.
+- [ ] CSV, qualification audit, sources/search log and outreach tracker reconcile exactly.
+- [ ] Global CRM index and suppression/research queues updated without losing existing history.
 
-### Videos and practitioner libraries
-- Alex Hormozi, **Easiest Way To Get Your First 5 Clients (if you have no budget)** — warm outreach, content, cold outreach, and consistent activity. Video page/transcript: https://rosetta.to/u/alexhormozi/easiest-way-to-get-your-first-5-clients-if-you-have-no-budget
-- Alex Hormozi, **Watch This To Generate 1000s of Leads (In Any Niche)** — lead magnets/mini-offers for converting attention into leads. Video page/transcript: https://rosetta.to/u/alexhormozi/watch-this-to-generate-1000s-of-leads-in-any-niche
-- Josh Braun, **The Library** — free articles, podcasts, and videos on prospecting, cold email, personalization, objection handling, and selling without pitching: https://joshbraun.com/library/
-- Clay, **How to Generate B2B Leads: The Complete Playbook** — source, enrich, score, route, and refresh; signal-led research: https://www.clay.com/guides/how-to-generate-b2b-leads
-- GrowthFlare training library — practical lead-list, Clay enrichment, and outbound workflow videos: https://growthflare.io/trainings
+If any lead fails one gate, move it to the unverified queue or excluded register as appropriate; do not count it as qualified.
 
-### Founder case studies and communities
-- Marc Lou, **How to get your 1st customer for a micro-SaaS** — launch, personalized cold outreach, audience, and free tools/SEO: https://newsletter.marclou.com/p/how-to-get-your-1st-customer-for-a-micro-saas
-- Marc Lou, public LinkedIn summary of his four zero-budget marketing channels: https://www.linkedin.com/posts/marclouvion_if-you-have-1-product-0-audience-activity-7193267028802035712-B4zr
-- Indie Hackers, **How founders got their first 10, 100, and 1,000 customers** — cold outreach, network, direct visits, communities, and content: https://www.indiehackers.com/post/indie-hackers-share-how-they-got-their-first-10-100-and-1-000-customers-620ce768ba
-- Indie Hackers, **How we get customers** — targeting recent relevant engagement as a prospecting signal: https://www.indiehackers.com/post/how-we-get-customers-D7B4F8ifW6TXUAbjXBjX
-- Indie Hackers, **170 cold emails, 0 replies** — lesson about overly broad/wrong ICP and targeting founder-run smaller businesses: https://www.indiehackers.com/post/170-cold-emails-0-replies-heres-the-icp-mistake-i-made-and-what-finally-worked-bb2ccb7621
-- Marketing in Public, **Marc Lou's cold email experiment** — public directories, owner enrichment, CRM, calls, and short follow-up sequence. Treat reported revenue as founder-reported and note that period/recurring status may be undisclosed: https://marketinginpublic.lol/experiment/marc-lou-cold-email-80k-saas
-- Acquisition SaaS, **How SaaS founders actually land their first customers** — analysis of 540 public founder testimonials; useful directional evidence on communities, cold DMs/email, and direct outreach, not a controlled representative study: https://www.acquisition-saas.com/en/studies/saas-first-customers-channels
+## 12. Required run report
 
-### Method principles extracted from the sources
-1. Start with a narrow ICP and finite target-account list; do not start with mass scraping.
-2. Research the account and decision-maker; personalize with a relevant business detail.
-3. Look for timing/intent signals such as recent course launches, ads, posts, or relevant engagement.
-4. Use multiple channels: Instagram/Facebook DMs, LinkedIn, email, public business phone, referrals, events, and communities.
-5. Use short, benefit-oriented, human messages; avoid generic mass templates.
-6. Maintain a simple CRM with last touch, outcome, and next action.
-7. Follow up thoughtfully, but stop after refusal or do-not-contact.
-8. Test source quality and qualification criteria before scaling volume.
-9. Communities, relationships, and founder conversations are useful for discovery; do not confuse community activity with ICP qualification.
-10. Lead magnets, Product Hunt, SEO, and public launches are distribution tactics for later product/customer acquisition; they are not substitutes for identifying and interviewing this current ICP.
+Always return:
+1. Batch number and date.
+2. Number of new qualified leads saved (target 50) and shortfall if any.
+3. Lead ID range.
+4. Link to batch dashboard, leads CSV, qualification audit and source log.
+5. Top 10 to contact first, with one sourced reason and best public channel.
+6. Source-family coverage and access limitations.
+7. Counts of discovered candidates, qualified, unverified and excluded.
+8. Duplicate/suppression audit result.
+9. Global CRM totals and outreach statuses.
+10. Clear manual next action: user should contact the prepared leads. Do not ask them to re-research the leads.
 
-## Quality checklist before delivering the list
+## 13. Privacy and responsible prospecting
 
-- [ ] Every lead has a real business/person and at least one working public source URL.
-- [ ] Course offer is supported by evidence.
-- [ ] Online selling/delivery is supported by evidence.
-- [ ] Platform status is marked accurately; unknown is not treated as no platform.
-- [ ] Founder/owner identity is sourced, not guessed.
-- [ ] Public business contact path is sourced or explicitly marked Not found.
-- [ ] Duplicate businesses/accounts are merged.
-- [ ] Dedicated-platform users and offline-only providers are excluded.
-- [ ] Every lead has a reason for its score.
-- [ ] The main table contains 50 unique prospects only if all 50 pass every mandatory ICP gate; otherwise the exact shortfall is reported.
-- [ ] The research loop expanded across all useful source families and keyword variants before declaring the search exhausted.
-- [ ] City/wilaya is not required or included in the final lead records.
-- [ ] No outreach was sent without explicit authorization.
+Use public business contact information only. Respect platform terms and applicable privacy/marketing rules. Do not scrape private groups, bypass access controls, collect sensitive personal data, or automate spam. Do not send outreach. Personalize with public business signals, not invasive personal details. Stop contact after refusal or do-not-contact. Do not mass-message the same generic pitch to all prospects.
+
+## 14. Method references
+
+Use these as methods, not as evidence of Algerian market size or guaranteed conversion:
+- Jeb Blount, Fanatical Prospecting: https://onlinelibrary.wiley.com/book/10.1002/9781119176305
+- Mike Weinberg, New Sales. Simplified.: https://www.oreilly.com/library/view/new-sales-simplified/9780814431771/
+- Predictable Prospecting: https://www.oreilly.com/library/view/predictable-prospecting-how/9781259835650/
+- Josh Braun library: https://joshbraun.com/library/
+- Clay B2B lead generation guide: https://www.clay.com/guides/how-to-generate-b2b-leads
+- GrowthFlare training: https://growthflare.io/trainings
+- Marc Lou, first micro-SaaS customer: https://newsletter.marclou.com/p/how-to-get-your-1st-customer-for-a-micro-saas
+- Indie Hackers customer acquisition discussions: https://www.indiehackers.com/
