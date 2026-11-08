@@ -7,6 +7,7 @@
 | L-001 | ZN Digital Coaching — Amina | WhatsApp 0781 73 84 13 | Founder-led e-commerce training; online cohort uses Google Meet with recorded sessions, videos and PDFs | Not contacted | Not applicable | Not contacted | User to send first discovery message and confirm exact workflow | Not set |
 | L-002 | Leela Home eLearning — Leila Khansaa Benamar | WhatsApp 0540 325 192 / leelahome.elearning@gmail.com | One-person self-employed English training provider; Google Meet delivery and WhatsApp practice; professional English specializations | Not contacted | Not applicable | Not contacted | User to send first discovery message and confirm current package and learner-access workflow | Not set |
 | L-003 | Almikatro — Achraf Sai | WhatsApp +213 540 401 638 | Founder-led engineering academy; live ESP32/STM32/PCB/Arduino courses, Google Meet/Zoom recordings and monthly cohorts | Not contacted | Not applicable | Not contacted | User to send discovery message and confirm complete learner-access workflow and admin process | Not set |
+| L-004 | Aya's Courses — Alem Aya Hanane | WhatsApp +213 541 41 92 55 / alemayahanane@gmail.com | Algerian auto-entrepreneur; paid live online courses in social media marketing, project management and nutrition via Google Meet/Zoom | Not contacted | Not applicable | Not contacted | User to send discovery message and confirm current cohort and complete learner workflow | Not set |
 
 ## Allowed statuses
 
