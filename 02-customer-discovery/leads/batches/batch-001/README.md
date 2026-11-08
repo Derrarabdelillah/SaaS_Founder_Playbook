@@ -9,13 +9,13 @@
 
 ## Result
 
-Research pass screened **60 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **64 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 2 |
-| Unverified candidates retained for follow-up research | 24 |
-| Excluded candidates | 34 |
+| Unverified candidates retained for follow-up research | 27 |
+| Excluded candidates | 35 |
 | Qualified target | 100 |
 | Shortfall | 98 |
 
@@ -89,7 +89,7 @@ A further search pass screened five additional distinct providers:
 - Score: 90/100; confidence: High for ICP fit, medium for exact current pricing/cohort terms.
 - Status: Not contacted.
 
-**Updated totals:** 2 qualified / 24 unverified / 34 excluded / 60 distinct businesses screened. Shortfall: 98.
+**Updated totals:** 2 qualified / 27 unverified / 35 excluded / 64 distinct businesses screened. Shortfall: 98.
 
 
 ## Additional research queue additions — 2026-11-08
@@ -144,3 +144,13 @@ Updated totals: 2 qualified / 23 unverified / 32 excluded / 57 screened. Shortfa
 - **Cisco CCNA 1/2/3 instructor:** excluded because the offer includes an official account and one-year access to the class environment, indicating dedicated learner platform use.
 
 Updated totals: 2 qualified / 24 unverified / 34 excluded / 60 screened. Shortfall: 98.
+
+
+## Further first-party website screening — 2026-11-08
+
+- **Digital Campus Dz:** unverified. First-party website sells structured online courses through Google Meet, with recordings, Telegram community and replays in a personal space. Price, founder/scale and whether the personal space is a dedicated LMS are unresolved.
+- **Syllabus Learning Center:** unverified. First-party site lists 100% online adult English courses and subscription terms; LinkedIn lists 2–10 employees and recent activity. Price is a placeholder and learner platform status is unresolved.
+- **TEFLers Academy:** unverified. First-party site advertises a 120-hour self-paced online TEFL/TESOL course; founder Mohamed Amine Alliche and public contact are identified. Price, scale and LMS status unresolved.
+- **Engline Academy:** excluded. LinkedIn describes 11–50 employees, 100+ students and 30+ teachers; its site provides account-based video courses and platform functionality.
+
+Updated totals: 2 qualified / 27 unverified / 35 excluded / 64 screened. Shortfall: 98.
