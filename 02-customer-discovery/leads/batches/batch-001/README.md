@@ -9,7 +9,7 @@
 
 ## Result
 
-Research pass screened **111 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **112 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
@@ -19,7 +19,7 @@ Research pass screened **111 distinct businesses/brands** after merging repeated
 | Qualified target | 100 |
 | Shortfall | 97 |
 
-L-001, L-002 and L-003 passed every mandatory gate. The forty-one unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
+L-001, L-002 and L-003 passed every mandatory gate. The forty-two unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
 
 ## Qualified lead
 
@@ -280,7 +280,7 @@ Updated totals: 3 qualified / 41 unverified / 67 excluded / 111 screened. Shortf
 - **Linguamaster:** unverified. LinkedIn describes a 2–10 employee online language school founded 2024; Ouedkniss lists one-to-one/group online English and Business English, with phone/email. Prices and complete learner access workflow not confirmed.
 - **Lingua Language Academy:** unverified. First-party site lists paid online language classes at 3,000–4,000 DA/month, small groups, Telegram follow-up, PDFs and recordings on request; public phone/email. Owner, scale and exact learner workflow unknown.
 
-Updated totals: 3 qualified / 42 unverified / 64 excluded / 109 screened. Shortfall: 97.
+Updated totals: 3 qualified / 42 unverified / 67 excluded / 112 screened. Shortfall: 97.
 
 
 ## Language-center screening — 2026-11-08
@@ -289,4 +289,4 @@ Updated totals: 3 qualified / 42 unverified / 64 excluded / 109 screened. Shortf
 - **Essal Institute:** excluded. First-party site describes a student portal, course materials/progress, student services and student cards; broad multi-division institute outside small owner-led ICP.
 - **Canny School:** excluded. Current public listings show language/exam-preparation courses but no online delivery evidence.
 
-Updated totals: 3 qualified / 42 unverified / 64 excluded / 109 screened. Shortfall: 97.
+Updated totals: 3 qualified / 42 unverified / 67 excluded / 112 screened. Shortfall: 97.
