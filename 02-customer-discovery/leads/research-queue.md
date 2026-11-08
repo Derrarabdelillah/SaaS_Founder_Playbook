@@ -372,3 +372,19 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Public contact: Website/page messaging; no public phone/email found in indexed sources.
 - Unresolved: Course price; founder/trainer identity; learner access workflow and whether a dedicated platform is used; current cohort after June 2026.
 - Next action: Identify the course owner and public business contact and inspect the learner-access workflow.
+
+
+### Linguamaster — online language school
+- Evidence: Ouedkniss listing describes an online English language school offering one-to-one and group courses, needs assessment and level testing; Business English and conversation club listings also exist. LinkedIn identifies Linguamaster as a 2–10 employee language school founded 2024, with recent teacher recruitment.
+- Sources: https://www.ouedkniss.dz/ecoles-formations-formation-cours-de-langue-anglaise-english-courses-kouba-alger-algerie-d45609710 ; https://www.linkedin.com/company/linguamasterofficial ; https://www.ouedkniss.com/schools-training-business-english-course-cours-anglais-daffaires-kouba-alger-algeria-d53276567?lang=en
+- Public contacts: 0799 64 08 38; contact@linguamaster.co.
+- Unresolved: Public course prices are placeholders/quote-based; no named founder; exact online tools and complete learner access workflow not stated; confirm no dedicated learner portal.
+- Next action: Verify paid monthly/group pricing, founder, cohort activity and post-payment learner access.
+
+### Lingua Language Academy — linguacademy.org
+- Evidence: First-party site advertises paid 100% online English/French/Spanish/German classes; prices 3,000–4,000 DA/month; small groups; Telegram follow-up; PDFs/digital books; recordings on request; 2-month levels and certificate.
+- Sources: https://linguacademy.org/ ; https://linguacademy.org/courses/spanish
+- Public contacts: +213 655 029 719; acadlingua@gmail.com; Telegram @Linguaacademy31 / @acadlingua.
+- Unresolved: No founder/decision-maker or staff size published; current cohort dates not shown; no dedicated LMS described but confirm full access workflow and whether any private course portal exists.
+- Next action: Identify the owner and confirm current paid enrolments, group size and whether Telegram/PDF/recordings are the full learner workflow.
+
