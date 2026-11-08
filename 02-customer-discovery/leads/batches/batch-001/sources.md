@@ -199,3 +199,21 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Compass Training Center:** September 2026 listings show marketing, bureautique and language offers in-person at its site; no online delivery evidenced. Excluded. Source: https://www.schoolandcollegelistings.com/DZ/Beja%C3%AFa/1757476041225460/Compass-Training-Center
 
 **Updated accounting:** 75 distinct businesses screened; 2 qualified; 29 unverified; 44 excluded; shortfall 98.
+
+
+## Broad business-directory screening — 2026-11-08
+
+- **LingoLab+ Academy:** first-party pages show live online programmes, replay, 24/7 materials access, dedicated e-learning page and 2,400+ learners. Excluded on scale/platform. Sources: https://www.lingolab.space/fr/e-learning ; https://www.lingolab.space/fr
+- **Essal Institute:** first-party pages show hybrid/on-campus programmes, interactive sandbox learning platform and 12-week bootcamps; excluded. Sources: https://essal.dz/en/trainings ; https://essal.dz/en/course/fsjs-bootcamp
+- **The Source — NLP Algeria:** public LinkedIn event describes in-person NLP/hypnosis workshop with trainer Nadjib MIZI; no online paid course found. Excluded. Source: https://fr.linkedin.com/posts/imene-benzaid-ab11a243_bonjour-cher-r%C3%A9seau-un-%C3%A9v%C3%A9nement-exceptionnel-activity-7175442370748936193-t8nV
+- **Orbit Coworking & Training Space:** coworking and training-room rental; no own paid online course evidence. Excluded. Source: https://www.orbit-dz.com/
+- **Formini:** official IT/vendor training and certification center; no small owner-led online course offer. Excluded. Source: https://formini.com/
+- **Boost Training Center:** professional/corporate training center; no current paid online course evidence. Excluded. Source: https://www.boosttrainingcenter.com/
+- **IN Academy:** scheduled vocational/professional training and corporate custom courses; no online course or small owner-led scale evidence. Excluded. Source: https://in-academy.dz/formations/particulier
+- **Online Academy DZ:** first-party school-support e-learning platform. Excluded. Source: https://www.onlineacademy-dz.com/
+- **British Council Algeria, Berlitz Algeria, Wall Street English:** international education chains offering online learning; excluded from the small independent trainer ICP. Sources: https://www.britishcouncil.dz/en/english/learn-online ; https://www.berlitz.com/ ; https://www.wallstreetenglish.com/
+- **CNFEPD:** public national distance-learning provider with 40,000+ users and its own LMS; excluded. Source: https://cnepd.edu.dz/
+- **Chartered Managers:** multi-country corporate training provider; excluded. Source: https://www.chartered-managers.com/dz/
+- **Drosly:** education operating system for academies/trainers, a SaaS platform rather than a prospect. Source: https://drosly.com/
+
+**Updated accounting:** 89 distinct businesses screened; 2 qualified; 29 unverified; 58 excluded; shortfall 98.
