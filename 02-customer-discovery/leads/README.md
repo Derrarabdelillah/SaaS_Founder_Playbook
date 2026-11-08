@@ -7,7 +7,7 @@
 ## How this CRM works
 
 - Every lead-generation run creates a new numbered batch under [batches](./batches/).
-- Each batch targets **50 new, fully qualified prospects**. Fewer are saved if fewer pass every gate; qualification standards are never weakened.
+- Each batch targets **100 new, fully qualified prospects**. Fewer are saved if fewer pass every gate; qualification standards are never weakened.
 - Global Lead IDs are permanent and sequential (L-001, L-002, ...). Never recycle an ID.
 - Previous batches, contacted leads, excluded prospects and do-not-contact records are checked before every run.
 - New leads start as **Not contacted**. The user performs all outreach manually.
