@@ -109,3 +109,11 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Public contact route: Ouedkniss message to seller profile “BobTyphon”; no public phone or email was exposed in the listing.
 - Unresolved: Explicit course price/payment proof; seller's real name and decision-maker identity; current active cohort; whether the delivery workflow uses only live online tools or a dedicated platform.
 - Next action: Find the seller's linked YouTube channel/identity and a current paid course announcement; do not qualify from this ad alone.
+
+
+### Douaa Moussaoui — DIALux evo online training
+- Evidence: LinkedIn post advertises a practical online DIALux evo course for engineers/technicians, delivered through Google Meet, priced at 9,500 DA; registration via a WhatsApp group.
+- Source: https://dz.linkedin.com/in/douaa-moussaoui-99320319a
+- Public contact route: WhatsApp registration link in the LinkedIn post; phone not exposed in the indexed post.
+- Unresolved: Whether Douaa operates this as an independent small training business rather than an occasional side offer; exact current cohort date; confirmation that Google Meet/WhatsApp are the entire learner workflow and no separate platform is used.
+- Next action: Inspect the linked WhatsApp registration destination and any first-party course page; identify current cohort details and owner/operator setup. Do not count until resolved.
