@@ -149,3 +149,19 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Unresolved: Offer's stated April 2026 start date has passed; no newer cohort verified; founder/owner identity and small owner-led scale unknown; no-platform workflow not explicitly confirmed beyond WhatsApp support.
 - Next action: Check for a current cohort and identify the operator before qualification.
 
+
+
+### Guessar Ines — SketchUp online training
+- Evidence: Ouedkniss ad advertises an eight-session (2.5 hours each) 100% online SketchUp course via Google Meet, with practical projects, recordings, support and resources.
+- Source: https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-sketchup-en-ligne-%D8%A7%D9%84%D8%A8%D9%84%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d57265296
+- Public contact route: Ouedkniss seller messaging under “guessar ines”; no phone/email published.
+- Unresolved: Listed price 70 DA appears likely a placeholder and real course price is not stated; no named business/founder or independent scale proof; current cohort and full post-payment access workflow unknown.
+- Next action: Verify actual price, current cohort, business identity and delivery workflow via seller messaging/profile before qualification.
+
+### Khawla — online programming classes for children
+- Evidence: Ouedkniss ad offers monthly online programming lessons for ages 8–17 via Zoom/Google Meet, including Python, HTML/CSS, JavaScript and Scratch; monthly prices from 2,800–4,000 DA; weekly materials and individual follow-up.
+- Sources: https://www.ouedkniss.com/ecoles-formations-cours-de-programmation-pour-enfants-et-adolescents-9-17ans-en-ligne-google-meet-jijel-algerie-d55687984 ; https://www.ouedkniss.dz/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%AF%D8%B1%D9%88%D8%B3-%D8%AF%D8%B9%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d56024464
+- Public contact: khawla1377@gmail.com; Ouedkniss messaging under khawla1307.
+- Unresolved: Course vs recurring tutoring classification; no real name or independent training-business scale; latest visible offers May/June 2026 and current cohort not confirmed; no-platform workflow not fully established.
+- Next action: Verify whether Khawla runs a structured paid course business (not only tutoring) and whether the same online workflow remains active.
+
