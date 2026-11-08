@@ -559,3 +559,14 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - **MF Consulting:** paid 15,000 DA, 21-hour public-procurement course via Google Meet; listing cohort ended September 2026, owner/scale/platform workflow unknown. Source: https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-marche-publics-100-en-ligne-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d57463176
 
 **Updated totals:** 3 qualified / 30 unverified / 58 excluded / 91 screened / 97 shortfall.
+
+
+### New unverified candidates — 2026-11-08
+- **NextStep Academy:** Paid online courses and Google Meet delivery are evidenced, but owner, scale and learner platform are unknown; course pages conflict with FAQ wording about in-person delivery. Sources: https://nextstep-academy.space/ ; https://nextstep-academy.space/pages/full-stack ; https://nextstep-academy.space/pages/contact-us
+- **AZ.ENGLISH Academy:** Ouedkniss listing evidences paid Google Meet English lessons at 600–900 DA and 100+ learners, but no named trainer, direct phone/email or platform workflow. Source: https://www.ouedkniss.com/ecoles-formations-cours-danglais-en-ligne-enseignant-international-tefol-certified-ielts-band-80-bir-el-djir-oran-algerie-d57466938
+- **Algeria English Academy:** First-party website evidences live online English lessons and two Algerian contact numbers, but paid pricing, owner, scale and platform status are unknown. Source: https://algeriaenglishacademy.com/
+
+### New exclusion
+- **Sila Academy:** first-party site lists 23 courses, structured learning paths, course lessons/modules and an online trainer / white-label academy platform offer. Excluded as a platform/provider, not an ICP customer. Sources: https://sila-academy.net/ ; https://sila-academy.net/courses ; https://sila-academy.net/learning-paths
+
+**Updated totals:** 3 qualified / 33 unverified / 59 excluded / 95 screened / 97 shortfall.
