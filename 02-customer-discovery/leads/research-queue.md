@@ -445,3 +445,26 @@ These ten records were added to the qualified CSV as L-009–L-018. The scope in
 - **L-018 Mohammed Benchaa / Somu Raqami:** paid online Social Media Marketing Strategies course; Algerian access via 5,000 DZD BaridiMob payment and access code; founder identified on Somu Raqami site. https://mohammedbenchaa.com/en/course/ ; https://somuraqami.dz/en/
 
 Next action for all: verify the current offer with the creator, then conduct discovery on learner operations. Do not assume the listed audience/enrolment counts are paying customers or that a SaaS problem exists.
+
+
+## E-commerce batch screening — 2026-11-08 (not counted as qualified)
+- **MediaSmart Academy / INSIM:** paid e-commerce programme identified, but the public page does not establish online/remote delivery or tuition price. Hold pending format and price confirmation. https://mediasmart.dz/MSA/subscription.php?c=2
+- **IEMA:** 40-hour e-commerce programme and public contact found, but delivery mode and price are not published on the reviewed page. Hold pending confirmation. https://www.iema.dz/ecommerce-details.php
+- **Digital Institute of Algiers:** paid e-commerce and dropshipping workshops found, but public listings are event/hotel-based and do not establish remote delivery. Not counted. https://institute-digital.com/
+- **Foulchem Academy:** paid e-commerce course and public phone numbers found, but the reviewed listing places delivery at its Algiers centre; no online mode confirmed. Not counted. https://foulchemacademy.com/formations.php/?formation=ecommerce&lang=fr
+- **Skript Technology:** paid four-day e-commerce course at 30,000 DA, but the reviewed page identifies Blida location and does not verify online delivery. Not counted. https://www.skripttechnology.com/formation/e-commerce
+- **EVACT Algérie:** 29,000 DA e-commerce training is explicitly in-person in Constantine; excluded from this online-course batch. https://evact.net/fr/formation/formation-ecommerce-algerie
+- **Formation E-commerce / E-COMM Academy:** paid offers and contacts found, but reviewed cohort adverts are in-person in Bordj El Kiffan; not counted. https://www.fashyas.com/DZ/Algiers/100408575739084/Formation-E-commerce
+
+These are not assigned qualified lead IDs. They can be reconsidered if remote delivery is verified.
+
+
+## E-commerce/online-business batch — 2026-11-08 (L-019–L-024)
+- **L-019 MMG:** 48,000 DA, 28-day e-commerce programme, online lessons, Telegram groups, expert calls and weekly lives; contact@mmgmena.com / +213 556 05 94 63. https://mmgmena.com/fr/programs/e-commerce/ ; https://mmgmena.com/fr/contact
+- **L-020 GOMYCODE Algeria:** 45,000 DZD, 12-week e-commerce/Shopify course, 4 hours/week, online or in-person; +213 541 75 44 33. https://gomycode.com/dz/fr/courses/e-commerce-course-build-your-online-store/
+- **L-021 Spira Hub:** digital marketing programme 52,000 DA (masterclass), 72,000 DA (one month), or 130,000 DA (10-week bootcamp); online or in-person; contact@spirahub.tech / +213 563 05 80 00. https://spirahub.tech/programs/marketing-digital
+- **L-022 OXYCLUB:** 2,500 DA self-paced 65-page Shopify e-book, online order; oxyclubdz@proton.me / +213 771 16 07 29. https://oxy-club.com/formations/creation-dune-boutique-shopify-de-a-a-z-guide-pratique-6ab96b16eab0e
+- **L-023 NextStep Academy:** 15,000 DA, 20-hour/10-day digital marketing and media-buying course, 100% online via Google Meet; nextstepp.academy@gmail.com / +213 774 12 94 01. https://nextstep-academy.space/pages/digital-marketing
+- **L-024 Learning Academy / Learning Solution Academy:** 22,000 DA Become Trainer 4.0 programme, four days, delivered with Google Meet/Zoom and one-year platform integration; lsacademy.team@gmail.com / +213 676 934 318. https://dz.linkedin.com/in/learning-academy-680ab9375
+
+**Current qualified total: 24/100. Remaining: 76.** Six new records qualified in this pass. Four direct e-commerce/Shopify prospects (MMG, GOMYCODE, OXYCLUB and, as a direct e-commerce adjacent? Spira is marketing, not direct) — use the detailed category in CSV; Spira, NextStep and Learning Academy are adjacent. Existing LMS/platforms and organization size remain non-disqualifying. No lead contacted; no SaaS pain validated.
