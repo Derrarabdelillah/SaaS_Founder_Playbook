@@ -769,3 +769,17 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Canny School — current public catalogue shows language courses and exam prep, but no online course delivery evidence. Source: https://www.ouedkniss.dz/store/10518/canny-school/accueil
 
 **Updated totals:** 3 qualified / 42 unverified / 64 excluded / 109 screened / 97 shortfall.
+
+
+### English With Miss Aya.Rbh — unverified
+- Paid course: UNKNOWN — online courses mentioned, but no price/payment terms found.
+- Online delivery: PASS — page explicitly says online courses through Telegram and Zoom.
+- Decision-maker: PARTIAL — instructor identity presented as Miss Aya.Rbh; legal/name identity not confirmed.
+- Small/independent: UNKNOWN — page also identifies her as lecturer at a language center; independent business status not established.
+- No dedicated LMS: UNKNOWN — Telegram/Zoom named, but full learner workflow not explicit.
+- Public contact: PARTIAL — associated school number 0658 00 06 24 appears on the page; not verified as direct trainer contact.
+- Current activity: PASS — recent posts October 2026.
+- Source: https://www.schoolandcollegelistings.com/DZ/Khenchela/107937862125281/English-With-Miss-Aya.Rbh
+- Decision: Unverified — not counted.
+
+**Updated totals:** 3 qualified / 43 unverified / 67 excluded / 113 screened / 97 shortfall.
