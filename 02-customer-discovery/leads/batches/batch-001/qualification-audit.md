@@ -539,15 +539,23 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 **Updated totals:** 2 qualified / 30 unverified / 58 excluded / 90 screened / 98 shortfall.
 
 
-### The English Circle — unverified
-- Paid course: PASS — A1–B2 English levels, IELTS and conversation club priced 6,500–8,000 DA per level.
-- Online delivery: PASS — 48 live hours per level over six weeks, via Google Meet; maximum six learners per group.
-- Decision-maker: PARTIAL — Ouedkniss listing names Mohamed Elhadi Aidoud as seller; owner/founder role not verified.
-- Small/independent operation: PARTIAL — small groups of six, but staff/team size not established.
-- No dedicated LMS: UNKNOWN — Lnk.bio description calls The English Circle an “online platform for English learners”; whether this is a dedicated learning platform or simply live Google Meet courses is unresolved.
-- Public contact: PASS — theenglishcircle.dz@gmail.com and Ouedkniss seller messaging.
-- Current activity: UNKNOWN — latest specific paid offer dated 25 April 2026; no current November cohort verified.
-- Sources: https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408 ; https://lnk.bio/The_English_circle
-- Decision: Unverified — not counted.
+## L-003 — Almikatro (Achraf Sai)
 
-**Updated totals:** 2 qualified / 31 unverified / 58 excluded / 91 screened / 98 shortfall.
+| Mandatory gate | Result | Evidence / URL | Date checked | Limitations |
+|---|---|---|---|---|
+| Algeria relevance | PASS | https://almikatro.com/fr/about | 2026-11-08 | First-party site identifies Algerian academy and local DA pricing/payment methods |
+| Own paid course | PASS | https://almikatro.com/fr/ | 2026-11-08 | Paid course prices published: ESP32 15,000 DA student / 18,000 DA normal; PCB 13,000 DA student; STM32 13,500 DA per module student |
+| Online selling/delivery | PASS | https://almikatro.com/fr/esp32 | 2026-11-08 | Live Google Meet course, 8 sessions / 16 hours, recordings included |
+| Small owner-led operation | PASS | https://almikatro.com/fr/about | 2026-11-08 | Founder Achraf Sai named; three specialist instructors; five live courses. 150+ paying students is cumulative first-party claim, not active subscriptions |
+| Decision-maker | PASS | https://almikatro.com/fr/about | 2026-11-08 | Achraf Sai explicitly named as founder |
+| No dedicated LMS/community platform | PASS (documented workflow) | https://almikatro.com/fr/contact ; https://almikatro.com/fr/esp32 | 2026-11-08 | Course workflow describes Meet/Zoom, recordings, WhatsApp support and local transfers; no separate learner portal or course community described. Confirm during discovery |
+| Public business contact | PASS | https://almikatro.com/fr/contact | 2026-11-08 | Public WhatsApp +213 540 401 638 and contact form |
+| Current activity | PASS | https://almikatro.com/fr/arduino ; https://almikatro.com/fr/ | 2026-11-08 | Arduino cohort starts 23 November 2026; site says monthly new ESP32/PCB groups |
+
+**Decision:** Qualified. Confidence: Medium. The offer and workflow are unusually well documented; validate in discovery that no private portal exists and that the academy still manages enrolment, learner follow-up and course operations through its published tools.
+
+### New unverified candidates
+- **Alem Aya Hanane / Aya's Courses:** independent auto-entrepreneur, multiple paid online courses, Google Meet and downloadable materials; public contact found. Unverified because a separate learner portal is not explicitly ruled out. Sources: https://sites.google.com/view/ayascourses/accueil ; https://sites.google.com/view/ayascourses/courses/social-media-managment
+- **MF Consulting:** paid 15,000 DA, 21-hour public-procurement course via Google Meet; listing cohort ended September 2026, owner/scale/platform workflow unknown. Source: https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-marche-publics-100-en-ligne-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d57463176
+
+**Updated totals:** 3 qualified / 30 unverified / 58 excluded / 91 screened / 97 shortfall.
