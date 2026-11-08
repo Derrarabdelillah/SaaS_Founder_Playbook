@@ -9,13 +9,13 @@
 
 ## Result
 
-  public-source research pass screened **31 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **33 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 1 |
 | Unverified candidates retained for follow-up research | 10 |
-| Excluded candidates | 20 |
+| Excluded candidates | 22 |
 | Qualified target | 100 |
 | Shortfall | 99 |
 
