@@ -295,13 +295,8 @@ Alem Aya Hanane / Aya's Courses was promoted to Batch 001 as L-004 after first-p
 
 
 
-### BANX Engineering Algérie — Ilyas Rouag
-- Evidence: Ouedkniss store describes a mechanical-design/engineering bureau and lists paid SOLIDWORKS Pro training, including an online option at 19,900 DA for four days; course includes videos and PDF files. LinkedIn identifies Ilyas Rouag as a SOLIDWORKS trainer and publishes his business contact.
-- Sources: https://www.ouedkniss.com/store/24936/banx-engineering-algerie/ ; https://www.ouedkniss.dz/ecoles-formations-formation-professionnel-solidworks-personnalise-et-imprimante-3d-sur-place-en-ligne-cheraga-alger-algerie-d33812616 ; https://fr.linkedin.com/in/ilyas-rouag-5093a0139
-- Public contacts: 0657 00 19 33; rouagilyass@gmail.com.
-- Unresolved: Whether training is an independently operated course business or a service line of the engineering bureau; owner/founder and small-team status; no dedicated LMS status; current cohort dates and exact online learner workflow.
-- Next action: Verify the decision-maker, operating scale, current online course schedule and whether Google Meet/Zoom/files are the full learner workflow.
-
+### Moved to exclusions — BANX Engineering Algérie
+BANX Engineering was moved out of the unverified queue after confirming that its primary business is a mechanical-design/engineering bureau and training is a service line, not a separate small training academy. See [excluded leads](./excluded-leads.md).
 
 
 ### Ilhem Bounoua — online WordPress training
