@@ -470,3 +470,21 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - **AcademiaTidz:** teacher/course marketplace and online-learning platform. Source: https://academiatidz.com/pages/faq
 
 **Updated totals:** 2 qualified / 27 unverified / 40 excluded / 69 screened / 98 shortfall.
+
+
+### Iksir Al Loughat — unverified
+- Paid course: PASS — TOEFL 6,000 DA; English A1/A2 8,000 DA; IELTS 6,000 DA; German and Excel offers also listed.
+- Online delivery: PASS — 100% online; Excel via Zoom; small groups.
+- Decision-maker: UNKNOWN — school page does not name owner/founder.
+- Small/independent: UNKNOWN — school identity is public, but staffing/owner-led scale not established.
+- No dedicated LMS: UNKNOWN — Zoom and online classes described; complete learner access workflow not explicit.
+- Public contact: PASS — 0793 40 76 86; Facebook page @iksirolorat2021.
+- Current activity: UNKNOWN — latest paid offers are May 2026; no current cohort verified.
+- Source: https://www.schoolandcollegelistings.com/DZ/Sidi-Bel-Abb%C3%A8s/109049648548968/%C3%89cole-priv%C3%A9e-de-langues-%C3%A9trang%C3%A8res%2CFormation-%26Conseil-Humain-SBA
+- Decision: Unverified — not counted.
+
+### New exclusions
+- ULFR Académie — dedicated member learning portal, 500 students, 22 experts, 72 courses and extensive replay/content access. Sources: https://learn.ulfr-academie.com/ ; https://ulfr-academie.com/
+- RJ Events / InvestCare — event organiser promoting a third-party medical masterclass, not an independent course seller. Source: https://www.schoolandcollegelistings.com/DZ/S%C3%A9tif/108888001759037/RJ-Events
+
+**Updated totals:** 2 qualified / 28 unverified / 42 excluded / 72 screened / 98 shortfall.
