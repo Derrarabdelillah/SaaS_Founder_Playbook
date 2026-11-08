@@ -28,6 +28,7 @@ Permanent or conditional exclusions. Check this file before every lead-generatio
 | Learning Academy | Learning Academy | Public course offer explicitly promises direct integration into its own platform with one-year access | https://dz.linkedin.com/in/learning-academy-680ab9375 | 2026-11-08 | Excluded while selling/using its own platform |
 | Netformaw | Netformaw | Algerian e-learning marketplace/platform where trainers create and monetize courses; not an independent course seller to prospect | https://dz.linkedin.com/company/netformaw | 2026-11-08 | Excluded as a platform/provider, not an ICP customer |
 | My Coach-in | My Coach-in | Large accredited training center reporting 3,500+ learners, 50+ active corporate clients and 60+ programs; outside small owner-led ICP | https://www.mycoach-in.com/ | 2026-11-08 | Reconsider only if a distinct small owner-led business unit is evidenced |
+| Union of Education | Union of Education | Public business listing describes an LMS platform alongside Telegram course delivery; dedicated learning platform means it fails the no-platform gate | https://www.schoolandcollegelistings.com/DZ/Algiers/101995451204675/ | 2026-11-08 | Reconsider only if it stops using the dedicated LMS and the user wants it reconsidered |
 
 ## Contact suppression
 
