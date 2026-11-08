@@ -27,3 +27,4 @@
 5. Respect refusals and do-not-contact requests.
 
 Interview status and problem validation are separate from outreach status and ICP qualification.
+| L-002 | Leela Home eLearning — Leila Khansaa Benamar | WhatsApp 0540 325 192 / leelahome.elearning@gmail.com | One-person self-employed English training provider; Google Meet delivery and WhatsApp practice; professional English specializations | Not contacted | Not applicable | Not contacted | User to send first discovery message and confirm current package and learner-access workflow | Not set |
