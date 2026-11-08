@@ -263,3 +263,41 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Decision: Unverified; not counted.
 
 **Updated totals:** 2 qualified / 14 unverified / 27 excluded / 43 screened / 98 shortfall.
+
+
+## Additional unverified candidates — 2026-11-08
+
+### MF Consulting
+- Paid course: PASS — 21-hour online public-procurement course advertised at 15,000 DA.
+- Online delivery: PASS — 100% Google Meet.
+- Decision-maker: PARTIAL — a separate 35-hour listing names trainer Mohamed Meflah; connection to the online offer is plausible but not conclusively established.
+- Small owner-led operation: UNKNOWN — no staff/team evidence.
+- No dedicated LMS: UNKNOWN — Google Meet named, but full post-payment workflow not described.
+- Public contact: PASS — marchesformation@gmail.com and WhatsApp 0794 08 73 54 published on an associated training listing.
+- Current activity: UNKNOWN — September 2026 course dates have passed; new cohort not verified.
+- Sources: https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-marche-publics-100-en-ligne-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d57463176 ; https://www.algerieannonces.com/categorie/389/Formations/annonce/61146/Formation-March%C3%A9s-publics-et-cahier-des-charges.html
+- Decision: Unverified — not counted.
+
+### Lingua Language Academy
+- Paid course: PASS — monthly language courses priced 3,000–4,000 DA.
+- Online delivery: PASS — site states 100% online, small-group courses, Telegram follow-up and recordings on request.
+- Decision-maker: UNKNOWN — no founder named.
+- Small owner-led operation: UNKNOWN — team size not published.
+- No dedicated LMS: UNKNOWN — no learner platform identified, but absence not proven.
+- Public contact: PASS — +213 655 029 719, Telegram @Linguaacademy31 / @acadlingua, acadlingua@gmail.com.
+- Current activity: PASS — first-party website currently lists courses and monthly prices.
+- Sources: https://linguacademy.org/ ; https://linguacademy.org/courses/spanish
+- Decision: Unverified — not counted.
+
+### Linguamaster
+- Paid course: PARTIAL — course listings exist, but current public prices are not shown in the inspected ads.
+- Online delivery: PASS — online language school; online individual and group courses described.
+- Decision-maker: UNKNOWN — LinkedIn company page lists employees but no founder.
+- Small owner-led operation: UNKNOWN — LinkedIn company size 2–10, but ownership/decision maker not established.
+- No dedicated LMS: UNKNOWN — online course delivery tool and platform status not verified.
+- Public contact: PASS — 0799 64 08 38; contact@linguamaster.co.
+- Current activity: PASS — current 2026 listings and recruitment activity found.
+- Sources: https://www.ouedkniss.com.dz/ecoles-formations-formation-cours-de-langue-anglaise-english-courses-kouba-alger-algerie-d45609710 ; https://www.linkedin.com/company/linguamasterofficial
+- Decision: Unverified — not counted.
+
+**Updated totals:** 2 qualified / 17 unverified / 27 excluded / 46 screened / 98 shortfall.
