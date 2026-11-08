@@ -252,12 +252,8 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 
 
 
-### Alem Aya Hanane — Aya's Courses
-- Evidence: First-party Google Site identifies Alem Aya Hanane as an Algerian auto-entrepreneur running her own online training business; she reports 30+ workshops. Paid online courses include Social Media Marketing (10,000 DA, 15 hours over 3 days, Google Meet, slides/materials, 50% deposit), Project Management (5,000 DA), Sports Nutrition (6,000 DA), Nutrition & Nutritional Therapy (8,000 DA), and Phytotherapy (5,000 DA).
-- Sources: https://sites.google.com/view/ayascourses/accueil ; https://sites.google.com/view/ayascourses/courses/social-media-managment ; https://sites.google.com/view/ayascourses/courses/project-managment
-- Public contacts: alemayahanane@gmail.com; +213 541 41 92 55.
-- Unresolved: The site describes live Google Meet delivery and downloadable materials but does not explicitly confirm that no separate learner portal is used. Confirm complete post-payment access workflow and current course dates.
-- Next action: Verify whether Google Meet, downloadable materials and direct contact are the complete learner workflow, with no LMS/course community.
+### Promoted to qualified — L-004
+Alem Aya Hanane / Aya's Courses was promoted to Batch 001 as L-004 after first-party verification of paid courses, live Google Meet/Zoom delivery, auto-entrepreneur ownership and public business contact. See the [qualified leads CSV](./batches/batch-001/leads.csv) and [qualification audit](./batches/batch-001/qualification-audit.md).
 
 
 ### NextStep Academy
