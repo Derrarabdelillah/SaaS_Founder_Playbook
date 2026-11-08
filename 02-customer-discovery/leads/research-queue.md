@@ -117,3 +117,26 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Public contact route: WhatsApp registration link in the LinkedIn post; phone not exposed in the indexed post.
 - Unresolved: Whether Douaa operates this as an independent small training business rather than an occasional side offer; exact current cohort date; confirmation that Google Meet/WhatsApp are the entire learner workflow and no separate platform is used.
 - Next action: Inspect the linked WhatsApp registration destination and any first-party course page; identify current cohort details and owner/operator setup. Do not count until resolved.
+
+
+### MF Consulting — public procurement and specifications training
+- Evidence: Ouedkniss advertises a 21-hour, 100% online Google Meet course on Algerian public procurement at 15,000 DA; a separate 35-hour paid course listing names trainer Mohamed Meflah. The online course brand is MF CONSULTING.
+- Sources: https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-marche-publics-100-en-ligne-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d57463176 ; https://www.algerieannonces.com/categorie/389/Formations/annonce/61146/Formation-March%C3%A9s-publics-et-cahier-des-charges.html
+- Public contact: marchesformation@gmail.com; WhatsApp 0794 08 73 54 (published on AlgerieAnnonces).
+- Unresolved: Whether the 100% online cohort is still being sold after its September 2026 date; whether Mohamed Meflah owns/operates the small business; confirm that Google Meet and shared materials are the full learner workflow and no LMS is used.
+- Next action: Find the current cohort announcement and verify owner/business structure before qualification.
+
+### Lingua Language Academy
+- Evidence: First-party site advertises paid monthly online English/French/Spanish/German courses (3,000–4,000 DA/month), small groups, Telegram follow-up, PDFs and recordings on request.
+- Sources: https://linguacademy.org/ ; https://linguacademy.org/courses/spanish
+- Public contacts: +213 655 029 719; Telegram @Linguaacademy31 / @acadlingua; acadlingua@gmail.com.
+- Unresolved: Owner/founder identity and team size; current cohort dates/actual enrolment; whether Google Meet/Zoom or another delivery tool is used; whether a dedicated learner portal exists. No owner or delivery platform identified in the reviewed page.
+- Next action: Identify the operator/founder and inspect the learner onboarding/access workflow.
+
+### Linguamaster — online language school
+- Evidence: Ouedkniss advertises online English programmes and Business English for individuals/groups; LinkedIn describes an Algerian online language school founded in 2024 with 2–10 employees.
+- Sources: https://www.ouedkniss.com.dz/ecoles-formations-formation-cours-de-langue-anglaise-english-courses-kouba-alger-algerie-d45609710 ; https://www.linkedin.com/company/linguamasterofficial
+- Public contacts: 0799 64 08 38; contact@linguamaster.co.
+- Unresolved: Named founder/decision-maker; current cohort price; exact online delivery tools and whether a dedicated LMS/member platform is used.
+- Next action: Identify the owner and inspect the course registration/access workflow.
+
