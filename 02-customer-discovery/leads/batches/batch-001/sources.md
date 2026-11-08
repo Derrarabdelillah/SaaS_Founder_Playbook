@@ -3,7 +3,7 @@
 **Research date:** 2026-11-08  
 **Geography:** Algeria  
 **Target:** 100 new fully qualified prospects  
-**Outcome:** 1 qualified; 12 unverified; 23 excluded; shortfall 99
+**Outcome:** 1 qualified; 13 unverified; 27 excluded; shortfall 99
 
 ## Source coverage
 
@@ -63,10 +63,10 @@
 
 ## Candidate accounting
 
-- Distinct businesses/brands screened after merging repeated listings: 36
+- Distinct businesses/brands screened after merging repeated listings: 41
 - Qualified: 1
-- Unverified candidates added/updated from this pass: 12
-- Excluded: 23
+- Unverified candidates added/updated from this pass: 13
+- Excluded: 27
 - New qualified leads: 1 / 100
 - Shortfall: 99
 - Lead IDs assigned: L-001
@@ -80,3 +80,14 @@
 5. This pass is a verified research floor, not a complete census of Algerian course sellers.
 
 The next pass should prioritize direct first-party owner/platform checks for the thirteen candidates in the research queue, then expand discovery through Meta Ad Library and direct public social profiles if accessible.
+
+
+## Extended research pass — 2026-11-08
+
+- **IDASM:** inspected first-party homepage, course catalogue, trainer pages and current course pages. Confirmed a dedicated course platform with paid catalogue/enrolment and learner-facing course infrastructure. Excluded.
+- **Yacine Academy:** inspected first-party catalogue and login page. Confirmed course catalogue, registration/login and member area. Excluded.
+- **Chomsky School:** public listing advertises a virtual campus with digital resources, lessons and tests/progress tracking. Excluded.
+- **AlloCode:** inspected first-party Academy and FAQ plus LinkedIn company profile. Academy advertises live cohorts, small groups, no learner account and no recorded course sales; LinkedIn describes the parent as an e-learning website/platform and the business also sells custom software. Excluded from strict independent-trainer ICP pending proof of a separate independent training operation.
+- **BobTyphon:** inspected Ouedkniss ad for 100% online small-group IT/data courses. Price/payment, real seller identity, current cohort and learning platform remain unknown; added to unverified queue, not qualified.
+- **Yacine Academy, IDASM, Chomsky School and AlloCode** added to exclusion register.
+- Extended pass total: 41 distinct businesses/brands screened; 1 qualified; 13 unverified; 27 excluded; shortfall 99.
