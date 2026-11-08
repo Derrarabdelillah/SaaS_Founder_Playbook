@@ -190,3 +190,12 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **RJ Events / InvestCare:** directory page describes RJ Events as event organiser and its paid online medical masterclass as a guest-instructor/InvestCare programme. Excluded as not its own independent course-selling business. Source: https://www.schoolandcollegelistings.com/DZ/S%C3%A9tif/108888001759037/RJ-Events
 
 **Updated accounting:** 72 distinct businesses screened; 2 qualified; 28 unverified; 42 excluded; shortfall 98.
+
+
+## Additional local academy research — 2026-11-08
+
+- **Al Academy:** SchoolAndCollegeListings page advertises languages and BEM/BAC preparation, with online classes via Zoom and Google Meet, public phone 0654 23 77 32 / 0780 07 03 32. Course pricing, owner, scale and platform workflow unresolved. Added to unverified queue. Source: https://www.schoolandcollegelistings.com/DZ/Tizi-Ouzou/1106773189178019/Al-Academy
+- **INES Prod:** October 2026 listings show current professional training in-person at its site; no online delivery. Excluded. Source: https://www.schoolandcollegelistings.com/DZ/Beja%C3%AFa/193210684540093/INES-Prod
+- **Compass Training Center:** September 2026 listings show marketing, bureautique and language offers in-person at its site; no online delivery evidenced. Excluded. Source: https://www.schoolandcollegelistings.com/DZ/Beja%C3%AFa/1757476041225460/Compass-Training-Center
+
+**Updated accounting:** 75 distinct businesses screened; 2 qualified; 29 unverified; 44 excluded; shortfall 98.
