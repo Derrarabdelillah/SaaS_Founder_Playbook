@@ -506,3 +506,20 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Compass Training Center — current 2026 courses are in-person; no online offer evidenced. Source: https://www.schoolandcollegelistings.com/DZ/Beja%C3%AFa/1757476041225460/Compass-Training-Center
 
 **Updated totals:** 2 qualified / 29 unverified / 44 excluded / 75 screened / 98 shortfall.
+
+
+### Additional platform, institution and scale exclusions
+- **LingoLab+ Academy:** first-party site advertises 2,400+ learners, live online classes, unlimited replays, 24/7 materials access and dedicated learner environment. Excluded. Sources: https://www.lingolab.space/fr/e-learning ; https://www.lingolab.space/fr
+- **Essal Institute:** hybrid bootcamps/state BTS, interactive sandbox learning platform and on-campus labs. Excluded. Sources: https://essal.dz/en/trainings ; https://essal.dz/en/course/fsjs-bootcamp
+- **The Source — NLP Algeria:** workshop and NLP/hypnosis events are in-person; no current online course evidence. Source: https://fr.linkedin.com/posts/imene-benzaid-ab11a243_bonjour-cher-r%C3%A9seau-un-%C3%A9v%C3%A9nement-exceptionnel-activity-7175442370748936193-t8nV
+- **Orbit Coworking & Training Space:** coworking/training-room operator; no own online course business. Source: https://www.orbit-dz.com/
+- **Formini:** official VMware/Nutanix IT training center; no small owner-led online course offer. Source: https://formini.com/
+- **Boost Training Center:** corporate soft-skills/professional training, no current online course evidence. Source: https://www.boosttrainingcenter.com/
+- **IN Academy:** professional training hub with scheduled programmes and corporate custom training; no online course or owner-led small scale evidence. Source: https://in-academy.dz/formations/particulier
+- **Online Academy DZ:** distance-learning school support platform. Source: https://www.onlineacademy-dz.com/
+- **British Council Algeria, Berlitz Algeria, Wall Street English:** international language-school organisations with online learning offerings; outside small independent ICP. Sources: https://www.britishcouncil.dz/en/english/learn-online ; https://www.berlitz.com/ ; https://www.wallstreetenglish.com/
+- **CNFEPD:** public national distance-learning institution under the Ministry, 40,000+ users and own platform. Source: https://cnepd.edu.dz/
+- **Chartered Managers:** international corporate training provider. Source: https://www.chartered-managers.com/dz/
+- **Drosly:** SaaS education operating system, not a course-selling lead. Source: https://drosly.com/
+
+**Updated totals:** 2 qualified / 29 unverified / 58 excluded / 89 screened / 98 shortfall.
