@@ -523,3 +523,17 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - **Drosly:** SaaS education operating system, not a course-selling lead. Source: https://drosly.com/
 
 **Updated totals:** 2 qualified / 29 unverified / 58 excluded / 89 screened / 98 shortfall.
+
+
+### NEO VISION — unverified
+- Paid courses: PASS — Graphic Design 8,000 DA; Video Editing 10,000 DA; WordPress 12,000 DA.
+- Online delivery: PASS — 100% online; 7–9 guided sessions per programme; project work and feedback.
+- Decision-maker: UNKNOWN — no named founder/instructor/operator on reviewed pages.
+- Small/independent operation: UNKNOWN — scale and team size not published.
+- No dedicated LMS: PASS (published workflow) — registration and support through WhatsApp/form; BaridiMob transfer; materials and resources sent before session one; no course portal or account-based platform described.
+- Public contact: PASS — WhatsApp 0564 12 73 64; Neovisiondz@gmail.com.
+- Current activity: PASS — current 2026 website, course catalogue and active registration page.
+- Sources: https://neovisiondz.com/ ; https://neovisiondz.com/courses ; https://neovisiondz.com/contact
+- Decision: Unverified — not counted because owner/trainer identity and small operating scale remain unknown.
+
+**Updated totals:** 2 qualified / 30 unverified / 58 excluded / 90 screened / 98 shortfall.
