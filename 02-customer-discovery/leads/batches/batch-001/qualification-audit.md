@@ -870,3 +870,23 @@ The user requested batches of ten. Ten distinct prospects were added to the CSV.
 **Policy:** Third-party platforms, recorded-only courses, owned LMS/member portals, larger organizations and unvalidated operational pain are not automatic disqualifiers. Qualification indicates a verifiable paid online education offer and a public business contact route; it does not establish SaaS pain, willingness to pay or product fit.
 
 **Current count:** 18 qualified / 100; 82 remaining. CSV records L-001–L-018. Discovery status for these ten: not contacted, problem evidence not validated. Course prices and platform-reported learner counts are not proof of recent paid sales unless explicitly stated.
+
+
+## Batch screening and qualification audit — L-019–L-024 (2026-11-08)
+
+| Lead | Mandatory evidence | Decision | Confidence | Main caveat |
+|---|---|---|---|---|
+| L-019 MMG | Paid 48,000 DA e-commerce programme; explicit online recorded lessons, Telegram, expert calls/live sessions; public business email and phone | Qualified | High | Large operation, own platform; both acceptable. Student count is a first-party claim, not independently audited. |
+| L-020 GOMYCODE Algeria | Paid 45,000 DZD e-commerce/Shopify course; explicit 100% online option, live + recorded lessons/platform; public Algerian phone | Qualified | High | Large regional operator and owned platform; strategic prospect. Local decision-maker not identified. |
+| L-021 Spira Hub | Paid digital marketing programme (52,000–130,000 DA); online option; public phone/email | Qualified, adjacent | Medium | Not a dedicated e-commerce course; founder and platform workflow not identified. |
+| L-022 OXYCLUB | Paid 2,500 DA Shopify e-book; 65 pages, self-paced, online order; public phone/email | Qualified | Medium | Digital self-study guide rather than live LMS cohort; confirm post-payment delivery and repeat products. |
+| L-023 NextStep Academy | Paid 15,000 DA digital marketing/media-buying programme; 100% online Google Meet; public email/phone | Qualified, adjacent | Medium | Not a dedicated e-commerce course; founder identity not confirmed. |
+| L-024 Learning Academy / Learning Solution Academy | Paid 22,000 DA trainer programme; Google Meet/Zoom; one-year platform integration; public email/WhatsApp | Qualified, adjacent | Medium | Course is for people who want to sell online courses; exact business ownership and current cohort need reconfirmation. |
+
+### Screened but not counted
+- MediaSmart Academy: course topic and public contacts verified, but online delivery and price not verified.
+- IEMA: 40-hour e-commerce course and public contact verified, but delivery mode and price not shown.
+- Digital Institute of Algiers, Foulchem Academy, Skript Technology and E-COMM Academy: paid e-commerce courses found, but online delivery not verified in reviewed sources.
+- EVACT Algérie: explicitly in-person, so not eligible for this online-course list.
+
+**Updated total: 24 qualified / 100; 76 remaining.** The user's ten-request batch produced six qualified additions. Four additional records were not fabricated to meet the batch size. None of L-019–L-024 has been contacted; problem evidence and willingness to pay for SaaS remain unvalidated.
