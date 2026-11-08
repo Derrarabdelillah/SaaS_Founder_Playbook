@@ -418,19 +418,11 @@ BANX Engineering was moved out of the unverified queue after confirming that its
 
 
 ### Oussama Mesloub — e-commerce training (Zimou School)
-- Evidence: Zimou School lists a paid 12-hour professional e-commerce course at 25,000 DA, created 22 February 2026, with 215/400 students shown on the course page. The trainer is identified as Oussama Mesloub; his Instagram handle is reported as @oussamaxmesloub and a public creator listing places him in Annaba, Algeria.
-- Course source: https://www.zimou.school/course/FORMATION-ECOMMERCE-PRO
-- Platform context: The course is delivered/listed on Zimou School, a third-party Algerian course platform; Zimou describes itself as an education platform. Third-party platform usage is not automatically disqualifying under the current ICP, but confirm whether Oussama operates a separate business or is part of Zimou.
-- Public identity source: https://socialveins.com/influencer/instagram/oussamaxmesloub ; platform profile: https://zimou.school/
-- Unresolved: No reliable public business phone/email or owner-operated business/team-size evidence; course page is current-ish but no fresh November 2026 cohort or recent launch verified; confirm whether the course is still actively sold, whether Zimou handles student access and payment administration, and whether Oussama is a small independent trainer rather than a platform operator.
-- Next action: Verify current sales/activity and identify the actual business decision-maker through the trainer's public social profiles before qualification.
-- Status: Unverified — not counted.
+- Verified: Zimou lists a paid 12-hour professional e-commerce course at 25,000 DA, created 22 February 2026, with 215/400 learners displayed. A second course is listed at 25,000 DA with 136 learners (created 9 March 2025). His instructor profile describes him as an e-commerce expert, digital marketer and content creator; a public creator directory reports @oussamaxmesloub and Annaba, Algeria.
+- Sources: https://www.zimou.school/course/FORMATION-ECOMMERCE-PRO ; https://zimou.school/course/FORMATION-ECOMMERCE-INTERMEDIATE ; https://zimou.school/instructor-finder ; https://socialveins.com/influencer/instagram/oussamaxmesloub
+- Platform finding: The courses are hosted and sold through Zimou School, a third-party course platform. This is not evidence of his own LMS, so it does not alone disqualify him.
+- Remaining blockers: Zimou's instructor finder currently labels him “غير متاح مؤقتًا” (temporarily unavailable); no November 2026 launch or direct current sales activity was verified. The public creator directory indicates a sizeable 54.5K audience, but does not establish team size or prove a small owner-led training operation. No reliable public direct business contact was verified.
+- Decision: **Remain unverified; do not count.** Need current active offer and evidence that he independently owns/runs a small training operation, plus a reliable direct contact route.
 
 
-### CirrusSign Academy — Digital Marketing & E-Commerce
-- Evidence: First-party course page lists a paid 34-hour, three-month Digital Marketing & E-Commerce programme at 26,900 DA, for cohorts of 8–15 learners. Curriculum includes store creation, Meta Ads, legal setup and delivery operations.
-- Source: https://academy.cirrussign.com/digital-marketing-and-ecommerce/
-- Public contact: 0699 438 478; Facebook, LinkedIn and Instagram links are on the first-party page.
-- Unresolved: Page does not establish whether delivery is online or in-person; founder/decision-maker and actual team size are not identified; no current cohort start date or exact learner-management workflow is described; the academy appears to offer several other technical courses, so confirm whether it is a small independent operator.
-- Next action: Inspect the linked social pages and contact page for current cohort delivery format, owner identity, and student administration workflow.
-- Status: Unverified — not counted.
+
