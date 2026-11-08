@@ -289,3 +289,19 @@ Candidates with useful discovery signals but at least one unresolved mandatory I
 - Public contact: theenglishcircle.dz@gmail.com; seller/operator name on Ouedkniss: Mohamed Elhadi Aidoud. Ouedkniss seller messaging is available.
 - Unresolved: Link-in-bio calls it an “online platform for English learners”; clarify whether this means a dedicated learner platform/LMS or simply Google Meet classes; owner/founder role and current cohort after April 2026 not verified.
 - Next action: Inspect the linked Instagram bio and confirm the learner access workflow and current cohort; do not count until platform status and current activity are resolved.
+
+
+### ALTRUVIA — professional skills and financial education
+- Evidence: First-party site lists paid courses including financial education (8,000–12,000 DA), soft skills (12,000–18,000 DA) and entrepreneurship/leadership (30,000–45,000 DA). One online financial-education session via Zoom is listed, with 20 hours and a published July 2026 date.
+- Sources: https://www.altruvia-dz.com/formations ; https://www.altruvia-dz.com/contact
+- Public contacts: contact@altruvia-dz.com; +213 560 30 76 41 (homepage contact); another page lists +213 558 920 991, so phone needs reconciliation.
+- Unresolved: Current online cohort not found (published online date is July 2026); founder/owner and small-team status unknown; site has conflicting Paris/Algeria contact details; learner access workflow and platform status unknown.
+- Next action: Verify current online programme, business identity, decision-maker, operating scale and delivery tools.
+
+### Mohamed Akram Benali — web development training
+- Evidence: Ouedkniss ad advertises paid 4,000 DA online web-development training in HTML/CSS, JavaScript, TypeScript, Angular, React and Vue; individual or small-group sessions via Zoom/Google Meet with support and exercises.
+- Source: https://www.ouedkniss.com/ecoles-formations-formation-developpement-web-visio-angular-react-vue-html-css-javascript-typescript-ain-naadja-alger-alg-d53048372?lang=fr
+- Public contact: Ouedkniss seller messaging; no phone/email published.
+- Unresolved: Ad dated 24 December 2025; no current course activity, independent business identity, no-LMS workflow or direct business contact confirmed.
+- Next action: Verify current cohort, seller identity and complete learner-access workflow.
+
