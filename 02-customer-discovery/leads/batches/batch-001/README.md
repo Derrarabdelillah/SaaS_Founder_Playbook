@@ -9,12 +9,12 @@
 
 ## Result
 
-Research pass screened **101 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **104 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 3 |
-| Unverified candidates retained for follow-up research | 36 |
+| Unverified candidates retained for follow-up research | 39 |
 | Excluded candidates | 62 |
 | Qualified target | 100 |
 | Shortfall | 97 |
@@ -219,7 +219,7 @@ Updated totals: 2 qualified / 30 unverified / 58 excluded / 90 screened. Shortfa
 - **Aya's Courses / Alem Aya Hanane:** unverified. Independent auto-entrepreneur with several paid online courses and public contact; confirm that no dedicated learner portal is used.
 - **MF Consulting:** unverified. Paid Google Meet public-procurement course advertised at 15,000 DA, but the published cohort ended in September and owner/scale/platform status remain unresolved.
 
-Updated totals: 3 qualified / 36 unverified / 62 excluded / 101 screened. Shortfall: 97.
+Updated totals: 3 qualified / 39 unverified / 62 excluded / 104 screened. Shortfall: 97.
 
 
 ## Additional online language provider — 2026-11-08
@@ -255,3 +255,12 @@ Updated totals: 3 qualified / 35 unverified / 61 excluded / 99 screened. Shortfa
 - **École ECoIn:** excluded. LinkedIn reports 11–50 employees and founding in 2004; first-party site claims 5,000+ graduates and a broad training school. Current visible training offers are primarily campus-based.
 
 Updated totals: 3 qualified / 36 unverified / 62 excluded / 101 screened. Shortfall: 97.
+
+
+## More Ouedkniss instructor discovery — 2026-11-08
+
+- **Ilhem Bounoua:** unverified. Paid 22,000 DA online WordPress course, six 3-hour sessions; seller identity found, but delivery tool, current cohort, scale and platform status unresolved.
+- **Khaled Seghirate:** unverified. Two paid online 3D/VFX courses (Nuke 18,000 DA; ZBrush 20,000 DA) via Zoom/Discord; instructor identity and public phone/email found, but ads are December 2025 and no current cohort verified.
+- **Abdou Amine / abdou_amine:** unverified. 15,000 DA, six-day Power BI course offered online or in-person; public phone numbers found, but listing is July 2026 and identity/scale/platform status remain unresolved.
+
+Updated totals: 3 qualified / 39 unverified / 62 excluded / 104 screened. Shortfall: 97.
