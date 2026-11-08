@@ -1,7 +1,7 @@
 # Qualification Audit — Batch 001
 
 **Audit date:** 2026-11-08  
-**Result:** 3 qualified / 32 unverified / 58 excluded  
+**Result:** 3 qualified / 41 unverified / 67 excluded  
 **Rule:** Every mandatory gate must pass with source-backed evidence. Unknown is not a pass.
 
 ## Qualified lead
@@ -583,7 +583,7 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Sources: https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408 ; https://lnk.bio/The_English_circle
 - Decision: Unverified — not counted.
 
-**Latest reconciliation:** 3 qualified / 32 unverified / 58 excluded / 93 screened / 97 shortfall.
+**Latest reconciliation:** 3 qualified / 41 unverified / 67 excluded / 111 screened / 97 shortfall.
 
 
 ### ALTRUVIA — unverified
