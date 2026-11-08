@@ -1,7 +1,7 @@
 # Batch 001 — Lead Generation
 
 **Status:** Not generated yet  
-**Target:** 50 new, fully qualified leads  
+**Target:** 100 new, fully qualified leads  
 **Qualified leads saved:** 0  
 **Lead ID range:** To be assigned after qualification  
 **Run date:** Pending
@@ -9,7 +9,7 @@
 ## Batch rules
 
 - This batch contains only new leads that pass every mandatory ICP gate.
-- If fewer than 50 can be verified, record the actual number and shortfall; do not weaken qualification.
+- If fewer than 100 can be verified, record the actual number and shortfall; do not weaken qualification.
 - All records must be new relative to the global CRM, previous batches, suppression list and outreach history.
 - New leads start as **Not contacted**. The user performs outreach manually.
 - No city/wilaya field is collected or displayed.
