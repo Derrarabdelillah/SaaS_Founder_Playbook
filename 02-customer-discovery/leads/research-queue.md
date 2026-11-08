@@ -394,3 +394,29 @@ Alem Aya Hanane / Aya's Courses was promoted to Batch 001 as L-004 after first-p
 - Unresolved: No paid online course price/payment evidence; unclear whether online offer is her own course business or employment/teaching side activity; owner/scale and full learner-access workflow unknown.
 - Next action: Verify whether she currently sells paid online programmes independently, and if so, how students access lessons/materials after payment.
 
+
+
+## New independent-trainer candidates — 2026-11-08
+
+### Study Math Physics with Dihia — Dihia Berkouk
+- Evidence: Public Telegram channel advertises paid monthly mathematics/physics learning support: 2,000 DA per subject/month, eight two-hour sessions, summaries, exercises, corrections and teacher access. Enrolment is confirmed by CCP/BaridiMob payment, followed by admin adding the learner to a group.
+- Sources: https://t.me/s/Drdihia?before=4184 ; https://t.me/s/Drdihia?before=4218 ; Telegram destination: https://t.me/Bac2026withdihia
+- Public contact route: Telegram channel and @Bac2026withdihia; the public post exposes payment instructions, but no verified business phone/email.
+- Unresolved: This may be recurring school tutoring rather than a structured independent training business; exact current 2026/27 offer and decision-maker role need confirmation; Telegram may be the only learner community but no explicit statement rules out other platforms; verify current activity and scale.
+- Next action: Inspect the latest Telegram posts and establish whether Dihia independently sells recurring paid cohorts, how many groups she manages, and whether Telegram/CCP are the complete workflow.
+
+### قناة الأستاذ محمد الأمين زدون — Mohamed Amine Zeddoun
+- Evidence: Public Telegram channel advertises a paid “دورة الأمل” at 1,500 DA and directs enrolment to @zededu; posts describe live classes and student registration.
+- Source: https://t.me/s/amine_zeddoun?before=2094
+- Public contact route: Telegram admin @zededu.
+- Unresolved: The indexed posts do not establish the trainer's business ownership/scale, exact course category and current cohort dates, public phone/email, or whether the full post-payment learner workflow uses only Telegram/live sessions. Likely school-exam tutoring; confirm it fits the intended independent-course ICP rather than ordinary tutoring.
+- Next action: Review recent channel posts and linked admin profile for current paid cohort, trainer identity, learner access, and business scale.
+
+### Merkez Al Arabiyah — online Arabic-language classes
+- Evidence: Public Telegram post describes an Algerian online institute offering small classes capped at five learners, 4–5 hours/week at 250 DA/hour, one-hour Zoom sessions and WhatsApp questions to the teacher.
+- Source: https://telegram.me/s/merkezalarabiyah?before=829
+- Public contacts: +213 558 37 65 01; +213 671 91 65 08; +213 540 75 77 74; merkez@outlook.fr; Telegram @admsoeurmerkez / @Admmerkez.
+- Unresolved: Current paid cohort/date not established; business owner/decision-maker and team size unknown; confirm whether Zoom/WhatsApp are the complete learner workflow and no dedicated platform is used; assess whether it is owner-led and small enough for the ICP.
+- Next action: Find a current 2026/27 cohort announcement and identify the institute operator before qualification.
+
+**Decision for all three:** Unverified — not counted as qualified. Evidence establishes promising paid/online signals but does not yet clear every mandatory gate.
