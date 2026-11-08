@@ -1,7 +1,7 @@
 # Qualification Audit — Batch 001
 
-**Audit date:** 2026 11 08  
-**Result:** 1 qualified / 10 unverified / 20 excluded  
+**Audit date:** 2026-11-08  
+**Result:** 1 qualified / 10 unverified / 22 excluded  
 **Rule:** Every mandatory gate must pass with source-backed evidence. Unknown is not a pass.
 
 ## Qualified lead
@@ -171,14 +171,14 @@
 
 ## Excluded candidates screened
 
-See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register and evidence. Twenty businesses/brands were excluded from the batch because they already use dedicated platforms, are platforms themselves, are too large/enterprise-oriented, are not online course sellers, or fail another mandatory ICP criterion.
+See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register and evidence. Twenty-two businesses/brands were excluded from the batch because they already use dedicated platforms, are platforms themselves, are too large/enterprise-oriented, are not online course sellers, or fail another mandatory ICP criterion.
 
 ## Batch audit summary
 
-- Distinct businesses/brands screened after merging repeated listings: 31
+- Distinct businesses/brands screened after merging repeated listings: 33
 - Qualified leads: 1
 - Unverified candidates: 10
-- Excluded candidates: 20
+- Excluded candidates: 22
 - Duplicate listings merged: repeated CorePath Academy, ZN Digital Coaching and other multi-page results
 - Lead IDs assigned: L-001
 - Target shortfall: 99
