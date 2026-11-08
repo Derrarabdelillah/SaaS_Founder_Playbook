@@ -837,3 +837,16 @@ Three distinct candidates were added to the unverified queue:
 - **HELLO English Center — HEC:** LinkedIn company page lists 51–200 employees; outside small owner-led ICP. Sources: https://dz.linkedin.com/company/helloenglishcenterdz ; https://helloenglishcenter.com/
 
 **Latest reconciliation:** 4 qualified / 40 unverified / 69 excluded / 113 screened / 96 shortfall.
+
+
+## E-commerce prospect requalification — 2026-11-08
+
+**Qualification policy correction requested by the user:** third-party course hosting (e.g. Zimou/Resolve), recorded-course format, existing owned learner portals, large audience/operation size, and unvalidated operational pain are NOT automatic disqualifiers. Qualification means a verifiable paid online education offer, an identifiable creator/business and a public business contact route. Actual SaaS pain, workflow fit, willingness to pay and buyer authority are discovery-stage questions. Do not imply those problems are already validated.
+
+- **L-001 ZN Digital Coaching / Amina:** existing qualified lead reconfirmed; remote e-commerce cohort at 9,000 DA, eight live Google Meet sessions, replays, PDFs and local transfers; public WhatsApp 0781 73 84 13. https://zndigitalcoaching.com/
+- **L-005 Oussama Mesloub:** promoted. Zimou lists his 12-hour professional e-commerce course at 25,000 DA, created 22 February 2026, showing 215/400 learners; second course listed at 25,000 DA. Named instructor and Instagram route https://www.instagram.com/oussamaxmesloub/. Zimou is third-party and acceptable. https://www.zimou.school/course/FORMATION-ECOMMERCE-PRO
+- **L-006 Taki Eddine Charny:** promoted. Resolve lists five-hour Sell Digital Products course; current indexed listing 9,700 DA, updated 6 October 2026; instructor page links @tk_store_dz. Recorded format and Resolve hosting acceptable. https://resolveedu.academy/courses/tealm-tbi3-digital-products-fi-dz/
+- **L-007 Ilyes Derradji:** reclassified from excluded to qualified strategic prospect. 50-hour e-commerce course at 99,000 DA via Stork; extensive member/app/community ecosystem; public contact@ilyesderradji.com and +213 663 79 05 83. Large scale and own infrastructure do not disqualify; likely longer/complex sales motion. https://ilyesderradji.com/en/free-courses/ ; https://ilyesderradji.com/en/portal/
+- **L-008 DGP Academy / Abdou Samahi:** reclassified from excluded to qualified. 62,000 DA programme with 7.5-hour recorded course, 12 months live sessions, unlimited 1:1 coaching and WhatsApp support; site claims 35+ students and names founder. Own account system acceptable. https://dgpacademy.com/
+
+**Updated count:** 8 qualified / 100; 92 remaining. Four pre-existing qualified records L-001–L-004 plus four added records L-005–L-008. This is prospect qualification, NOT evidence of validated SaaS pain or willingness to buy.
