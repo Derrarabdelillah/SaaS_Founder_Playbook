@@ -850,3 +850,23 @@ Three distinct candidates were added to the unverified queue:
 - **L-008 DGP Academy / Abdou Samahi:** reclassified from excluded to qualified. 62,000 DA programme with 7.5-hour recorded course, 12 months live sessions, unlimited 1:1 coaching and WhatsApp support; site claims 35+ students and names founder. Own account system acceptable. https://dgpacademy.com/
 
 **Updated count:** 8 qualified / 100; 92 remaining. Four pre-existing qualified records L-001–L-004 plus four added records L-005–L-008. This is prospect qualification, NOT evidence of validated SaaS pain or willingness to buy.
+## Ten additional qualified leads — 2026-11-08 (L-009–L-018)
+
+The user requested batches of ten. Ten distinct prospects were added to the CSV. Six are direct e-commerce education providers (Kimland, BCOS Online, Jabrains, Code 213, Digital Ways Academy, Code & Sens); four are adjacent online-business educators (Amazon Merch/print-on-demand, e-commerce delivery logistics, entrepreneurship, and social media marketing).
+
+| Lead | Prospect | Paid offer evidence | Delivery/contact | Confidence |
+|---|---|---|---|---|
+| L-009 | EURL Kimland | 9,000 DA; 24-lesson e-commerce/dropshipping course | Harith recorded course; contact@kimland.info; 0554 90 57 65 | Medium |
+| L-010 | BCOS Online | 4,000 DZD; 51 videos/12 modules | Own platform, live sessions/community; contact@bcos-dz.com; 0563 00 85 97 | High |
+| L-011 | Jabrains Academy | Three paid e-commerce courses, 26–28 hours each | Own trilingual course platform; contact@jabrains.com | Medium |
+| L-012 | Code 213 | 5,000 DA online classroom; 120,000 DA hybrid/online bootcamp | Online classroom; hello@code213.tech; +213 770 32 84 80 | High |
+| L-013 | Digital Ways Academy | 96,000 DA five-day e-commerce bootcamp | Live remote HD option; contact@digitalways.net; +213 698 77 30 77 | High |
+| L-014 | Code & Sens | 39,000 DA eight-week E-Commerce Track | Online option; contact@codeandsens.com; +213 668 30 15 69 | High |
+| L-015 | Azzeddine Hadjersi | 7,000 DA Amazon Merch course, 12 lessons | Harith recorded course; public LinkedIn profile | Medium |
+| L-016 | Khaled Belatreche | 12,000 DA course on creating a delivery company | Harith recorded course; instructor profile route | Medium |
+| L-017 | Dr. RAHOU Oussama | 12,000 DA, 25-hour entrepreneurship course; 116 learners displayed | Harith course; dr.rahou.oussama@gmail.com | Medium |
+| L-018 | Mohammed Benchaa / Somu Raqami | Paid Social Media Marketing Strategies course; 5,000 DZD BaridiMob access | Online access-code delivery; public course page | Medium |
+
+**Policy:** Third-party platforms, recorded-only courses, owned LMS/member portals, larger organizations and unvalidated operational pain are not automatic disqualifiers. Qualification indicates a verifiable paid online education offer and a public business contact route; it does not establish SaaS pain, willingness to pay or product fit.
+
+**Current count:** 18 qualified / 100; 82 remaining. CSV records L-001–L-018. Discovery status for these ten: not contacted, problem evidence not validated. Course prices and platform-reported learner counts are not proof of recent paid sales unless explicitly stated.
