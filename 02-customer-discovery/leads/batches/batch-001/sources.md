@@ -322,3 +322,12 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - Qualification note: the published format is live video sessions plus downloadable materials and direct contact; no separate LMS or learner portal is described. Confirm during first discovery conversation that no private portal is used.
 
 **Latest accounting:** 113 distinct businesses screened; 4 qualified; 42 unverified; 67 excluded; shortfall 96.
+
+
+## New independent-trainer discovery — 2026-11-08
+
+- **Study Math Physics with Dihia / Dihia Berkouk:** Telegram posts advertise 2,000 DA per subject/month, eight two-hour sessions, exercises, corrections and CCP/BaridiMob enrolment; students are added to a Telegram group after payment. Owner-led business status, current offer, exact learner workflow and fit versus ordinary tutoring remain unresolved. Sources: https://t.me/s/Drdihia?before=4184 ; https://t.me/s/Drdihia?before=4218 ; https://t.me/Bac2026withdihia
+- **Mohamed Amine Zeddoun:** Telegram channel advertises a paid 1,500 DA “دورة الأمل” and live lessons; registration is directed to @zededu. Course category, current cohort, independent business status, public contact and full learner workflow need verification. Source: https://t.me/s/amine_zeddoun?before=2094
+- **Merkez Al Arabiyah:** Telegram post describes Algerian online classes capped at five learners, 250 DA/hour, Zoom lessons and WhatsApp teacher support; public phone numbers and email are listed. Current cohort, owner/scale and no-LMS status unresolved. Source: https://telegram.me/s/merkezalarabiyah?before=829
+
+**Qualification:** All three remain unverified and do not count toward the 100-lead target. They are distinct candidate operators, not three qualified leads.
