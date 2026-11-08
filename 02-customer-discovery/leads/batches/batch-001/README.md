@@ -19,7 +19,7 @@ Research pass screened **113 distinct businesses/brands** after merging repeated
 | Qualified target | 100 |
 | Shortfall | 96 |
 
-L-001, L-002, L-003 and L-004 passed every mandatory gate. The forty-one unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
+L-001, L-002, L-003 and L-004 passed every mandatory gate. The forty unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
 
 ## Qualified lead
 
@@ -219,7 +219,7 @@ Updated totals: 2 qualified / 30 unverified / 58 excluded / 90 screened. Shortfa
 - **Aya's Courses / Alem Aya Hanane:** promoted to qualified lead L-004 after verifying paid online courses, auto-entrepreneur ownership, live Google Meet/Zoom delivery, downloadable materials and public contact. Confirm no private learner portal during discovery.
 - **MF Consulting:** unverified. Paid Google Meet public-procurement course advertised at 15,000 DA, but the published cohort ended in September and owner/scale/platform status remain unresolved.
 
-Updated totals: 4 qualified / 41 unverified / 68 excluded / 113 screened. Shortfall: 97.
+Updated totals: 4 qualified / 40 unverified / 69 excluded / 113 screened. Shortfall: 97.
 
 
 ## Additional online language provider — 2026-11-08
