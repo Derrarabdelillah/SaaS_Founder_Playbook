@@ -2,7 +2,7 @@
 
 Permanent or conditional exclusions. Check this file before every lead-generation run.
 
-| Person / business | Identifier(s) | Reason | Evidence / context | Date recorded | Reconsideration rule |
+  Person / business | Identifier(s) | Reason | Evidence / context | Date recorded | Reconsideration rule |
 |---|---|---|---|---|---|
 | Zaid | Name; identity not confirmed with @zeyd.ferhat | Uses Mighty Networks; not ICP | User-reported prior conversation; approximately 150 students reported | 2026-11-08 | Reconsider only if user supplies materially new evidence that the business has stopped using the dedicated platform and wants to be reconsidered |
 | Ranobit Academy | Ranobit Academy | Own course catalogue and certificate-verification platform | https://ranobit.dz/fr/academy | 2026-11-08 | Excluded from current ICP |
