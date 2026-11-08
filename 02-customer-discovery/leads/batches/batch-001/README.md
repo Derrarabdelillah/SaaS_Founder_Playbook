@@ -9,12 +9,12 @@
 
 ## Result
 
-Research pass screened **104 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **106 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 3 |
-| Unverified candidates retained for follow-up research | 39 |
+| Unverified candidates retained for follow-up research | 41 |
 | Excluded candidates | 67 |
 | Qualified target | 100 |
 | Shortfall | 97 |
@@ -219,7 +219,7 @@ Updated totals: 2 qualified / 30 unverified / 58 excluded / 90 screened. Shortfa
 - **Aya's Courses / Alem Aya Hanane:** unverified. Independent auto-entrepreneur with several paid online courses and public contact; confirm that no dedicated learner portal is used.
 - **MF Consulting:** unverified. Paid Google Meet public-procurement course advertised at 15,000 DA, but the published cohort ended in September and owner/scale/platform status remain unresolved.
 
-Updated totals: 3 qualified / 39 unverified / 62 excluded / 104 screened. Shortfall: 97.
+Updated totals: 3 qualified / 41 unverified / 62 excluded / 106 screened. Shortfall: 97.
 
 
 ## Additional online language provider — 2026-11-08
@@ -273,3 +273,11 @@ Five more candidates were retained as unverified: WH Training Center, SARL Insig
 Five further exclusions were recorded: E-Planet Algeria (own e-learning platform and international scale), English with Safa (donation/free project), Daridja avec Aya (Systeme.io course platform), Noor Academy (no online course evidence), and Zest Academy (no online delivery evidence).
 
 Updated totals: 3 qualified / 41 unverified / 67 excluded / 111 screened. Shortfall: 97.
+
+
+## Online language-school discovery — 2026-11-08
+
+- **Linguamaster:** unverified. LinkedIn describes a 2–10 employee online language school founded 2024; Ouedkniss lists one-to-one/group online English and Business English, with phone/email. Prices and complete learner access workflow not confirmed.
+- **Lingua Language Academy:** unverified. First-party site lists paid online language classes at 3,000–4,000 DA/month, small groups, Telegram follow-up, PDFs and recordings on request; public phone/email. Owner, scale and exact learner workflow unknown.
+
+Updated totals: 3 qualified / 41 unverified / 62 excluded / 106 screened. Shortfall: 97.
