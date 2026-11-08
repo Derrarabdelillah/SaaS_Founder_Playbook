@@ -311,3 +311,12 @@ Updated totals: 3 qualified / 42 unverified / 68 excluded / 113 screened. Shortf
 Three additional independent-trainer candidates were added to the unverified queue: Study Math Physics with Dihia, Mohamed Amine Zeddoun, and Merkez Al Arabiyah. None is counted as qualified because owner-led scale, current cohort status, or complete learner-access/platform workflow remains unresolved.
 
 **Reconciled working totals:** 4 qualified / 45 unverified / 67 excluded / 116 screened / 96 qualified leads still needed. The four qualified records are L-001–L-004 in the CSV. This working total uses the qualification audit's 42-unverified baseline before adding the three candidates; historical summary lines elsewhere in the repository had a one-record status discrepancy and should be normalized in a later cleanup.
+
+
+## E-commerce educators — requalification update — 2026-11-08
+
+The qualification policy was broadened at the user's direction: third-party course platforms, recorded-only courses, owned learner portals, large audiences/teams, and the absence of pre-validated SaaS pain are not automatic disqualifiers. Qualified means there is a verifiable paid online course/programme, an identifiable creator/business, and a public contact route. Actual operational pain, product fit, budget and buying authority must be established through discovery.
+
+Four e-commerce education prospects were promoted: L-005 Oussama Mesloub (Zimou, 25,000 DA course), L-006 Taki Eddine Charny (Resolve, 9,700 DA course), L-007 Ilyes Derradji (Stork, 99,000 DA course; strategic/large account), and L-008 DGP Academy / Abdou Samahi (62,000 DA programme with year-long coaching). Existing L-001 ZN Digital Coaching reconfirmed, not duplicated.
+
+**Current qualified total: 8/100. Remaining: 92.** These are qualified prospects, not validated SaaS customers or proven pain points.
