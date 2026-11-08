@@ -269,3 +269,12 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **École ECoIn:** first-party site claims 5,000+ graduates; LinkedIn identifies 11–50 employees and founding in 2004. Excluded from small owner-led ICP. Sources: https://ecoin-dz.com/ ; https://www.linkedin.com/company/ecole-ecoin
 
 **Updated accounting:** 101 distinct businesses screened; 3 qualified; 36 unverified; 62 excluded; shortfall 97.
+
+
+## Additional Ouedkniss training listings — 2026-11-08
+
+- **Ilhem Bounoua:** Ouedkniss listing dated 23 August 2026 advertises a 22,000 DA WordPress online course with six 3-hour sessions covering setup, Elementor, WooCommerce, blog, SEO and deployment. No phone/email or tool/platform details. Unverified. Source: https://www.ouedkniss.com/schools-training-formation-wordpress-en-ligne-gue-de-constantine-alger-algeria-d47844205?lang=en
+- **Khaled Seghirate:** Ouedkniss listings advertise Nuke compositing at 18,000 DA and ZBrush at 20,000 DA; both one-month online courses via Zoom/Discord, eight 3-hour sessions, exercises and corrections; public phone/email. Ads dated December 2025; no current cohort. Unverified, one instructor record across both courses. Sources: https://www.ouedkniss.com/ecoles-formations-formation-en-ligne-compositing-avec-nuke-alger-centre-algerie-d53072996 ; https://www.ouedkniss.com/schools-training-formation-en-ligne-zbrush-3d-alger-centre-algeria-d53077802
+- **Abdou Amine / abdou_amine:** Ouedkniss advertises a 15,000 DA six-day Power BI course, online or in-person, individual or group; contact 0557 98 03 91 / 0542 19 20 43. Seller alias not matched to a confirmed owner. Unverified. Source: https://www.ouedkniss.com/ecoles-formations-formation-power-bi-business-intelligence-ouled-fayet-alger-algerie-d53202266?lang=fr
+
+**Updated accounting:** 104 distinct businesses screened; 3 qualified; 39 unverified; 62 excluded; shortfall 97.
