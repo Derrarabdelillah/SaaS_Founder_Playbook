@@ -415,3 +415,13 @@ BANX Engineering was moved out of the unverified queue after confirming that its
 - Next action: Find a current 2026/27 cohort announcement and identify the institute operator before qualification.
 
 **Decision for all three:** Unverified — not counted as qualified. Evidence establishes promising paid/online signals but does not yet clear every mandatory gate.
+
+
+### Oussama Mesloub — e-commerce training (Zimou School)
+- Evidence: Zimou School lists a paid 12-hour professional e-commerce course at 25,000 DA, created 22 February 2026, with 215/400 students shown on the course page. The trainer is identified as Oussama Mesloub; his Instagram handle is reported as @oussamaxmesloub and a public creator listing places him in Annaba, Algeria.
+- Course source: https://www.zimou.school/course/FORMATION-ECOMMERCE-PRO
+- Platform context: The course is delivered/listed on Zimou School, a third-party Algerian course platform; Zimou describes itself as an education platform. Third-party platform usage is not automatically disqualifying under the current ICP, but confirm whether Oussama operates a separate business or is part of Zimou.
+- Public identity source: https://socialveins.com/influencer/instagram/oussamaxmesloub ; platform profile: https://zimou.school/
+- Unresolved: No reliable public business phone/email or owner-operated business/team-size evidence; course page is current-ish but no fresh November 2026 cohort or recent launch verified; confirm whether the course is still actively sold, whether Zimou handles student access and payment administration, and whether Oussama is a small independent trainer rather than a platform operator.
+- Next action: Verify current sales/activity and identify the actual business decision-maker through the trainer's public social profiles before qualification.
+- Status: Unverified — not counted.
