@@ -9,6 +9,8 @@ description: Discover, verify, deduplicate, batch, and track 100 new qualified A
 
 On every run, deliver a batch target of **100 NEW, unique, fully qualified prospects** matching the current ICP, and persist the results to this repository's GitHub CRM. The user's manual responsibility is to contact the prepared prospects and report contact outcomes. The skill owns research, evidence verification, deduplication, qualification, prioritization, batch creation, CRM maintenance, and audit.
 
+**Delivery format:** Prepare and deliver one consolidated batch report/list. Do not drip-feed prospects one by one, request individual approvals, or pause after each lead for user review. Keep candidates internal until the batch is complete or research is exhausted.
+
 **100 is a target, never a reason to weaken qualification.** Continue discovery and verification across available source families until 100 new prospects pass every mandatory gate or reasonable public research is exhausted. If fewer than 100 pass, save only the verified leads, report the exact count and shortfall, and keep unverified candidates in a separate queue. Never invent businesses, contacts, sources, founders, platform status, or evidence.
 
 Do not send messages, follow, connect, submit forms, book meetings, or contact prospects. The user's role is manual outreach.
