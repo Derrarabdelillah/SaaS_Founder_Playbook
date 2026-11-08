@@ -3,7 +3,7 @@
 **Research date:** 2026-11-08  
 **Geography:** Algeria  
 **Target:** 100 new fully qualified prospects  
-**Outcome (latest reconciliation):** 4 qualified; 41 unverified; 68 excluded; 113 screened; shortfall 96
+**Outcome (latest reconciliation):** 4 qualified; 40 unverified; 69 excluded; 113 screened; shortfall 96
 
 ## Source coverage
 
@@ -250,7 +250,7 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Almikatro — L-003:** first-party site confirms founder Achraf Sai, three specialist instructors, five live engineering courses, 150+ cumulative paying students, current November cohorts, published prices, Google Meet/Zoom live sessions, recordings, WhatsApp support and local payment methods. Qualified as L-003. Sources: https://almikatro.com/fr/about ; https://almikatro.com/fr/ ; https://almikatro.com/fr/courses ; https://almikatro.com/fr/contact
 - **The English Circle:** Ouedkniss ad advertises paid A1–B2, IELTS and conversation programmes at 6,500–8,000 DA per level, 48 live hours over six weeks, Google Meet and groups capped at six. Seller name Mohamed Elhadi Aidoud and email theenglishcircle.dz@gmail.com. Link-in-bio describes it as an online platform, so LMS status and current cohort require verification. Added to unverified queue. Sources: https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408 ; https://lnk.bio/The_English_circle
 
-**Latest accounting:** 113 distinct businesses screened; 4 qualified; 41 unverified; 68 excluded; shortfall 96.
+**Latest accounting:** 113 distinct businesses screened; 4 qualified; 40 unverified; 69 excluded; shortfall 96.
 
 
 ## Additional screening — 2026-11-08
@@ -331,3 +331,11 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - **Merkez Al Arabiyah:** Telegram post describes Algerian online classes capped at five learners, 250 DA/hour, Zoom lessons and WhatsApp teacher support; public phone numbers and email are listed. Current cohort, owner/scale and no-LMS status unresolved. Source: https://telegram.me/s/merkezalarabiyah?before=829
 
 **Qualification:** All three remain unverified and do not count toward the 100-lead target. They are distinct candidate operators, not three qualified leads.
+
+
+## Additional exclusion checks — 2026-11-08
+
+- **BANX Engineering Algérie:** moved from unverified to excluded after reviewing its store and LinkedIn profile. Its primary business is mechanical engineering/design; SOLIDWORKS training is a service line, not a separate small training academy. Sources: https://www.ouedkniss.com/store/24936/banx-engineering-algerie/ ; https://fr.linkedin.com/in/ilyas-rouag-5093a0139
+- **HELLO English Center — HEC:** first-party contact page confirms online courses, but LinkedIn company page lists 51–200 employees and multiple teachers; excluded from the small owner-led ICP. Sources: https://helloenglishcenter.com/contact-us/ ; https://dz.linkedin.com/company/helloenglishcenterdz
+
+**Latest accounting:** 113 distinct businesses screened; 4 qualified; 40 unverified; 69 excluded; shortfall 96.
