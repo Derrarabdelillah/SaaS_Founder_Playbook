@@ -818,3 +818,15 @@ See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register
 - Sources: https://play.google.com/store/apps/details?id=co.jarvis.tecr ; https://www.ouedkniss.com/ecoles-formations-%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D8%B2%D9%8A%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-bab-ezzouar-alger-algerie-d55123408
 - Decision: Excluded — not counted.
 
+
+
+## Research continuation — 2026-11-08
+
+Three distinct candidates were added to the unverified queue:
+- **Study Math Physics with Dihia / Dihia Berkouk:** paid monthly online learning at 2,000 DA per subject, eight two-hour sessions, CCP/BaridiMob payment and Telegram group access. Still unclear whether this is a scalable independent course business or ordinary tutoring; current cohort, owner role, scale and full platform workflow need verification. Sources: https://t.me/s/Drdihia?before=4184 ; https://t.me/s/Drdihia?before=4218
+- **Mohamed Amine Zeddoun:** paid 1,500 DA “دورة الأمل” and live class posts; registration via @zededu. Current cohort, course type, business ownership/scale and learner workflow unresolved. Source: https://t.me/s/amine_zeddoun?before=2094
+- **Merkez Al Arabiyah:** online Arabic classes advertised at 250 DA/hour, maximum five learners, Zoom and WhatsApp support; public phone/email. Current cohort, owner/scale and dedicated-platform status unresolved. Source: https://telegram.me/s/merkezalarabiyah?before=829
+
+**Decision:** All three remain unverified and are not counted as qualified.
+
+**Working reconciliation after this pass:** 4 qualified / 45 unverified / 67 excluded / 116 screened / 96 remaining to the qualified-lead target. This uses the audit's 42-unverified baseline and adds three candidates; earlier summary sections contain a one-record discrepancy and should be normalized.
