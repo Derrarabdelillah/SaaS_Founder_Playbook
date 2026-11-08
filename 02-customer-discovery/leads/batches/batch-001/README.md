@@ -9,13 +9,13 @@
 
 ## Result
 
-Research pass screened **99 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **101 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 3 |
-| Unverified candidates retained for follow-up research | 35 |
-| Excluded candidates | 61 |
+| Unverified candidates retained for follow-up research | 36 |
+| Excluded candidates | 62 |
 | Qualified target | 100 |
 | Shortfall | 97 |
 
@@ -219,7 +219,7 @@ Updated totals: 2 qualified / 30 unverified / 58 excluded / 90 screened. Shortfa
 - **Aya's Courses / Alem Aya Hanane:** unverified. Independent auto-entrepreneur with several paid online courses and public contact; confirm that no dedicated learner portal is used.
 - **MF Consulting:** unverified. Paid Google Meet public-procurement course advertised at 15,000 DA, but the published cohort ended in September and owner/scale/platform status remain unresolved.
 
-Updated totals: 3 qualified / 35 unverified / 61 excluded / 99 screened. Shortfall: 97.
+Updated totals: 3 qualified / 36 unverified / 62 excluded / 101 screened. Shortfall: 97.
 
 
 ## Additional online language provider — 2026-11-08
@@ -247,3 +247,11 @@ Updated totals: 3 qualified / 33 unverified / 59 excluded / 95 screened. Shortfa
 - **Samarsal:** excluded. Only a February 2024 paid online training offer was found; no current offer was verified.
 
 Updated totals: 3 qualified / 35 unverified / 61 excluded / 99 screened. Shortfall: 97.
+
+
+## Engineering-training provider screening — 2026-11-08
+
+- **BANX Engineering Algérie:** unverified. Paid SOLIDWORKS training includes an online option (19,900 DA, four days, videos/PDFs); Ilyas Rouag is identified as trainer and public phone/email are available. It may be a training service line of an engineering bureau; ownership, team size and learner platform workflow need verification.
+- **École ECoIn:** excluded. LinkedIn reports 11–50 employees and founding in 2004; first-party site claims 5,000+ graduates and a broad training school. Current visible training offers are primarily campus-based.
+
+Updated totals: 3 qualified / 36 unverified / 62 excluded / 101 screened. Shortfall: 97.
