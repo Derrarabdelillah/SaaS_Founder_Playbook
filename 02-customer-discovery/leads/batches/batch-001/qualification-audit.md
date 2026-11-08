@@ -1,7 +1,7 @@
 # Qualification Audit — Batch 001
 
 **Audit date:** 2026-11-08  
-**Result:** 1 qualified / 12 unverified / 23 excluded  
+**Result:** 1 qualified / 13 unverified / 27 excluded  
 **Rule:** Every mandatory gate must pass with source-backed evidence. Unknown is not a pass.
 
 ## Qualified lead
@@ -196,16 +196,38 @@
 
 ## Excluded candidates screened
 
-See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register and evidence. Twenty-three businesses/brands were excluded from the batch because they already use dedicated platforms, are platforms themselves, are too large/enterprise-oriented, are not online course sellers, or fail another mandatory ICP criterion.
+See [excluded-leads.md](../../excluded-leads.md) for the full exclusion register and evidence. Twenty-seven businesses/brands were excluded from the batch because they already use dedicated platforms, are platforms themselves, are too large/enterprise-oriented, are not online course sellers, or fail another mandatory ICP criterion.
 
 ## Batch audit summary
 
-- Distinct businesses/brands screened after merging repeated listings: 36
+- Distinct businesses/brands screened after merging repeated listings: 41
 - Qualified leads: 1
-- Unverified candidates: 12
-- Excluded candidates: 23
+- Unverified candidates: 13
+- Excluded candidates: 27
 - Duplicate listings merged: repeated CorePath Academy, ZN Digital Coaching and other multi-page results
 - Lead IDs assigned: L-001
 - Target shortfall: 99
 
 **Conclusion:** One prospect passed the full evidence gates. Do not lower the qualification standard to fill the remaining 99 places.
+
+
+## Extended research addendum — 2026-11-08
+
+### BobTyphon — online computer science and data training
+- Paid course: UNKNOWN — no price/payment proof in the listing.
+- Online delivery: PASS — listing states 100% online, small groups and learner support.
+- Small/independent: UNKNOWN — seller uses a pseudonymous marketplace profile.
+- Decision-maker: UNKNOWN — real name not found.
+- No dedicated LMS: UNKNOWN — delivery platform not specified.
+- Public contact: PARTIAL — Ouedkniss seller messaging only; no public phone/email.
+- Current activity: UNKNOWN — listing date is January 2026; current cohort not verified.
+- Source: https://www.ouedkniss.com/ecoles-formations-en-ligne-informatique-data-alger-centre-algerie-d53325197
+- Decision: Unverified; not counted.
+
+### New exclusions
+- Yacine Academy — dedicated catalogue and learner login/member area: https://www.yacineacademy.com/catalog and https://yacineacademy.com/form/connect
+- IDASM — first-party course catalogue and learner platform: https://idasm.com/ and https://idasm.com/courses/data_analyst/
+- Chomsky School — virtual campus and digital learner environment: https://www.schoolandcollegelistings.com/DZ/Ouled-Djellal/104815635695703/Chomsky-school
+- AlloCode — software/e-learning provider, not an independent small trainer under the strict ICP: https://www.linkedin.com/company/allocode and https://www.allocode.com/en/academy/
+
+**Updated totals:** 41 screened / 1 qualified / 13 unverified / 27 excluded / 99 shortfall. No additional qualified lead was found.
