@@ -124,3 +124,6 @@ Do not infer identity matches. In particular, Zaid is not confirmed to be @zeyd.
 
 
 | Lilix Consulting / Lilix Tech Academy | https://lilixconsulting.dz/; https://mystagedz.com/ | Software/creative consultancy with a training academy, not a small independent trainer. Its FAQ requires learners to create an account on its own platform and upload payment proof to receive course access; fails the no-dedicated-platform gate. | https://lilixconsulting.dz/faq/ ; https://lilixconsulting.dz/lilix-tech/ ; https://mystagedz.com/contact/ | 2026-11-08 | Reconsider only if a separate independent trainer operating outside the Lilix platform is identified |
+
+
+| DGP Academy / Abdou Samahi | dgpacademy.com; founder identified as Abdou Samahi | Current paid digital-products/e-commerce training at 62,000 DA with year-long coaching, but the seller's own academy website issues learner accounts ("I have an account / دخول") and opens account access after payment; this is a dedicated learner-access platform, failing the no-own-platform gate. | https://dgpacademy.com/ | 2026-11-08 | Reconsider only if the trainer stops using the dedicated learner-account platform and runs a separate manual/third-party workflow |
