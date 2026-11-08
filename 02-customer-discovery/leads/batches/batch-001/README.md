@@ -14,8 +14,8 @@ Research pass screened **113 distinct businesses/brands** after merging repeated
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 4 |
-| Unverified candidates retained for follow-up research | 41 |
-| Excluded candidates | 68 |
+| Unverified candidates retained for follow-up research | 45 |
+| Excluded candidates | 67 |
 | Qualified target | 100 |
 | Shortfall | 96 |
 
@@ -304,3 +304,10 @@ Updated totals: 3 qualified / 43 unverified / 67 excluded / 113 screened. Shortf
 - **The English Circle** moved from unverified to excluded after locating its dedicated class-management app. The app supports class data, attendance, fee management, homework submission and performance reports; Google Play lists 5K+ downloads.
 
 Updated totals: 3 qualified / 42 unverified / 68 excluded / 113 screened. Shortfall: 97.
+
+
+## Research continuation — 2026-11-08
+
+Three additional independent-trainer candidates were added to the unverified queue: Study Math Physics with Dihia, Mohamed Amine Zeddoun, and Merkez Al Arabiyah. None is counted as qualified because owner-led scale, current cohort status, or complete learner-access/platform workflow remains unresolved.
+
+**Reconciled working totals:** 4 qualified / 45 unverified / 67 excluded / 116 screened / 96 qualified leads still needed. The four qualified records are L-001–L-004 in the CSV. This working total uses the qualification audit's 42-unverified baseline before adding the three candidates; historical summary lines elsewhere in the repository had a one-record status discrepancy and should be normalized in a later cleanup.
