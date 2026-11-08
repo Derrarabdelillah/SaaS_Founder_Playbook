@@ -280,17 +280,9 @@ The next pass should prioritize direct first-party owner/platform checks for the
 **Updated accounting:** 104 distinct businesses screened; 3 qualified; 39 unverified; 62 excluded; shortfall 97.
 
 
-## Additional directory research — 2026-11-08
+## Online language schools — 2026-11-08
 
-- **WH Training Center:** public page says modern language and practical training programmes, in-person and online; public phone/email. No paid cohort, owner or LMS workflow confirmed. Added to unverified queue. Sources: https://www.megabizdir.com/DZ/Algiers/65251-10/genre/191533400865548/ ; https://dz.linkedin.com/in/mohamed-haouchine-4879437b
-- **SARL Insight Academy:** listing says foreign languages and professional training in-person or remotely worldwide; 2026 activity and trainer recruitment, public phone/email. Owner, price and platform status unresolved. Added to unverified queue. Source: https://www.schoolandcollegelistings.com/DZ/Algiers/2219759861678176/SARL-Insight-Academy
-- **My Corner:** online English classes and July 2026 educational content; no public price/phone/email. Added to unverified queue. Source: https://www.findglocal.com/DZ/Oran/142191498970772/My-corner
-- **Apprendre l'anglais par téléconférence:** listing describes teleconference English learning; no paid course, owner or public contact found. Added to unverified queue. Source: https://www.findglocal.com/DZ/Oran/65812-10/genre/2250/Formation
-- **Haqo Business:** public page advertises an online clothing-commerce course and reports 72 current students; no price/contact/learner workflow found. Added to unverified queue. Sources: https://www.megabizdir.com/DZ/Algiers/110870535390555/Haqo-business ; https://haqobusiness.online/
-- **E-Planet Algeria:** international organisation with 11–50 employees and teacher/student login for its e-learning programme. Excluded. Sources: https://www.eplaneteducation.com/ ; https://eplaneteducation.com/Home/StudentsOnline ; https://dz.linkedin.com/company/eplanetalgeria
-- **English with Safa at home:** donation-funded/free school project, not paid-course seller. Excluded. Source: https://www.megabizdir.com/DZ/Algiers/65251-10/8
-- **Daridja avec Aya:** self-paced video course, quizzes and private community delivered through Systeme.io; excluded for dedicated course platform. Sources: https://daridjaya.systeme.io/ ; https://daridjaya.systeme.io/9430fbfb
-- **Noor Academy (sewing):** physical academy with branches; no online course delivery evidence. Excluded. Sources: https://nooracademydz.com/ ; https://www.yellowmega.com/DZ/Algiers/116570434637404/Noor-Academy
-- **Zest Academy:** current English registrations and public WhatsApp, but no online delivery evidence. Excluded. Source: https://www.megabizdir.com/DZ/Algiers/101168368290960/Zest-Academy
+- **Linguamaster:** Ouedkniss listing describes online one-to-one/group English courses and Business English; LinkedIn reports 2–10 employees, founded 2024, recent teacher recruitment. Contact 0799 64 08 38 / contact@linguamaster.co. Price and LMS status unresolved. Unverified. Sources: https://www.ouedkniss.dz/ecoles-formations-formation-cours-de-langue-anglaise-english-courses-kouba-alger-algerie-d45609710 ; https://www.linkedin.com/company/linguamasterofficial ; https://www.ouedkniss.com/schools-training-business-english-course-cours-anglais-daffaires-kouba-alger-algeria-d53276567?lang=en
+- **Lingua Language Academy:** first-party site lists paid 100% online courses in four languages, 3,000–4,000 DA/month, small groups, Telegram follow-up, digital books/PDFs and recordings on request. Public phone +213 655 029 719 and email acadlingua@gmail.com. Founder, scale and full learner-access workflow unresolved. Unverified. Sources: https://linguacademy.org/ ; https://linguacademy.org/courses/spanish
 
-**Updated accounting:** 111 distinct businesses screened; 3 qualified; 41 unverified; 67 excluded; shortfall 97.
+**Updated accounting:** 106 distinct businesses screened; 3 qualified; 41 unverified; 62 excluded; shortfall 97.
