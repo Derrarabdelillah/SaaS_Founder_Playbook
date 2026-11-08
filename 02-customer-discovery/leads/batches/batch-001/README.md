@@ -14,7 +14,7 @@ Research pass screened **111 distinct businesses/brands** after merging repeated
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 3 |
-| Unverified candidates retained for follow-up research | 41 |
+| Unverified candidates retained for follow-up research | 42 |
 | Excluded candidates | 67 |
 | Qualified target | 100 |
 | Shortfall | 97 |
@@ -280,4 +280,13 @@ Updated totals: 3 qualified / 41 unverified / 67 excluded / 111 screened. Shortf
 - **Linguamaster:** unverified. LinkedIn describes a 2–10 employee online language school founded 2024; Ouedkniss lists one-to-one/group online English and Business English, with phone/email. Prices and complete learner access workflow not confirmed.
 - **Lingua Language Academy:** unverified. First-party site lists paid online language classes at 3,000–4,000 DA/month, small groups, Telegram follow-up, PDFs and recordings on request; public phone/email. Owner, scale and exact learner workflow unknown.
 
-Updated totals: 3 qualified / 41 unverified / 62 excluded / 106 screened. Shortfall: 97.
+Updated totals: 3 qualified / 42 unverified / 64 excluded / 109 screened. Shortfall: 97.
+
+
+## Language-center screening — 2026-11-08
+
+- **HELLO English Center (HEC):** unverified. First-party site and Ouedkniss list paid-looking online English courses, IELTS/TOEFL and corporate programmes; live online lessons, public phone/email. Pricing, owner/scale and learner portal status unknown.
+- **Essal Institute:** excluded. First-party site describes a student portal, course materials/progress, student services and student cards; broad multi-division institute outside small owner-led ICP.
+- **Canny School:** excluded. Current public listings show language/exam-preparation courses but no online delivery evidence.
+
+Updated totals: 3 qualified / 42 unverified / 64 excluded / 109 screened. Shortfall: 97.
