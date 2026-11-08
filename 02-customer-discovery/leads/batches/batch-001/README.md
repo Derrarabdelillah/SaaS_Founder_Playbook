@@ -9,17 +9,17 @@
 
 ## Result
 
-Research pass screened **91 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **95 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 3 |
-| Unverified candidates retained for follow-up research | 30 |
-| Excluded candidates | 58 |
+| Unverified candidates retained for follow-up research | 33 |
+| Excluded candidates | 59 |
 | Qualified target | 100 |
 | Shortfall | 97 |
 
-L-001, L-002 and L-003 passed every mandatory gate. The thirty unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
+L-001, L-002 and L-003 passed every mandatory gate. The thirty-three unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
 
 ## Qualified lead
 
@@ -219,7 +219,7 @@ Updated totals: 2 qualified / 30 unverified / 58 excluded / 90 screened. Shortfa
 - **Aya's Courses / Alem Aya Hanane:** unverified. Independent auto-entrepreneur with several paid online courses and public contact; confirm that no dedicated learner portal is used.
 - **MF Consulting:** unverified. Paid Google Meet public-procurement course advertised at 15,000 DA, but the published cohort ended in September and owner/scale/platform status remain unresolved.
 
-Updated totals: 3 qualified / 30 unverified / 58 excluded / 91 screened. Shortfall: 97.
+Updated totals: 3 qualified / 33 unverified / 59 excluded / 95 screened. Shortfall: 97.
 
 
 ## Additional online language provider — 2026-11-08
@@ -227,3 +227,13 @@ Updated totals: 3 qualified / 30 unverified / 58 excluded / 91 screened. Shortfa
 - **The English Circle:** retained unverified. Public offer includes paid A1–B2/IELTS/conversation programmes at 6,500–8,000 DA, six-person groups and Google Meet delivery. Ouedkniss names Mohamed Elhadi Aidoud and publishes a business email. A link-in-bio describes it as an online platform, so dedicated LMS status must be clarified; current cohort after April 2026 also needs verification.
 
 Updated totals: 2 qualified / 31 unverified / 58 excluded / 91 screened. Shortfall: 98.
+
+
+## Additional first-party and marketplace screening — 2026-11-08
+
+- **NextStep Academy:** unverified. Multiple paid courses priced 15,000–45,000 DA, 100% online Google Meet on course pages, public WhatsApp/email; owner, small-team status and platform workflow unknown. Site FAQ also conflicts with online format by describing in-person classes.
+- **AZ.ENGLISH Academy:** unverified. Ouedkniss lists paid English lessons at 600–900 DA/session via Google Meet and claims 100+ learners; no usable phone/email or named instructor in listing.
+- **Algeria English Academy:** unverified. First-party site advertises live online English lessons and publishes two Algerian phone numbers; pricing, owner, scale and platform workflow unknown.
+- **Sila Academy:** excluded. First-party site presents a 23-course catalogue, structured learning paths, course modules and trainer/white-label platform offering.
+
+Updated totals: 3 qualified / 33 unverified / 59 excluded / 95 screened. Shortfall: 97.
