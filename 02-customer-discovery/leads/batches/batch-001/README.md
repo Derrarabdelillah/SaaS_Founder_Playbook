@@ -9,12 +9,12 @@
 
 ## Result
 
-Research pass screened **90 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **91 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 3 |
-| Unverified candidates retained for follow-up research | 30 |
+| Unverified candidates retained for follow-up research | 31 |
 | Excluded candidates | 58 |
 | Qualified target | 100 |
 | Shortfall | 97 |
@@ -89,7 +89,7 @@ A further search pass screened five additional distinct providers:
 - Score: 90/100; confidence: High for ICP fit, medium for exact current pricing/cohort terms.
 - Status: Not contacted.
 
-**Updated totals:** 2 qualified / 30 unverified / 58 excluded / 90 distinct businesses screened. Shortfall: 98.
+**Updated totals:** 2 qualified / 31 unverified / 58 excluded / 91 distinct businesses screened. Shortfall: 98.
 
 
 ## Additional research queue additions — 2026-11-08
@@ -220,3 +220,10 @@ Updated totals: 2 qualified / 30 unverified / 58 excluded / 90 screened. Shortfa
 - **MF Consulting:** unverified. Paid Google Meet public-procurement course advertised at 15,000 DA, but the published cohort ended in September and owner/scale/platform status remain unresolved.
 
 Updated totals: 3 qualified / 31 unverified / 58 excluded / 92 screened. Shortfall: 97.
+
+
+## Additional online language provider — 2026-11-08
+
+- **The English Circle:** retained unverified. Public offer includes paid A1–B2/IELTS/conversation programmes at 6,500–8,000 DA, six-person groups and Google Meet delivery. Ouedkniss names Mohamed Elhadi Aidoud and publishes a business email. A link-in-bio describes it as an online platform, so dedicated LMS status must be clarified; current cohort after April 2026 also needs verification.
+
+Updated totals: 2 qualified / 31 unverified / 58 excluded / 91 screened. Shortfall: 98.
