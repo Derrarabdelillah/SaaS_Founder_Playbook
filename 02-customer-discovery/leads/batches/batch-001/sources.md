@@ -120,3 +120,12 @@ The next pass should prioritize direct first-party owner/platform checks for the
 - Additional current search results reviewed: Afri@MEL offers free training (not paid); TeamElGhazi advertises a practice platform and student login and is not Algeria-based; IPHEF operates its own platform; CVBooster course requires access to an educational platform; these were not qualified.
 
 **Updated accounting:** 48 distinct businesses screened; 2 qualified; 18 unverified; 28 excluded; shortfall 98.
+
+
+## Further discovery — 2026-11-08
+
+- **Guessar Ines:** Ouedkniss advertises an eight-session SketchUp course, 100% online via Google Meet, with recordings and resources. The listed 70 DA appears to be a placeholder; no public phone/email or actual price. Added to unverified queue. Source: https://www.ouedkniss.com/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-formation-sketchup-en-ligne-%D8%A7%D9%84%D8%A8%D9%84%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d57265296
+- **Khawla / khawla1307:** Ouedkniss advertises monthly online programming classes for children, 2,800–4,000 DA, via Zoom/Google Meet, with weekly materials and individual follow-up. Public email khawla1377@gmail.com. Course-vs-tutoring classification, current activity and platform status unresolved. Added to unverified queue. Sources: https://www.ouedkniss.com/ecoles-formations-cours-de-programmation-pour-enfants-et-adolescents-9-17ans-en-ligne-google-meet-jijel-algerie-d55687984 ; https://www.ouedkniss.dz/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%AF%D8%B1%D9%88%D8%B3-%D8%AF%D8%B9%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d56024464
+- **AI DZ Academy:** official terms confirm an Algerian auto-entrepreneur operator, paid courses, and its own account-based learning platform. Excluded. Source: https://aidzacademy.org/conditions-generales.html
+
+**Updated accounting:** 51 distinct businesses screened; 2 qualified; 20 unverified; 29 excluded; shortfall 98.
