@@ -9,17 +9,17 @@
 
 ## Result
 
-Research pass screened **53 distinct businesses/brands** after merging repeated listings for the same operator.
+Research pass screened **57 distinct businesses/brands** after merging repeated listings for the same operator.
 
   Outcome | Count |
 |---|---:|
 | New fully qualified leads | 2 |
-| Unverified candidates retained for follow-up research | 22 |
-| Excluded candidates | 30 |
+| Unverified candidates retained for follow-up research | 23 |
+| Excluded candidates | 33 |
 | Qualified target | 100 |
 | Shortfall | 98 |
 
-L-001 and L-002 passed every mandatory gate. The twenty-two unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
+L-001 and L-002 passed every mandatory gate. The twenty-three unverified candidates are documented separately in the global [research queue](../../research-queue.md). They are not ready to be counted as qualified.
 
 ## Qualified lead
 
@@ -89,7 +89,7 @@ A further search pass screened five additional distinct providers:
 - Score: 90/100; confidence: High for ICP fit, medium for exact current pricing/cohort terms.
 - Status: Not contacted.
 
-**Updated totals:** 2 qualified / 22 unverified / 30 excluded / 53 distinct businesses screened. Shortfall: 98.
+**Updated totals:** 2 qualified / 23 unverified / 32 excluded / 57 distinct businesses screened. Shortfall: 98.
 
 
 ## Additional research queue additions — 2026-11-08
@@ -125,3 +125,13 @@ Updated totals: 2 qualified / 20 unverified / 29 excluded / 51 screened. Shortfa
 - **Santé Neutre:** excluded from this strict small owner-led ICP. Public pages describe an established institution with 1,000+ trained practitioners, multiple programmes and a 50+ learner exchange group.
 
 Updated totals: 2 qualified / 22 unverified / 30 excluded / 53 screened. Shortfall: 98.
+
+
+## Further discovery — 2026-11-08
+
+- **Dynamic Partners / Dynamic Education:** added to unverified queue. LinkedIn shows a 2–10 employee Algerian consultancy/training office; current online treasury and invoicing courses, PDF support and public contacts. Whether training is an independent business line and whether a dedicated learner platform exists are unresolved.
+- **Learn More:** excluded after first-party site confirms a dedicated online learning platform with self-paced modules, recordings and learner forums.
+- **Cible Vision:** excluded because its online training uses a dedicated platform.
+- **DTRAIN Consulting:** excluded because it is an industrial engineering/consulting company with training as one service line and a larger operating footprint.
+
+Updated totals: 2 qualified / 23 unverified / 32 excluded / 57 screened. Shortfall: 98.
