@@ -1,7 +1,7 @@
 # Ideal Customer Profile — Working Definition
 
 **Status:** Selected working ICP; qualification still required  
-**Last updated:** 2026-11-07
+**Last updated:** 2026-11-16
 
 ## 1. Primary ICP
 
@@ -9,11 +9,13 @@ Independent Algerian trainers and small training academies that:
 
 - Already sell courses online.
 - Sell their own training or educational programs to learners.
+- Have an owner or coach responsible for the business or training operation.
+- Serve **more than 40 students** (active learners or students enrolled across their current/recent course cycle).
 - Personally manage, or directly supervise, enrollment, payment confirmation, course access or learner delivery.
 - Use a combination of messaging apps, social platforms, forms, spreadsheets, payment methods and lightweight tools.
 - **Do not already operate on a dedicated course or learning-community platform**, whether proprietary or third-party.
 
-The buyer is expected to be the trainer, founder or owner, but confirm who makes decisions and pays.
+The likely buyer is the academy owner or the coach/trainer who controls the operation and budget. Confirm the decision-maker and who pays during discovery.
 
 ## 2. Potential subsegments to distinguish
 
@@ -25,7 +27,7 @@ These are research segments, not separate ICP decisions:
 - Trainers selling through Telegram or WhatsApp communities.
 - Trainers selling through social media and manually handling fulfillment.
 
-Record delivery model, learner volume, payment methods and tools for every interview. Do not assume that businesses in these groups share the same problem.
+Record delivery model, learner volume, payment methods and tools for every interview. Verify whether the stated student count means active students, total enrolled students, or cumulative students served; do not treat these as interchangeable. Do not assume that businesses in these groups share the same problem.
 
 ## 3. Qualification checklist
 
@@ -33,11 +35,12 @@ A lead is **Fit (provisional)** only when public evidence or an initial conversa
 
 - [ ] Based in Algeria or actively selling to Algerian learners.
 - [ ] Sells its own online course(s), not only unrelated services.
-- [ ] Has an identifiable trainer/owner or responsible operator.
+- [ ] Has an identifiable academy owner, coach/trainer or responsible operator.
+- [ ] Serves more than 40 students; clarify the count and time period.
 - [ ] Appears to manage at least one relevant operational workflow.
 - [ ] Does not already use a dedicated course or learning-community platform.
 
-Upgrade to **Fit (workflow verified)** only after a conversation confirms the business model, tools and actual workflow.
+Upgrade to **Fit (workflow verified)** only after a conversation confirms the business model, student volume, tools and actual workflow.
 
 ## 4. Exclusions
 
@@ -46,6 +49,7 @@ Upgrade to **Fit (workflow verified)** only after a conversation confirms the bu
 - Businesses that only sell physical products or unrelated services.
 - Course creators who do not manage learners or course delivery.
 - Businesses with no online course sales.
+- Trainers or academies with 40 or fewer students.
 
 ## 5. Lead status definitions
 
