@@ -23,6 +23,7 @@ A single source of truth for discovering, validating, building and growing a B2B
 13. [Legal and compliance](12-legal/README.md)
 14. [Decision log](13-decisions/decision-log.md)
 15. [Evidence rules](14-evidence/quality-rules.md)
+16. [Reusable SaaS market sizing framework](reference/market-sizing-framework.md)
 
 ## Repository map
 
@@ -44,7 +45,7 @@ A single source of truth for discovering, validating, building and growing a B2B
 | `13-decisions` | Dated decisions and changes of direction |
 | `14-evidence` | Evidence standards and research quality |
 | `archive` | Historical research retained for traceability |
-| `reference` | Reusable niche-discovery framework |
+| `reference` | Reusable niche-discovery and market-sizing frameworks |
 
 ## Operating principles
 
@@ -57,6 +58,7 @@ A single source of truth for discovering, validating, building and growing a B2B
 - Keep the current ICP narrow until evidence justifies changing it.
 - Do not build a generic LMS by default. The product must emerge from a repeated, costly problem.
 - Record decisions and evidence with dates and source links.
+- Every SaaS opportunity must use the [market sizing framework](reference/market-sizing-framework.md) to calculate TAM, SAM, SOM and revenue scenarios before major build commitment.
 
 ## Current progress
 
