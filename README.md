@@ -6,25 +6,25 @@ This repository is designed to be followed by founders, solo builders and small 
 
 ## Start here
 
-Follow the numbered stages in order. Do not treat the checklist as a race to ship software. The objective is to reduce the biggest risks before committing more time and money.
+Follow the numbered stages in order. Each stage contains guidance, a working template or both. Do not treat the checklist as a race to ship software. The objective is to reduce the biggest risks before committing more time and money.
 
-| Stage | Focus | Main question |
+| Stage | Read this | Main question |
 |---|---|---|
-| 00 | Strategy and opportunity | Which customer and problem are worth investigating? |
-| 01 | Ideal customer profile | Who experiences the problem and can buy? |
-| 02 | Customer discovery | What do customers actually do today? |
-| 03 | Problem validation | Is the problem frequent and consequential? |
-| 04 | Demand validation | Will customers commit, switch or pay? |
-| 05 | Competition and alternatives | What do customers use instead? |
-| 06 | Market research | Is the reachable market large enough? |
-| 07 | Business model | Can the business earn sustainable revenue? |
-| 08 | Go-to-market | How will the first customers be acquired? |
-| 09 | Metrics | How will progress and economics be measured? |
-| 10 | Product | What is the smallest solution that delivers value? |
-| 11 | Technology and delivery | Can the team build and operate it reliably? |
-| 12 | Legal and trust | What obligations apply in the target markets? |
-| 13 | Decisions | What was decided, why and based on which evidence? |
-| 14 | Evidence quality | Can another person verify the claims? |
+| 00 | [Strategy and opportunity](00-strategy/current-opportunity.md) | Which customer and problem are worth investigating? |
+| 01 | [Ideal customer profile](01-icp/definition.md) | Who experiences the problem and can buy? |
+| 02 | [Customer discovery](02-customer-discovery/README.md) | What do customers actually do today? |
+| 03 | [Problem validation](03-problem-validation/problem-register.md) | Is the problem frequent and consequential? |
+| 04 | [Demand validation](04-demand-validation/README.md) | Will customers commit, switch or pay? |
+| 05 | [Competition and alternatives](05-competitive-landscape/README.md) | What do customers use instead? |
+| 06 | [Market research and sizing](06-market-research/README.md) | Is the reachable market large enough? |
+| 07 | [Business model and pricing](07-business-model/README.md) | Can the business earn sustainable revenue? |
+| 08 | [Go-to-market](08-go-to-market/README.md) | How will the first customers be acquired? |
+| 09 | [Metrics](09-metrics/README.md) | How will progress and economics be measured? |
+| 10 | [Product and MVP](10-product/README.md) | What is the smallest solution that delivers value? |
+| 11 | [Technology and delivery](11-technology/README.md) | Can the team build and operate it reliably? |
+| 12 | [Legal, privacy and trust](12-legal/README.md) | What obligations apply in the target markets? |
+| 13 | [Decision log](13-decisions/decision-log.md) | What was decided, why and based on which evidence? |
+| 14 | [Evidence quality](14-evidence/quality-rules.md) | Can another person verify the claims? |
 
 ## How to use this repository
 
@@ -52,8 +52,10 @@ Follow the numbered stages in order. Do not treat the checklist as a race to shi
 ## Repository map
 
 - `00-strategy` to `14-evidence`: the complete founder workflow.
+- `02-customer-discovery/interviews`: interview record template and index.
+- `02-customer-discovery/leads`: prospect qualification, research and outreach templates.
 - `reference`: supporting methods for niche discovery and market sizing.
-- `skills`: optional instructions for repeatable research tasks.
+- `skills`: optional instructions for repeatable prospect research tasks.
 
 The folder names are intentionally stable so teams can use the same structure for each new SaaS project. The contents are reusable guidance and blank working templates, not claims about a particular market.
 
