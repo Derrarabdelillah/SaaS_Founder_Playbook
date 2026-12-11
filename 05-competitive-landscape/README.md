@@ -1,42 +1,44 @@
-# Competitive Landscape and Alternatives
+# 05 | Competitive Landscape and Alternatives
 
-**Current ICP:** Online trainers and small academies in Algeria that do not operate their own proprietary course platform.
+## Purpose
 
-Research direct competitors and the alternatives customers actually use. A competitor is relevant only if it serves the same job/customer or competes for the same budget.
+Understand how customers solve the problem today and why they might change. Competition includes direct products, indirect products, internal processes and doing nothing.
 
-## Categories to investigate
+## Map alternatives
 
-1. Algerian SaaS products serving online trainers or course businesses.
-2. International course platforms and creator tools used by Algerian sellers.
-3. Community and messaging platforms (e.g. Telegram, WhatsApp).
-4. Payment collection and reconciliation methods.
-5. Manual combinations: spreadsheets, forms, links, private groups and human administration.
-6. Custom-built platforms (these are often an exclusion for the target prospect, but remain useful evidence about customer needs).
+| Alternative | Customer segment | Job served | Main strengths | Limitations reported | Pricing / cost | Evidence source |
+|---|---|---|---|---|---|---|
+| [NAME] | [SEGMENT] | [JOB] | [FACTS] | [EVIDENCE] | [VERIFIED PRICE / UNKNOWN] | [URL] |
 
-## Research rules
+Include:
+- Direct competitors solving the same problem.
+- Adjacent products solving part of the workflow.
+- Manual processes, spreadsheets and internal teams.
+- Agencies, consultants or outsourced services.
+- The option to delay or do nothing.
 
-For every product, document:
-- Target customer and job-to-be-done.
-- Actual product workflow, not just homepage claims.
-- Payment/access controls and course-delivery capabilities.
-- Public pricing and hidden/unknown fees.
-- Local payment compatibility and constraints.
-- Customer evidence, clearly separating vendor claims from independent proof.
-- Public social presence, reviews and customer feedback.
-- Strengths, gaps and switching costs.
-- Source links and date checked.
+## Research checklist
 
-Do not fabricate market share, customer counts or traction. Followers, logos and testimonials are not equivalent to active paying customers.
+For each relevant alternative, verify:
+- Target customer and use case.
+- Product capabilities from current product documentation.
+- Pricing, billing unit and contract terms.
+- Onboarding, integrations and switching requirements.
+- Geographic availability and language support.
+- Security, privacy and compliance claims.
+- Recent customer reviews and recurring complaints.
 
-## Current investigation queue
+Do not treat marketing claims as independent proof. Separate verified facts from customer opinions and researcher interpretation.
 
-- Dirassa+ — candidate to research; current ICP fit and product scope not yet established.
-- TKAWEN OS — candidate to research; current ICP fit and product scope not yet established.
-- MIOR — candidate to research; current ICP fit and product scope not yet established.
-- Skool and other international tools — investigate as alternatives where prospects actually use them; use of an external platform does not automatically disqualify a prospect.
+## Positioning
 
-These are research leads, not a verified competitor ranking.
+A credible differentiation statement explains:
+- Which customer is underserved.
+- Which job or outcome matters.
+- Why current alternatives are insufficient.
+- What measurable advantage the new offer can provide.
+- What trade-offs or limitations remain.
 
-## Historical research
+## Exit criteria
 
-[EduPartner analysis](../archive/previous-academy-direction/EduPartner.md) belongs to the earlier in-person academy-management direction. Retained for reference, but it should not be treated as a direct competitor to the current online-trainer ICP without evidence that it serves the same workflow.
+You understand the real alternatives customers use and can explain why a target segment would consider changing. “No competitors” is not a valid conclusion until manual and indirect alternatives have been investigated.

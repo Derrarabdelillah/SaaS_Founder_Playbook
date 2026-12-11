@@ -1,160 +1,45 @@
-# Algerian SaaS Niche Discovery Framework
+# Reference | SaaS Niche Discovery
 
-> Reusable framework for evaluating a potential SaaS niche in Algeria. This is a template, not current market research. Keep facts, customer-reported statements, estimates, hypotheses and unknowns separate.
+## Objective
 
-## 0. Research snapshot
+Find a specific customer group with an important, repeated problem and a credible path to payment.
 
-- Niche:
-- Research date:
-- Geographic scope: Algeria — consider all 58 wilayas where relevant.
-- Status:
-- Final verdict: Explore / Validate / Pause / Reject.
-- Confidence:
+## Research sequence
 
-### Evidence labels
-- **Verified:** Reliable linked source directly supports the claim.
-- **Customer-reported:** A participant reported it; do not generalize without corroboration.
-- **Estimate:** Calculated from incomplete data with method and range.
-- **Assumption:** Not yet tested.
-- **Unknown:** No reliable evidence.
+1. List industries, workflows and customer groups you can access.
+2. Identify recurring tasks, bottlenecks and costly workarounds.
+3. Form multiple problem hypotheses.
+4. Define a narrow ICP for each hypothesis.
+5. Check existing products and non-software alternatives.
+6. Interview people who match the ICP.
+7. Compare problem frequency, impact, urgency and buying authority.
+8. Test demand with a concrete offer.
+9. Estimate reachable market and delivery economics.
+10. Decide to proceed, narrow, pivot or stop.
 
-## 1. Customer and market definition
+## Evaluation dimensions
 
-- Exact buyer and user:
-- Businesses that qualify:
-- Exclusions:
-- Subsegments:
-- Geographic scope:
-- Market boundaries and adjacent categories:
+| Dimension | Questions |
+|---|---|
+| Pain | What breaks, delays or costs money? |
+| Frequency | How often does the problem occur? |
+| Urgency | Why solve it now? |
+| Budget | Who pays and from which budget? |
+| Reachability | Can you consistently reach buyers? |
+| Alternatives | What do they use today? |
+| Competition | Why would they switch? |
+| Economics | Can revenue exceed acquisition and delivery costs? |
+| Feasibility | Can the team deliver safely and reliably? |
+| Expansion | Can the same product serve adjacent segments? |
 
-## 2. Market size and value
+## Avoid false positives
 
-| Metric | Estimate/result | Evidence class | Source/method |
-|---|---:|---|---|
-| Total businesses in scope | Unknown | Unknown | |
-| Eligible businesses | Unknown | Unknown | |
-| Reachable businesses | Unknown | Unknown | |
-| Plausible monthly price | Unknown | Unknown | |
-| TAM | Unknown | Unknown | |
-| SAM | Unknown | Unknown | |
-| SOM | Unknown | Unknown | |
+- A growing industry is not proof of a software opportunity.
+- A competitor's existence is not proof that your segment is underserved.
+- A large TAM is not proof of reachable demand.
+- A long feature list is not a validated problem.
+- A friend or follower praising an idea is not a buyer commitment.
 
-Use bottom-up estimates and disclose coverage limits. Theoretical market size is not a sales forecast.
+## Decision output
 
-## 3. Competitors and alternatives
-
-| Product/alternative | Local/international/manual | Target segment | Public price | Customer evidence | Capabilities | Source/date |
-|---|---|---|---|---|---|---|
-
-Include direct products, international SaaS, manual processes, staff and custom-built systems. Never invent customer counts or market share. Treat logos and vendor claims as unverified until corroborated.
-
-## 4. Customer acquisition and access
-
-- Decision-maker:
-- Where buyers can be reached:
-- Public directories and social channels:
-- Warm introductions required:
-- In-person access:
-- Outreach attempts:
-- Replies:
-- Qualified interviews:
-- Sales-cycle evidence:
-- Trust barriers:
-- Acquisition difficulty and evidence:
-
-## 5. Problem and workflow evidence
-
-| Problem | Segment/role | Trigger | Frequency | Consequence | Current workaround | Evidence |
-|---|---|---|---|---|---|---|
-
-For each problem, reconstruct a recent incident, quantify impact where possible, identify root cause and record contradictory evidence.
-
-## 6. Willingness to pay and economics
-
-- Existing spend and alternatives:
-- Competitor price evidence:
-- Buyer budget owner:
-- Proposed offer:
-- Paid pilot commitments:
-- Actual payments:
-- ARPA:
-- CAC:
-- Gross margin:
-- Churn/retention:
-- Onboarding and support cost:
-
-MRR is recurring revenue, not profit. Do not infer willingness to pay from interest or competitor pricing.
-
-## 7. Product and delivery feasibility
-
-- Smallest valuable outcome:
-- Minimum solution:
-- Manual service possible before automation:
-- Technical complexity:
-- Integrations:
-- Security/privacy:
-- Legal/regulatory risks:
-- Onboarding/support burden:
-- Solo-founder feasibility:
-
-Do not define an MVP before a problem is validated.
-
-## 8. Content-marketing fit
-
-- Where buyers spend time:
-- Can useful content reach decision-makers?
-- Evidence of buyer engagement:
-- Content topics:
-- Demo/case-study potential:
-- Conversion path:
-- Qualified conversations and paid conversions (not just views):
-
-## 9. Urgency and retention
-
-- Buying trigger:
-- Cost of inaction:
-- Frequency:
-- Recurring use:
-- Renewal reason:
-- Seasonality:
-- Churn risks:
-- Evidence:
-
-## 10. Lead directory and verification
-
-| Business | Segment | Wilaya | Website | Public contact | Social profiles | Decision-maker source | Fit status | Date checked |
-|---|---|---|---|---|---|---|---|---|
-
-Use public business contacts. Do not guess identities, emails, phone numbers or URLs. Mark missing data “Not found”.
-
-## 11. Final decision
-
-| Criterion | Score 1–5 / Unknown | Evidence strength | Reason |
-|---|---:|---|---|
-| Market size | | | |
-| Problem severity | | | |
-| Willingness to pay | | | |
-| Access to buyers | | | |
-| Competitive opening | | | |
-| Product feasibility | | | |
-| Retention potential | | | |
-| Evidence of demand | | | |
-
-- Decision:
-- Strongest reason to pursue:
-- Strongest reason not to:
-- Biggest risk:
-- Next evidence required:
-- Next three actions:
-
-## Quality checklist
-
-- [ ] Segment and exclusions defined.
-- [ ] Official and high-quality sources checked.
-- [ ] Market estimates show method and limitations.
-- [ ] Competitors and manual alternatives investigated.
-- [ ] Interviews record actual workflows and incidents.
-- [ ] Customer claims are not generalized prematurely.
-- [ ] Pricing and payment evidence distinguished.
-- [ ] No invented leads, customers, contacts or market share.
-- [ ] Final decision cites evidence and uncertainty.
+For each niche, produce a one-page brief with the target customer, problem hypothesis, evidence, alternatives, market estimate, buying process, risks and next experiment. Keep uncertainty visible.

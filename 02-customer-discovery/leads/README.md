@@ -1,93 +1,56 @@
-# Lead Qualification CRM
+# Prospect Research and Outreach
 
-**Purpose:** One source of truth for discovering, qualifying, batching and manually contacting new prospects.
+## Purpose
 
-**Current ICP:** Independent Algerian trainers and small training academies that sell their own paid courses online, manage course operations themselves or with a small team, and do not use a dedicated LMS/course-community platform.
+Maintain a traceable pipeline from potential prospect discovery to qualified conversations. This is a research workflow, not a purchased or scraped contact dump.
 
-## How this CRM works
+## Qualification before outreach
 
-- Every lead-generation run creates a new numbered batch under [batches](./batches/).
-- Each batch targets **100 new, fully qualified prospects**. Fewer are saved if fewer pass every gate; qualification standards are never weakened.
-- Global Lead IDs are permanent and sequential (L-001, L-002, ...). Never recycle an ID.
-- Previous batches, contacted leads, excluded prospects and do-not-contact records are checked before every run.
-- New leads start as **Not contacted**. The user performs all outreach manually.
-- Reported contact activity must be recorded in the relevant batch tracker and appended to [outreach history](./outreach-history.md).
-- Unverified candidates are kept in the [research queue](./research-queue.md), not counted as qualified.
-- Confirmed exclusions are kept in [excluded leads](./excluded-leads.md).
-- Do not include city/wilaya in lead records.
+For every prospect, record:
+- Organization / person and role.
+- Why they may fit the ICP.
+- Public evidence and source URLs.
+- Date each source was checked.
+- Missing information and confidence.
+- Public business contact route, if available.
+- Duplicate and do-not-contact checks.
 
-## Batch index
+Do not infer private pain, budget, tools or purchase intent from a public profile. Do not collect personal contact details without a legitimate purpose and applicable permission.
 
-| Batch | Date | Qualified leads | Lead IDs | Status |
-|---|---|---:|---|---|
-| [Batch 001](./batches/batch-001/) | 2026-11-08 | 3 | L-001–L-003 | Extended research pass; 42 unverified candidates; 68 excluded; 97 shortfall |
+## Suggested statuses
 
-## Global pipeline
+| Status | Definition |
+|---|---|
+| Research needed | Candidate found; not yet checked |
+| Potential fit | Public signals suggest fit |
+| Qualified | All mandatory ICP criteria supported |
+| Disqualified | Evidence fails a must-have criterion |
+| Contacted | A permitted first contact was sent |
+| Replied | Prospect responded |
+| Discovery booked | A discovery conversation is scheduled |
+| Discovery completed | Meaningful workflow discussion took place |
+| Do not contact | No further outreach |
 
-| Metric | Count |
-|---|---:|
-| Qualified leads generated | 4 |
-| Unverified candidates in research queue | 46 |
-| Not contacted | 4 |
-| Contacted — awaiting response | 0 |
-| Follow-up due | 0 |
-| Replied | 0 |
-| Interviews booked | 0 |
-| Interviews completed | 0 |
-| Not interested / Not a fit | 0 |
-| Do not contact | 0 |
-| Problem-evidence cases | 0 |
-| Paid pilots | 0 |
+## Outreach principles
 
-Update these totals from batch trackers and outreach history on every run. Do not treat a generated lead as contacted. The unverified queue includes forty-one candidates added/updated during Batch 001 plus six earlier candidate records/individual trainers; it is not a qualified-lead count.
+- Personalize based on a real, public business signal.
+- State who you are and why you are contacting them.
+- Ask for a short conversation, not an immediate sale.
+- Respect opt-outs and channel rules.
+- Record only contact events that actually occurred.
+- Do not automate unsolicited bulk outreach.
 
-## Existing records and suppression list
+## Batch structure
 
-These records predate the batch CRM. Preserve their history and never include them as new cold-outreach prospects:
+Use numbered batches only when they make research auditable. Keep the original source, qualification rationale and exclusions for each batch. Do not invent a target count or lower qualification standards to fill a batch.
 
-| Person / business | Existing status | Suppression reason |
-|---|---|---|
-| Amine / @af.coder | Contacted; conversation done | Previously contacted; Telegram payment/access workflow already discussed |
-| @yacine.off.dev | Contacted | Previously contacted |
-| @zeyd.ferhat | Contacted | Previously contacted; identity is not confirmed to be Zaid |
-| @dynamis_sphere | Contacted; follow-up sent; awaiting response | Existing outreach |
-| @truecode_space | Contacted; follow-up sent; awaiting response | Existing outreach |
-| M.A. Productions / M.A. Academy | Initial message sent; awaiting response | Existing outreach |
-| Zaid | Not a fit; uses Mighty Networks | Dedicated platform; exclude, no migration pitch |
+## Pipeline metrics
 
-**Identity rules:** Amine and @af.coder are the same person. Zaid and @zeyd.ferhat are not confirmed to be the same person. Amine Zeddoun / @amine_zeddoun is a separate person from Amine / @af.coder.
+Track separately: prospects found, prospects reviewed, qualified prospects, outreach sent, replies, meetings booked, interviews completed, problem evidence and paid commitments.
 
-## Qualification definitions
+## Templates and trackers
 
-A lead is counted as **Qualified** only when evidence establishes all mandatory gates: Algeria relevance, own paid course, online selling/delivery, small/independent owner-led operation, identified decision-maker, no dedicated LMS/community platform, public business contact route, and current activity.
-
-- **Qualified:** Every mandatory gate passes with source-backed evidence.
-- **Unverified:** One or more mandatory gates remain unknown. Not counted in a batch target.
-- **Excluded:** A mandatory gate fails or the business is a confirmed duplicate / suppression.
-- **Contact statuses:** Not contacted; Contacted — awaiting response; Follow-up due; Replied; Interview booked; Interview completed; Not interested; Not a fit; Do not contact.
-
-A qualified ICP is not automatically a validated problem. Track interviews, workflow evidence, problem evidence and paid pilots separately.
-
-## Run protocol
-
-Before every batch:
-1. Read this index, all previous batch records, exclusions, research queue and outreach history.
-2. Read the ICP and evidence quality rules.
-3. Deduplicate against all old and new records by brand, founder, domain, phone, email and social identities.
-4. Suppress all previously contacted/excluded/do-not-contact prospects.
-5. Research, verify, and save a new batch without overwriting prior records.
-
-After every batch:
-1. Reconcile CSV, qualification audit, sources and outreach tracker.
-2. Update this global index and pipeline totals.
-3. Append new contact events to outreach history only when the user reports them.
-4. Show the user the batch links and manual contact tasks.
-
-## Related files
-
-- [ICP definition](../../01-icp/definition.md)
-- [Evidence quality rules](../../14-evidence/quality-rules.md)
-- [Excluded leads](./excluded-leads.md)
-- [Research queue](./research-queue.md)
-- [Outreach history](./outreach-history.md)
-- [Batch directory](./batches/)
+- Batch research: [batches](batches/)
+- Interview notes: [interviews](../../02-customer-discovery/interviews/README.md)
+- ICP rules: [ICP definition](../../01-icp/definition.md)
+- Evidence rules: [quality rules](../../14-evidence/quality-rules.md)

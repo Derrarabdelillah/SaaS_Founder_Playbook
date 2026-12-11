@@ -1,99 +1,51 @@
-# Customer Discovery
+# 02 | Customer Discovery
 
-**Current stage:** Active  
-**Target:** 10–15 qualified customer conversations  
-**Purpose:** Understand actual business workflows and uncover painful problems before proposing software.
+## Purpose
 
-## Discovery principles
+Understand how target customers work today, what they struggle with and what they have already tried. Discovery should reduce uncertainty about the problem before solution design.
 
-1. Ask about the last real occurrence, not what someone might do in the future.
-2. Let the customer describe the workflow in their own words.
-3. Follow one transaction or learner journey end-to-end.
-4. Ask what happens when something goes wrong.
-5. Separate facts, interpretations and assumptions.
-6. Do not pitch a solution during problem discovery.
-7. Record exact phrases where useful, with permission and without unnecessary personal data.
+## Interview process
 
-## Interview structure
+1. Recruit people who match the current ICP.
+2. Explain the purpose and ask permission to take notes or record.
+3. Ask about their role, goals and current workflow.
+4. Reconstruct a recent real example from beginning to end.
+5. Explore exceptions, failures, workarounds and consequences.
+6. Ask what they have tried and whether they spent money or time.
+7. Summarize what you heard and ask what you misunderstood.
+8. Record unknowns and follow-up questions.
 
-### A. Business context
-- What courses do you sell, and to whom?
-- How do people discover and purchase them?
-- Is the offer recorded, live, cohort-based or mixed?
-- Who handles sales, payments, delivery and support?
-- Do you already use a dedicated course/community platform? If yes, which one?
+## Questions that reveal behavior
 
-### B. Reconstruct the last learner journey
-- Take me through the last learner who enrolled, from first contact to receiving access.
-- What information did you collect?
-- How did you confirm payment?
-- What happened after payment?
-- How did the learner receive the course or join the group?
-- What happens if the learner pays late, sends the wrong proof, asks for a refund or loses access?
+- Walk me through the last time you completed [relevant task].
+- What triggered the process?
+- What happened next?
+- Which tools and people were involved?
+- Where did it slow down or fail?
+- How often has that happened recently?
+- What did it cost in time, money, risk or lost opportunity?
+- What did you do to work around it?
+- What have you already paid for or tried?
+- Who decides whether to change this process?
 
-### C. Tools and workarounds
-- Which tools do you use at each step?
-- Where is the source of truth?
-- What do you copy manually between tools?
-- What do you track in your head?
-- What happens when you or a team member is unavailable?
-
-### D. Problems and consequences
-- Tell me about the last time this process failed or took longer than expected.
-- How often has that happened in the last month?
-- What was the consequence: time, lost revenue, delayed access, disputes, refunds or reputation?
-- How did you fix it?
-- What did the workaround cost?
-
-### E. Priority and buying process
-- What have you tried to improve this?
-- Have you paid for a tool, service or staff time to solve it?
-- What happens if you leave it as it is?
-- Who would approve spending to solve it?
-- Is this a priority now? Why?
-
-Avoid asking “Would you use my app?” or “Would you pay for this feature?” during discovery. Test a concrete offer only after the problem is understood.
+Avoid leading questions, feature pitches and “Would you use this?” questions. Hypothetical enthusiasm is not purchase evidence.
 
 ## Interview record
 
-Use one file per conversation in `interviews/`. Suggested filename: `YYYY-MM-DD-business-or-person-alias.md`.
+Use the template in [interviews](interviews/README.md). Store one record per conversation. Use aliases where appropriate and avoid collecting sensitive information that is not necessary.
 
-Include:
-- Date, channel, participant role and consent notes.
-- ICP status and evidence.
-- Business model, course type and learner segment.
-- Existing dedicated platform status.
-- Tools used at each workflow step.
-- A reconstructed recent incident.
-- Frequency, impact and workaround.
-- Exact customer quotes where appropriate.
-- Buying authority and any spending evidence.
-- What remains unknown.
-- Follow-up action.
+## Evidence categories
 
-Template: [interviews/README.md](interviews/README.md).
+- **Observed:** directly witnessed behavior or artifact.
+- **Customer-reported:** what the participant said.
+- **Researcher interpretation:** your explanation of what it may mean.
+- **Assumption:** not yet tested.
+- **Unknown:** evidence is missing or contradictory.
 
-## Counting rules
+## Counting discipline
 
-- A profile viewed is not a conversation.
-- A DM sent is not a conversation.
-- A reply is not necessarily an interview.
-- A completed interview must include meaningful workflow discovery.
-- Count only ICP-qualified interviews toward the 10–15 target.
-- Keep the number of leads, replies, interviews, workflow-verified ICPs and problem-evidence cases separate.
+Track prospects, replies, interviews booked, interviews completed, ICP-qualified interviews and problem-evidence cases separately. A message or a short introductory call is not automatically a completed discovery interview.
 
-## Known conversation — Amine
+## Exit criteria
 
-Amine reported that he manages learners through a Telegram channel. After a learner pays via CCP or another method, he sends an access link and later revokes the link/access.
-
-**Known:** Telegram channel, payment precedes link sharing, and later revocation is part of the described workflow.
-
-**Unknown:** Course format, location, number of learners, frequency of access changes, how payment is reconciled, how revocation is performed, failure cases, time spent, disputes, financial impact, current satisfaction and willingness to pay.
-
-**Problem status:** The workflow-level problem is validated as an observed operational setup. Amine may be comfortable with his current process; his personal urgency is not established. The next task is to find other ICP trainers with similar workflows and determine which ones experience meaningful consequences and would pay to improve them.
-
-## Interview count integrity
-
-Do not automatically count a discussed person toward the 10–15 qualified-interview target until their record establishes ICP fit and meaningful discovery depth. Keep disqualified conversations separate from qualified interviews.
-
-Maintain exact counts only from completed interview records.
+You have enough detailed examples to identify recurring workflows, candidate problems, current alternatives and the most important unanswered questions. Do not use an arbitrary interview count as proof of validation.

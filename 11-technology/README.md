@@ -1,31 +1,43 @@
-# Technical Planning
+# 11 | Technology and Delivery
 
-**Status:** Not started; product requirements are not validated.
+## Purpose
 
-Technical decisions must follow the validated workflow and MVP scope. Avoid selecting infrastructure based on speculative feature requirements.
+Choose a reliable and maintainable way to deliver the product without allowing technology choices to replace customer validation.
 
-## Areas to evaluate when justified
+## Start with constraints
 
-- Multi-tenancy and tenant isolation.
-- Authentication, roles and access control.
-- Learner identity and course access lifecycle.
-- Payment status and reconciliation (do not store sensitive payment credentials).
-- Messaging-platform integrations and their API/automation constraints.
-- File/video delivery, storage and bandwidth economics.
-- Audit logs for payment/access changes.
-- Backups, recovery, monitoring and incident response.
-- Data export and account termination.
-- Security testing and least-privilege access.
+Document:
+- Core product requirements and critical workflows.
+- Data sensitivity and regulatory obligations.
+- Expected usage and performance needs.
+- Integration dependencies.
+- Team skills and maintenance capacity.
+- Availability, recovery and support expectations.
+- Budget and hosting constraints.
 
-## Architecture decision record
+## Architecture principles
 
-For each material decision, document:
-- Context and constraint.
-- Options considered.
-- Decision and rationale.
-- Security/privacy implications.
-- Cost and operational impact.
-- Reversal cost.
-- Date and owner.
+- Prefer the simplest architecture that meets demonstrated requirements.
+- Minimize unnecessary services and operational dependencies.
+- Define ownership of data, backups and recovery.
+- Use secure authentication and least-privilege authorization.
+- Protect secrets and customer data.
+- Log important events without exposing sensitive information.
+- Test critical workflows, permissions and failure paths.
+- Plan migrations and rollback before risky changes.
 
-No stack or architecture is committed by this document.
+## Delivery checklist
+
+- [ ] Environments and configuration are separated.
+- [ ] Secrets are not committed to source control.
+- [ ] Authentication and authorization are tested.
+- [ ] Input validation and output encoding are applied.
+- [ ] Backups and restore procedures are verified.
+- [ ] Monitoring and error reporting are enabled.
+- [ ] Dependency and security updates have an owner.
+- [ ] Deployment and rollback steps are documented.
+- [ ] Support and incident response are defined.
+
+## Exit criteria
+
+The product can be deployed, monitored, maintained and recovered by the team. Document trade-offs and revisit them when real usage or risk changes.
