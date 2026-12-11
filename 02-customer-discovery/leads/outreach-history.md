@@ -1,28 +1,15 @@
-# Outreach History (Append-Only)
+# Outreach History | Append-only Log
 
-This file records user-reported outreach actions. It must never be treated as a record of actions the assistant performed.
+Append a row only after a real contact event. Do not rewrite past events to make the pipeline look cleaner.
 
-## Event log
+| Date | Prospect ID | Channel | Event | Outcome | Next step | Source tracker |
+|---|---|---|---|---|---|---|
+| [DATE] | [ID] | [CHANNEL] | [MESSAGE / REPLY / CALL] | [FACTUAL OUTCOME] | [ACTION] | [LINK] |
 
-| Date | Lead ID / legacy identity | Channel | Action | User-reported result | Next action / due date |
-|---|---|---|---|---|---|
-| Date not separately recorded | Amine / @af.coder | Direct conversation | Contacted / conversation completed | Discussed Telegram channel, CCP or other payment, sending access link and later revoking it | No recontact as a new lead |
-| 2026-11-05 | @dynamis_sphere | Instagram | First contact | No response | Follow-up sent 2026-11-07; wait |
-| 2026-11-07 | @dynamis_sphere | Instagram | Follow-up | Awaiting response | Wait for response |
-| 2026-11-05 | @truecode_space | Instagram | First contact | No response | Follow-up sent 2026-11-07; wait |
-| 2026-11-07 | @truecode_space | Instagram | Follow-up | Awaiting response | Wait for response |
-| Date not separately recorded | @yacine.off.dev | Not recorded | Contacted | User confirmed already contacted | Do not recontact as a new lead |
-| Date not separately recorded | @zeyd.ferhat | Not recorded | Contacted | User confirmed already contacted | Do not recontact as a new lead |
-| Date not separately recorded | M.A. Productions / M.A. Academy | Instagram | Initial message | Awaiting response | Continue naturally if they reply |
+## Data and consent
 
-## How to append new events
+Use business contact routes where possible. Follow applicable privacy and electronic-marketing rules. Honor opt-outs, retain only necessary data and restrict access to the working prospect database.
 
-When the user reports a manual action:
-1. Resolve the lead by permanent Lead ID or exact legacy identity.
-2. Record only details the user supplied.
-3. If date is missing, ask only if it is necessary; otherwise mark “Date not supplied”.
-4. Update the current status in the relevant batch outreach tracker and global CRM totals.
-5. Append a new row here. Never remove or rewrite earlier events.
-6. If the user reports a refusal or do-not-contact request, update the suppression state immediately and preserve the event.
+## Reconciliation
 
-No messages have been sent by this skill.
+At review time, compare this log with each batch tracker. Report discrepancies rather than silently changing dates or statuses.

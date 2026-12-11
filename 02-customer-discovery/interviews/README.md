@@ -1,68 +1,69 @@
-# Interview Notes — Index and Template
+# Customer Interview | Template
 
-Create one dated file per meaningful discovery conversation. Use an alias if the participant or business should not be named.
-
-## Template
+Create one dated record per meaningful conversation. Use a participant alias unless naming is necessary and consented to.
 
 ```markdown
-# Interview — [Alias / Business]
+# Interview — [Alias]
 
 - Date:
 - Channel:
 - Participant role:
-- Business location:
+- Organization / segment:
 - Interviewer:
 - Consent / recording notes:
-- ICP status: Unreviewed / Not a fit / Fit (provisional) / Fit (workflow verified)
+- ICP status:
 
-## Business model
-- Courses/offers:
-- Learner type:
-- Delivery format:
-- Sales channels:
-- Approximate learner volume (reported):
-- Who decides and pays:
+## Context
+- Customer type:
+- Job / goal:
+- Relevant product or service:
+- Buying role:
 
 ## Current workflow
-| Step | What happens | Tool/person | Manual handoff | Failure/exception |
+| Step | What happens | Tool / person | Time / effort | Exception |
 |---|---|---|---|---|
 
 ## Recent incident
 - What happened:
 - When:
+- Trigger:
 - Frequency:
 - Consequence:
-- How it was resolved:
-- Time/money/revenue impact:
-- Customer's exact words:
+- Resolution:
+- Cost / impact:
+- Customer's words:
 
-## Existing alternatives
-- Current tools:
-- Workarounds:
-- Paid tools/services:
-- Why current approach remains:
+## Alternatives and workarounds
+- Current approach:
+- Tools or providers:
+- Previous attempts:
+- Spending or internal effort:
+- Why the current approach remains:
 
-## Buying evidence
-- Budget owner:
-- Previous spending:
-- Current priority:
+## Buying process
+- User:
+- Champion:
+- Buyer:
+- Budget:
+- Decision criteria:
 - Buying trigger:
-- Commitment / next step:
+- Evidence of commitment:
 
-## Assessment
-- Verified facts:
+## Synthesis
+- Verified observations:
 - Customer-reported claims:
 - Researcher interpretation:
-- Unanswered questions:
+- Assumptions:
+- Unknowns:
 - Problem candidate:
-- Confidence:
+- Confidence and why:
 - Follow-up:
 ```
 
-## Index
+## Interview index
 
-| Date | Alias | ICP status | Interview completed? | Problem evidence? | Record |
+| Date | Alias | Segment | Interview complete? | Problem evidence? | Record |
 |---|---|---|---|---|---|
-| [DATE] | [ALIAS] | [STATUS] | [YES/NO] | [YES/NO] | [FILE] |
+| [DATE] | [ALIAS] | [SEGMENT] | [YES/NO] | [YES/NO] | [LINK] |
 
-Do not insert a row until a source conversation exists. Never invent dates, roles, counts or outcomes.
+Do not create placeholder entries that could be mistaken for completed interviews.

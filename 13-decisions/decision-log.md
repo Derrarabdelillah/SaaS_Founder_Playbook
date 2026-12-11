@@ -1,31 +1,28 @@
-# Decision Log
+# 13 | Decision Log
 
-Record material changes with dates. New decisions do not erase the history of older ones.
+Record material decisions so the team can understand what changed, why it changed and which evidence supported it.
 
-## 2026-11-07 — Current working ICP
+| ID | Date | Decision | Context / problem | Options considered | Evidence | Assumptions / risks | Owner | Review trigger |
+|---|---|---|---|---|---|---|---|---|
+| D-001 | [DATE] | [DECISION] | [CONTEXT] | [OPTIONS] | [LINKS] | [RISKS] | [OWNER] | [TRIGGER] |
 
-**Decision:** Focus current discovery on independent Algerian trainers and small training academies already selling courses online, where the owner/operator manages course operations using manual or disconnected tools.
+## Decision record
 
-**Qualification boundary:** Exclude prospects that operate their own proprietary course platform. Use of an international or third-party SaaS platform is not an automatic exclusion.
+For decisions with significant impact, add a short record:
 
-**Status:** Selected working ICP; problem and commercial demand not yet validated.
+- **Decision:** What was chosen?
+- **Status:** Proposed / Accepted / Rejected / Superseded.
+- **Context:** What situation required a decision?
+- **Options:** What realistic alternatives were considered?
+- **Evidence:** What facts and customer evidence mattered?
+- **Assumptions:** What remains uncertain?
+- **Consequences:** What becomes easier or harder?
+- **Review trigger:** What new evidence would cause reconsideration?
 
-## 2026-11-07 — Previous private academy-management direction paused
+## Rules
 
-**Decision:** The earlier exploration of in-person private academic tutoring-center management is not the active ICP. Preserve the opportunity brief and EduPartner analysis in the archive for historical context; do not treat them as current product requirements.
-
-## 2026-11-07 — No product category or MVP approved
-
-**Decision:** Do not assume the product is an LMS or a generic academy-management system. Continue discovery until a repeated, consequential problem and buyer commitment are established.
-
-## Decision template
-
-### YYYY-MM-DD — [Decision title]
-
-- Context:
-- Decision:
-- Alternatives considered:
-- Evidence:
-- Risks:
-- What would cause us to revisit:
-- Owner:
+- Record decisions close to when they are made.
+- Link the source evidence and related experiments.
+- Distinguish a decision from a hypothesis.
+- Do not rewrite history; mark superseded decisions and link replacements.
+- Revisit decisions when the stated trigger occurs.

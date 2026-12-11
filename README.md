@@ -1,83 +1,77 @@
-# B2B SaaS — Founder Playbook
+# SaaS Founder Playbook
 
-A reusable, evidence-led framework for discovering, validating, building, launching and growing a SaaS business. The methodology is designed to be adapted across industries, countries, B2B/B2C models and founder backgrounds.
+A practical, evidence-led guide to taking a software business from an initial opportunity to a sustainable SaaS company.
 
-**Start with the [SaaS Founder Framework](framework/README.md).** It explains the full lifecycle, stage gates, evidence standards and reusable templates.
+This repository is designed to be followed by founders, solo builders and small teams across industries, countries and business models. It is a process, not a promise: complete the work, record the evidence and make decisions at each stage.
 
-## Choose your path
+## Start here
 
-### I want to start a new SaaS
+Follow the numbered stages in order. Do not treat the checklist as a race to ship software. The objective is to reduce the biggest risks before committing more time and money.
 
-1. Read the [framework overview](framework/README.md).
-2. Follow the [SaaS lifecycle guide](framework/lifecycle.md).
-3. Copy the [opportunity one-pager](framework/templates/opportunity-one-pager.md) into a separate workspace.
-4. Use the [stage gates](framework/stage-gates.md) before making major commitments.
-5. Copy only the templates relevant to your current stage from [framework/templates](framework/templates/README.md).
+| Stage | Focus | Main question |
+|---|---|---|
+| 00 | Strategy and opportunity | Which customer and problem are worth investigating? |
+| 01 | Ideal customer profile | Who experiences the problem and can buy? |
+| 02 | Customer discovery | What do customers actually do today? |
+| 03 | Problem validation | Is the problem frequent and consequential? |
+| 04 | Demand validation | Will customers commit, switch or pay? |
+| 05 | Competition and alternatives | What do customers use instead? |
+| 06 | Market research | Is the reachable market large enough? |
+| 07 | Business model | Can the business earn sustainable revenue? |
+| 08 | Go-to-market | How will the first customers be acquired? |
+| 09 | Metrics | How will progress and economics be measured? |
+| 10 | Product | What is the smallest solution that delivers value? |
+| 11 | Technology and delivery | Can the team build and operate it reliably? |
+| 12 | Legal and trust | What obligations apply in the target markets? |
+| 13 | Decisions | What was decided, why and based on which evidence? |
+| 14 | Evidence quality | Can another person verify the claims? |
 
-### I want to understand the existing Algeria research
+## How to use this repository
 
-The numbered folders at the repository root are a working case study: an opportunity investigation focused on independent trainers and small online training academies in Algeria.
+1. Read the stage guide before doing the work.
+2. Copy the relevant template into your own project workspace.
+3. Replace every bracketed prompt with your own evidence.
+4. Mark each item as **verified**, **reported**, **estimated**, **assumed** or **unknown**.
+5. Link sources and record the date each fact was checked.
+6. Review the stage gate before moving forward.
+7. Keep your project data private and separate from this public playbook.
 
-**Current working direction:** Investigate whether these businesses experience recurring operational problems while managing learners, payments, course access and delivery through manual or disconnected tools.
+## Core rules
 
-**Current stage:** Customer discovery and problem validation. The working ICP is provisional. No specific product or commercially validated problem has been approved.
-
-Start with:
-1. [Current opportunity brief](00-strategy/current-opportunity.md)
-2. [Working ICP](01-icp/definition.md)
-3. [Customer discovery](02-customer-discovery/README.md)
-4. [Problem register](03-problem-validation/problem-register.md)
-5. [Demand validation](04-demand-validation/README.md)
-6. [Competitive landscape](05-competitive-landscape/README.md)
-7. [Market research](06-market-research/README.md)
-8. [Business model](07-business-model/README.md)
-9. [Go-to-market](08-go-to-market/README.md)
-10. [Metrics and economics](09-metrics/README.md)
-11. [Product definition](10-product/README.md)
-12. [Technical planning](11-technology/README.md)
-13. [Legal and compliance — Algeria](12-legal/README.md)
-14. [Decision log](13-decisions/decision-log.md)
-15. [Evidence rules](14-evidence/quality-rules.md)
+- Start with a customer and a problem, not a feature list.
+- Talk to people who match the target customer profile.
+- Ask about real past behavior, not hypothetical interest.
+- Distinguish a lead, a conversation, a validated problem and a paying customer.
+- Do not invent market size, competitor traction, customer quotes or conversion rates.
+- Treat free sign-ups and compliments as weak evidence until behavior supports them.
+- Test willingness to pay with a concrete offer and a real buying process.
+- Build the smallest product that tests the most important remaining risk.
+- Measure retention and customer outcomes, not only launches and sign-ups.
+- Adapt legal, tax, payment, privacy and operational decisions to each jurisdiction.
 
 ## Repository map
 
-| Location | Purpose |
-|---|---|
-| `framework/` | Universal SaaS lifecycle, operating guidance and stage gates |
-| `framework/templates/` | Blank, reusable templates for a new SaaS project |
-| `00-strategy` to `14-evidence` | Algeria opportunity case study and its working research |
-| `reference/` | Supporting research frameworks; check each document's scope |
-| `skills/` | Optional automation instructions |
-| `archive/` | Superseded research retained for traceability |
+- `00-strategy` to `14-evidence`: the complete founder workflow.
+- `reference`: supporting methods for niche discovery and market sizing.
+- `skills`: optional instructions for repeatable research tasks.
 
-## Principles
+The folder names are intentionally stable so teams can use the same structure for each new SaaS project. The contents are reusable guidance and blank working templates, not claims about a particular market.
 
-- Discover the problem before designing the product.
-- Interview about actual past behavior and incidents, not hypothetical feature requests.
-- A lead is not an interview; an interview is not validation; interest is not payment.
-- Separate verified facts, customer-reported statements, estimates, hypotheses and unknowns.
-- Never invent customers, competitor traction, market counts, prices or contact details.
-- Keep customer segments and geographies distinct until evidence supports combining them.
-- Do not build features without a validated user problem and measurable outcome.
-- Record decisions, sources, dates and contradictory evidence.
-- Treat privacy, security, accessibility and customer trust as product requirements.
-- Adapt legal, payment, tax and operational guidance to the jurisdiction and industry.
+## Progress checklist
 
-## Case-study progress
+- [ ] Choose a market and write down the opportunity hypothesis.
+- [ ] Define and qualify a narrow initial customer segment.
+- [ ] Complete customer discovery interviews.
+- [ ] Identify a repeated, costly or urgent problem.
+- [ ] Validate demand with behavioral or commercial evidence.
+- [ ] Map alternatives and estimate the reachable market.
+- [ ] Test pricing, unit economics and a viable business model.
+- [ ] Choose an initial acquisition channel and run experiments.
+- [ ] Define the MVP around the validated problem.
+- [ ] Build, test and deliver a reliable first version.
+- [ ] Measure activation, retention, revenue and customer outcomes.
+- [ ] Iterate, expand, pivot or stop based on evidence.
 
-- [x] Working ICP selected provisionally.
-- [x] Customer discovery started.
-- [ ] Reconcile qualified customer conversations.
-- [ ] Identify repeated, consequential problems.
-- [ ] Validate a problem and its current workaround.
-- [ ] Test willingness to pay with a concrete offer or paid pilot.
-- [ ] Decide whether to proceed, narrow, pivot or stop.
-- [ ] Only then define the solution and MVP.
+## Contribution standard
 
-The number of completed and qualified conversations is not yet reconciled in the case-study workspace. Do not infer a count from the number of leads or informal discussions.
-
-## Change management
-
-Use the case-study [decision log](13-decisions/decision-log.md) for material changes to its ICP, problem, pricing, product scope or go-to-market. Preserve superseded research rather than silently deleting it.
-
-For a new SaaS idea, copy the framework templates into a separate project workspace. Keep the reusable framework generic and keep each project's evidence, assumptions and decisions separate.
+Improve clarity, correctness and usefulness. Do not add unsupported universal rules, fake examples presented as facts, or arbitrary numeric thresholds. Label examples as examples, explain assumptions, and cite primary sources for changing legal or market claims.

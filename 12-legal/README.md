@@ -1,20 +1,41 @@
-# Legal, Privacy and Compliance — Algeria
+# 12 | Legal, Privacy and Trust
 
-**Status:** Research required before handling customer or learner data.
+## Purpose
 
-This is a research checklist, not legal advice. Verify current Algerian laws and obtain qualified advice where necessary.
+Identify the legal and operational obligations that apply to the company, product, customers and jurisdictions served.
 
-## Questions to investigate
+This document is a planning checklist, not legal or tax advice. Requirements vary by country, sector, customer type and data handled. Verify current rules with qualified local professionals and official sources before acting.
 
-- Applicable personal-data protection requirements, including Law 18-07 and current implementing rules/amendments.
-- Whether the product acts as controller, processor or both for different data.
-- Lawful basis, transparency, consent where applicable, retention and deletion.
-- Data-subject rights and procedures for requests.
-- Hosting location, international transfers and subcontractors.
-- Security safeguards and incident/breach obligations.
-- Contracts, terms of service, privacy notice and data-processing terms.
-- Business registration, invoicing, tax and payment collection requirements.
-- Rules affecting messaging, marketing communications and learner data.
-- Age-related safeguards if minors could be users.
+## Areas to investigate
 
-Record official source URLs, publication dates, current status and legal interpretation separately. Do not assume that a hosting provider's compliance makes the SaaS automatically compliant.
+- Business registration and ownership.
+- Tax, invoicing and accounting.
+- Consumer protection and subscription cancellation.
+- Contracts, terms of service and acceptable use.
+- Privacy notices, lawful processing and data-subject rights.
+- Data retention, deletion and international transfers.
+- Security obligations and breach response.
+- Intellectual property, licenses and contractor agreements.
+- Employment, contractors and founder agreements.
+- Sector-specific rules such as health, finance, education or children.
+- Payment processing, refunds, chargebacks and recurring billing.
+- Accessibility and marketing / electronic communication rules.
+
+## Product trust checklist
+
+- [ ] Collect only data needed for a defined purpose.
+- [ ] Explain what data is collected and why.
+- [ ] Restrict access based on roles and responsibilities.
+- [ ] Define retention and deletion processes.
+- [ ] Review vendors and subprocessors.
+- [ ] Protect data in transit and at rest where appropriate.
+- [ ] Prepare incident and customer-notification procedures.
+- [ ] Provide a support and complaint route.
+
+## Jurisdiction register
+
+| Topic | Jurisdiction | Official source | Last checked | Professional review needed? | Decision / action |
+|---|---|---|---|---|---|
+| [TOPIC] | [COUNTRY / REGION] | [URL] | [DATE] | [YES/NO] | [ACTION] |
+
+Do not copy legal guidance from another country or rely on undated summaries. Recheck rules before launch and when the product or market changes.

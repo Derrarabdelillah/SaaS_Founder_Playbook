@@ -1,37 +1,59 @@
-# Business Model — Hypotheses Only
+# 07 | Business Model and Pricing
 
-No final business model or pricing has been selected.
+## Purpose
 
-## Questions to resolve
+Design a way to capture value that aligns customer outcomes, buying behavior and the cost of delivering the service.
 
-- Who is the economic buyer: trainer, academy owner, operations manager or another party?
-- What unit of value makes sense: active learners, courses, cohorts, trainers, usage or a flat workspace?
-- Is recurring subscription value justified by a recurring workflow?
-- Is onboarding/setup a paid service or included?
-- Are there variable costs tied to video, storage, messaging or payment integrations?
-- What payment methods and invoicing practices are realistic in Algeria?
-- What support burden does each customer create?
+## Business model choices
 
-## Candidate revenue structures to test
+Consider:
+- Subscription per user, seat, location, account or usage tier.
+- Usage-based pricing.
+- Tiered plans based on value or capacity.
+- One-time setup plus recurring subscription.
+- Transaction or marketplace fees.
+- Service-assisted or hybrid delivery.
 
-- Flat monthly/annual subscription.
-- Tiered subscription by scale or capabilities.
-- Usage-based component only where the variable cost and value metric are clear.
-- Setup or migration fee only if customers recognize a distinct one-time value.
+Do not choose a model because it is common in SaaS. Validate how customers buy, budget and measure value.
 
-These are options to investigate, not recommendations or commitments.
+## Pricing discovery
 
-## Unit economics inputs
+Ask buyers:
+- What do you use or pay for today?
+- What does the current workaround cost?
+- Which outcome would justify switching?
+- Who approves the spend?
+- How is the budget allocated?
+- What would make the offer too expensive or too risky?
 
-| Input | Current value | Status |
-|---|---:|---|
-| Monthly ARPA | Unknown | No validated price |
-| Gross margin | Unknown | No cost model |
-| CAC | Unknown | No acquisition data |
-| Monthly logo churn | Unknown | No paying cohort |
-| Expansion revenue | Unknown | No paying cohort |
-| Onboarding cost | Unknown | Not measured |
-| Support cost/customer | Unknown | Not measured |
-| Payment/collection costs | Unknown | Research needed |
+Test actual packages and prices with a concrete offer. Do not confuse willingness to try for free with willingness to pay.
 
-Do not set pricing from desired MRR targets alone. Price should be connected to customer value, alternatives, buyer budget and delivery costs.
+## Unit economics
+
+Track the drivers that apply:
+- Average revenue per account.
+- Gross margin and cost to serve.
+- Customer acquisition cost by channel.
+- Sales cycle and onboarding cost.
+- Churn, retention and expansion.
+- Refunds, payment fees, taxes and bad debt.
+- Support and infrastructure costs.
+
+Define each metric consistently before using it in a forecast. Show assumptions and ranges rather than false precision.
+
+## Business model canvas
+
+- Customer segment:
+- Value proposition:
+- Acquisition and distribution:
+- Customer relationship:
+- Revenue streams:
+- Key activities:
+- Key resources:
+- Key partners:
+- Cost structure:
+- Main risks and assumptions:
+
+## Exit criteria
+
+A target buyer understands the offer, a plausible price has been tested, and the business has a credible path to positive contribution economics. Early estimates remain hypotheses until real transactions exist.

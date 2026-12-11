@@ -1,49 +1,42 @@
-# Problem Register
+# 03 | Problem Validation Register
 
-**Current status:** One problem is validated at the workflow/problem-existence level. Commercial demand, urgency across the market and willingness to pay remain under validation.
+## Purpose
 
-Use one row per distinct problem pattern. Link each row to interview notes and evidence. Distinguish a real observed operational problem from proof that customers urgently want to buy a particular solution.
+Turn discovery observations into clearly defined problem hypotheses and decide which deserve further testing.
+
+## Problem statement template
+
+> [Customer segment] experiences [specific problem] during [trigger/context], causing [measurable or observable consequence]. They currently [workaround], but it remains inadequate because [reason].
 
 ## Problem register
 
-| ID | Problem statement | ICP segment | Evidence / businesses | Frequency | Consequence | Current workflow / workaround | Evidence strength | Status |
+| ID | Segment | Problem statement | Frequency evidence | Impact evidence | Workaround | Evidence sources | Confidence | Status |
 |---|---|---|---|---|---|---|---|---|
-| P-001 | Independent online trainers may have to manage student information, payment status and course delivery/access across disconnected channels and manual steps, rather than through one coherent operational workflow. | Independent online trainers and small academies selling courses online, especially those using Telegram | Amine described managing students, payments and course access through Telegram channels. After payment via CCP or another method, he sends an access link and later revokes access. | Not yet quantified | Not yet quantified. Amine may be comfortable with his current process; his personal urgency is not established. | Telegram channels and access links, with payments made through CCP or other methods | **Direct customer-reported workflow; demonstrates that this operational setup exists in a real course business.** | **Validated problem — workflow existence. Market prevalence, severity and commercial demand still unvalidated.** |
+| P-001 | [SEGMENT] | [STATEMENT] | [EVIDENCE] | [EVIDENCE] | [CURRENT APPROACH] | [LINKS] | [LOW/MEDIUM/HIGH] | [HYPOTHESIS / CANDIDATE / VALIDATED] |
 
-## P-001 — What exactly is validated?
+## Validation dimensions
 
-The validated observation is not that Amine is unhappy, losing money or urgently looking for software. Those claims have not been established.
+1. **Specificity:** Is the problem concrete rather than a vague desire?
+2. **Frequency:** How often does it occur for the target segment?
+3. **Severity:** What happens when it occurs?
+4. **Workaround:** What does the customer do today?
+5. **Cost:** What time, money, risk or opportunity is lost?
+6. **Priority:** Is solving it important now?
+7. **Buyer:** Who owns the outcome and budget?
+8. **Repeatability:** Do independent customers describe comparable situations?
 
-What is validated is that a real online trainer's operational workflow involves managing:
-- Students through Telegram channels.
-- Payments made through CCP or other methods.
-- Course access by sending links after payment.
-- Later access revocation.
+## Evidence standard
 
-This is evidence of a real operational setup that may become difficult as learner volume, course count or administrative complexity increases. The hypothesis to test with other trainers is whether this fragmented workflow causes enough effort, mistakes, payment/access disputes or loss of control that they want to change it and will pay for a better process.
+A problem is not validated by a feature request, a survey vote or a positive reaction to an idea. Seek recent examples, repeated patterns, costly workarounds and evidence of priority. Commercial validation requires stronger commitment than verbal interest.
 
-**Important distinction:** A problem can be validated as an existing workflow or customer problem without proving that every person experiencing it cares enough to buy. Amine may tolerate it. Other trainers may experience the same workflow with greater volume, friction or consequences.
+## Decision
 
-## Next validation questions for P-001
+For each candidate, choose one:
+- Continue discovery
+- Run a focused demand test
+- Narrow the segment
+- Reframe the problem
+- Reject the hypothesis
+- Insufficient evidence
 
-For other trainers using Telegram or similar channel-based workflows:
-1. How do you track each student's identity, enrollment, payment status and course access?
-2. How many students and active courses do you manage?
-3. How much time do payment confirmation, adding/removing access and answering access questions take each week?
-4. What happens when a payment is late, duplicated, disputed or difficult to match to a student?
-5. Have you ever given access to someone who had not paid, or failed to give access to someone who had?
-6. What becomes difficult as the number of students or courses grows?
-7. Have you tried another process or paid for a tool to solve any of this?
-8. If you could change one part of the process, which would matter most?
-
-Do not pitch a full platform before identifying which part creates the greatest consequence.
-
-## Evidence and validation levels
-
-- **Workflow observed:** A real customer has described an actual process.
-- **Problem validated (workflow level):** A real customer example confirms the operational problem/setup exists. This does not prove broad prevalence, high severity or purchase intent.
-- **Repeated market pattern:** Similar problem and consequences are independently confirmed by multiple ICP businesses.
-- **Commercially validated opportunity:** A clear segment repeatedly experiences a consequential problem, prioritizes solving it and demonstrates willingness to pay (ideally through a paid pilot).
-- **Rejected:** Evidence indicates low frequency, low consequence, adequate workaround or no meaningful buyer priority.
-
-A validated problem is not proof that a particular software solution will work.
+Record why and link the decision in [13-decisions](../13-decisions/decision-log.md).

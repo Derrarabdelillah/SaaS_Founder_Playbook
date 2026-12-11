@@ -1,42 +1,47 @@
-# Demand and Willingness-to-Pay Validation
+# 04 | Demand Validation
 
-Do not ask for a hypothetical price before the problem and buying context are understood. Validate demand with increasingly strong evidence.
+## Purpose
+
+Test whether a sufficiently painful problem creates real demand for a specific outcome or offer. Do this before investing heavily in product development.
 
 ## Evidence ladder
 
-1. Customer describes a recent problem.
-2. Customer explains frequency, consequence and current workaround.
-3. Customer has already spent money/time or tried alternatives.
-4. Customer agrees to a specific next step (data review, workflow observation, prototype feedback).
-5. Customer commits to a pilot with defined scope and success criteria.
-6. Customer pays for the pilot.
-7. Customer continues paying after the pilot because value is recurring.
+From weaker to stronger evidence:
+1. General positive feedback.
+2. Customer spends time explaining the problem.
+3. Customer shares workflow data or introduces the decision-maker.
+4. Customer agrees to a specific next step.
+5. Customer evaluates a concrete offer and discusses price.
+6. Customer signs a letter of intent or pilot agreement.
+7. Customer pays or makes another meaningful commitment.
 
-Do not describe levels 1–4 as revenue validation.
+The ladder is contextual, not a universal conversion model. A paid pilot is strong evidence but does not alone prove repeatability or retention.
 
-## Offer experiment template
+## Experiments
 
-- Customer segment:
-- Validated problem:
-- Outcome promised:
-- Pilot scope:
-- What is deliberately excluded:
-- Duration:
-- Customer responsibilities:
-- Success metric:
-- Price and payment timing:
-- Decision-maker:
-- Main objection:
-- Outcome: declined / interested / pilot agreed / paid / converted / churned
-- Evidence link:
+Choose the smallest ethical experiment that tests the biggest uncertainty:
+- Problem interview focused on a recent incident.
+- Landing page with a clear target customer and outcome.
+- Concierge or manual service that delivers the outcome.
+- Prototype test using realistic tasks.
+- Paid pilot with defined scope, duration and success criteria.
+- Pricing or packaging conversation with the actual buyer.
 
-## Pricing research
+Do not imply that a prototype is a finished product. Be transparent about manual work, limitations and data handling.
 
-Record competitor prices only with a source and date. Distinguish:
-- Subscription vs one-time license.
-- Per learner vs per course vs per trainer vs flat fee.
-- Monthly vs annual billing.
-- Setup, migration, payment, storage, support or messaging fees.
-- Public price vs quote received vs customer-reported price.
+## Experiment brief
 
-Never infer willingness to pay from a competitor's price or a buyer's compliment.
+- Hypothesis:
+- Target participant:
+- What is being offered or tested:
+- Method and channel:
+- Success signal:
+- Failure signal:
+- Sample and selection limitations:
+- Cost and time:
+- Result:
+- Decision:
+
+## Exit criteria
+
+Proceed when evidence supports a specific customer, problem, buying process and credible path to payment. If evidence is weak, narrow, revise or stop rather than treating sign-ups as validation.

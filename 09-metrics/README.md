@@ -1,39 +1,54 @@
-# Metrics and Financial Model
+# 09 | SaaS Metrics
 
-Use this folder only when real data exists. Keep assumptions visible and distinguish revenue from profit.
+## Purpose
 
-## Discovery metrics
+Measure customer value and business health. Start with a small set of metrics tied to the current stage.
 
-- Leads identified.
-- Leads reviewed.
-- Provisional ICP fits.
-- Workflow-verified ICP fits.
-- Outreach messages sent.
-- Replies.
-- Discovery interviews completed.
-- Interviews with specific problem evidence.
-- Paid pilot offers made.
-- Paid pilots accepted and paid.
+## Metric groups
 
-## SaaS metrics (once live)
+### Acquisition
+- Qualified visitors or accounts.
+- Lead-to-meeting conversion.
+- Customer acquisition cost by channel.
 
-| Metric | Definition |
-|---|---|
-| MRR | Monthly recurring subscription revenue at a point in time |
-| ARR | Annualized recurring revenue; typically MRR × 12 |
-| ARPA | Average recurring revenue per account |
-| CAC | Acquisition cost per new paying customer |
-| Gross margin | Revenue less direct cost of service, divided by revenue |
-| Logo churn | Share of customers lost in a period |
-| Revenue churn | Recurring revenue lost in a period, net/gross clearly specified |
-| LTV | Estimated lifetime gross profit contribution; assumptions must be explicit |
-| CAC payback | Time needed for gross profit to recover acquisition cost |
-| Net profit | Revenue less all relevant expenses; not the same as MRR |
+### Activation and value
+- Activation rate with an explicit activation event.
+- Time to first value.
+- Completion of the customer's core job.
 
-## Rules
+### Retention
+- Logo / customer churn.
+- Revenue churn and net revenue retention.
+- Cohort retention by signup or start month.
+- Repeat usage of the core workflow.
 
-- Do not report MRR before recurring revenue is actually contracted/collected under a clear policy.
-- Separate booked revenue, collected cash, recurring revenue and profit.
-- Track refunds, failed payments, discounts, taxes and unpaid invoices.
-- Use cohort-based retention when enough customers exist.
-- Do not calculate LTV from arbitrary churn assumptions and present it as fact.
+### Revenue and economics
+- MRR and ARR, with definitions stated.
+- Average revenue per account.
+- Gross margin.
+- CAC payback period.
+- Expansion, contraction and refunds.
+
+### Reliability and experience
+- Availability and error rate.
+- Support volume and resolution time.
+- Customer satisfaction or outcome measures.
+
+## Metric dictionary
+
+| Metric | Exact definition | Formula | Segment / period | Data source | Owner |
+|---|---|---|---|---|---|
+| [NAME] | [DEFINITION] | [FORMULA] | [SCOPE] | [SOURCE] | [OWNER] |
+
+## Reporting rules
+
+- Define numerator, denominator, time window and exclusions.
+- Separate recurring revenue from one-time services and setup fees.
+- Do not call bookings, pipeline or free trials revenue.
+- Segment cohorts and customer types where averages hide differences.
+- Reconcile dashboard figures with billing and accounting records.
+- Show small sample sizes and missing data.
+
+## Stage-appropriate focus
+
+Before launch, measure discovery and demand experiments. During early pilots, measure activation, time-to-value and repeated use. After revenue begins, add retention, gross margin and acquisition economics. Avoid optimizing vanity metrics.

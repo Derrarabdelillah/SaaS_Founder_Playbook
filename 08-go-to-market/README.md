@@ -1,32 +1,43 @@
-# Go-to-Market
+# 08 | Go-to-Market
 
-**Status:** Not designed; early access and discovery outreach only.
+## Purpose
 
-## Initial access hypotheses
+Create a repeatable path to reach, convert, onboard and retain the first customers.
 
-- Direct outreach to trainers and academy owners through public business/social profiles.
-- Warm introductions through existing trainer, developer and founder networks.
-- Educational content about the operational side of selling courses online.
-- Relevant Algerian training, creator and entrepreneurship communities/events.
+## Choose one initial segment and channel
 
-These are channel hypotheses. Measure qualified conversations, not impressions or followers.
+Potential channels include:
+- Founder-led direct sales.
+- Partnerships and referrals.
+- Search and educational content.
+- Communities and events.
+- Product-led acquisition.
+- Marketplaces and integrations.
+- Paid advertising.
 
-## Early sales path to test
+Choose based on customer access, trust, buying behavior, sales complexity and economics. Do not assume a channel is effective because competitors use it.
 
-Public profile / referral → ICP qualification → discovery conversation → problem confirmation → tailored offer → pilot → onboarding → recurring use → renewal.
+## First-customer motion
 
-Do not pitch software before the workflow and problem are understood.
+1. Define the target account and buyer.
+2. Build a small, qualified prospect list.
+3. Reach out with a relevant reason and clear ask.
+4. Discover the workflow and buying process.
+5. Present a concrete outcome and offer.
+6. Agree on scope, price, timeline and success criteria.
+7. Onboard the customer and measure time-to-value.
+8. Capture feedback, retention signals and referrals.
 
-## Outreach log fields
+## Experiment tracker
 
-| Lead | ICP status | Channel | Date | Message/context | Reply | Call booked | Interview completed | Next action |
-|---|---|---|---|---|---|---|---|---|
+| Experiment | Segment | Channel | Hypothesis | Budget / effort | Success metric | Result | Decision |
+|---|---|---|---|---|---|---|---|
+| [NAME] | [ICP] | [CHANNEL] | [HYPOTHESIS] | [COST] | [METRIC] | [RESULT] | [KEEP / CHANGE / STOP] |
 
-## Content themes to test after interviews
+## Messaging
 
-- How Algerian trainers currently manage payment confirmation and learner access.
-- Common operational breakdowns in course delivery (only when supported by interviews).
-- Behind-the-scenes workflow maps and anonymized case studies.
-- Practical comparisons of manual workflows and third-party tools.
+Explain the customer, problem, outcome and proof. Avoid generic claims such as “all-in-one,” “revolutionary” or “AI-powered” unless they communicate a specific customer benefit supported by evidence.
 
-Never present an unverified hypothesis as a widespread market fact.
+## Exit criteria
+
+You can identify which acquisition activities produce qualified conversations and paying customers, what they cost, and what needs to improve before scaling.
