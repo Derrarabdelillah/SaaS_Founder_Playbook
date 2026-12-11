@@ -77,3 +77,63 @@ The folder names are intentionally stable so teams can use the same structure fo
 ## Contribution standard
 
 Improve clarity, correctness and usefulness. Do not add unsupported universal rules, fake examples presented as facts, or arbitrary numeric thresholds. Label examples as examples, explain assumptions, and cite primary sources for changing legal or market claims.
+## The operating loop: Build–Measure–Learn
+
+Use this loop throughout the playbook. A startup is not simply a machine for shipping features; it is a system for testing assumptions and learning how to create a sustainable business.
+
+1. **Build:** design the smallest experiment or product change that can test an important assumption. It may be an interview, manual service, landing page, prototype, paid pilot or software release.
+2. **Measure:** define what evidence will be collected before running the experiment. Combine qualitative evidence (what people do, say and struggle with) with quantitative evidence (frequency, conversion, usage, retention and payment).
+3. **Learn:** compare the result with the hypothesis. Record what was supported, rejected or left uncertain.
+4. **Decide:** continue, change the approach, investigate further or stop. Record the decision and the evidence behind it.
+5. **Repeat:** choose the next most important uncertainty. Do not run experiments merely to stay busy.
+
+The loop is iterative, not a one-way waterfall. Customer learning can change the segment, problem, offer, product, channel or business model.
+
+## Vision, strategy and hypotheses
+
+Keep three levels distinct:
+
+- **Vision:** the long-term change the company wants to create.
+- **Strategy:** the current approach for making progress toward that vision.
+- **Tactics and experiments:** the specific actions used to test whether the strategy is working.
+
+Write a **value hypothesis** explaining why a customer will find the product valuable, and a **growth hypothesis** explaining how new customers will discover and adopt it. Treat both as hypotheses until supported by evidence.
+
+At every stage, identify the **riskiest assumption**: the assumption that is both uncertain and consequential if wrong. Prioritize testing it before investing heavily in lower-risk details.
+
+## Evidence-to-decision dashboard
+
+Maintain this small dashboard in your project workspace and update it after meaningful experiments:
+
+| Item | Current answer |
+|---|---|
+| Current vision and strategy | [LINK / SUMMARY] |
+| Riskiest assumption | [ASSUMPTION] |
+| Active experiment | [LINK] |
+| Evidence collected | [LINKS] |
+| What we learned | [SUMMARY] |
+| Validated hypotheses | [LINKS] |
+| Rejected hypotheses | [LINKS] |
+| Unresolved questions | [LIST] |
+| Current decision | [CONTINUE / PIVOT / INVESTIGATE / STOP] |
+| Next experiment | [ACTION] |
+
+Do not fill the dashboard with invented example numbers. Use actual project evidence, label uncertainty and show when the data was last updated.
+
+## Progress means validated learning
+
+Activity is not automatically progress. Features shipped, meetings held, sign-ups, page views and social followers can be useful operational indicators, but they do not independently prove customer value or a sustainable business.
+
+Prefer evidence that answers questions such as:
+- Does a specific customer have this problem?
+- How do they solve it today?
+- Does the proposed solution help them complete an important job?
+- Do they return and receive value repeatedly?
+- Will the buyer pay at a price that supports the business?
+- Can the company acquire and retain customers economically?
+
+## Pivot or persevere
+
+A pivot is a deliberate change to a fundamental part of the strategy based on learning, not a random idea change. Consider a pivot when repeated evidence challenges an important assumption. Persevere when evidence supports the current direction and the remaining risks are understood. Investigate when the evidence is too weak to decide. Stop when the opportunity no longer justifies the resources required.
+
+Record the decision, evidence, assumptions, consequences and review trigger in [the decision log](13-decisions/decision-log.md).

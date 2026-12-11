@@ -52,3 +52,47 @@ Measure customer value and business health. Start with a small set of metrics ti
 ## Stage-appropriate focus
 
 Before launch, measure discovery and demand experiments. During early pilots, measure activation, time-to-value and repeated use. After revenue begins, add retention, gross margin and acquisition economics. Avoid optimizing vanity metrics.
+## Innovation accounting: measure learning, not activity
+
+In an early startup, conventional financial statements and high-level growth metrics may not yet explain whether the business is learning. Use an explicit learning record for each important hypothesis:
+
+1. Establish the current baseline using the best available evidence.
+2. State the metric and the expected change if the hypothesis is correct.
+3. Run the experiment and collect comparable data.
+4. Compare the result with the baseline and expected outcome.
+5. Decide what to change next.
+
+This is a disciplined way to make progress visible without pretending that every early metric is precise.
+
+## Actionable metrics versus vanity metrics
+
+| Vanity metric when used alone | More actionable question |
+|---|---|
+| Total registrations | How many qualified users activated and reached value? |
+| Website visits | Which qualified visitors became real opportunities or customers? |
+| Features shipped | Did the feature improve a customer outcome or key behavior? |
+| Total downloads | Do users return and complete the core job? |
+| Meetings held | Did the conversations reveal verified problems or buying commitments? |
+| Social followers | Does the channel generate qualified demand and retained customers? |
+
+A metric is not inherently vanity or actionable in every context. Its usefulness depends on the decision it informs and whether the team can influence it.
+
+## Startup learning dashboard
+
+Keep an up-to-date summary in the project workspace:
+
+| Dashboard item | Current evidence |
+|---|---|
+| Riskiest assumption | [LINK / STATEMENT] |
+| Baseline | [METRIC, PERIOD, SOURCE] |
+| Active experiment | [LINK] |
+| Expected result | [PREDEFINED SIGNAL] |
+| Actual result | [OBSERVED RESULT] |
+| Learning | [SUPPORTED / REJECTED / UNCERTAIN] |
+| Validated hypotheses | [LINKS] |
+| Rejected hypotheses | [LINKS] |
+| Open questions | [LIST] |
+| Current decision | [CONTINUE / PIVOT / INVESTIGATE / STOP] |
+| Next experiment | [ACTION] |
+
+Never fill this dashboard with illustrative numbers in a real project. Mark missing data as unknown and include the date of the latest review.

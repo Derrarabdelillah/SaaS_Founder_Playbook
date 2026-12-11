@@ -54,3 +54,28 @@ Search snippets, copied directory entries and undated posts are not sufficient e
 - [ ] Are assumptions visible?
 - [ ] Are limitations stated?
 - [ ] Is the confidence level appropriate?
+## Evidence for experiments and learning
+
+For every experiment, preserve the hypothesis as it was written before the test, the method, the participant selection, the expected signal, the actual result and the resulting decision. This makes it possible to distinguish genuine learning from a story invented after seeing the result.
+
+## Evidence strength is contextual
+
+Use the following as a practical guide, not a universal mathematical ranking:
+- **Weak:** compliments, hypothetical intent, unqualified sign-ups or unverified market claims.
+- **More informative:** detailed accounts of recent behavior, direct workflow observation and documented workarounds.
+- **Stronger behavioral evidence:** repeated use, switching effort, data sharing, introductions to buyers or completion of a meaningful next step.
+- **Commercial evidence:** evaluation of a concrete offer, signed pilot, payment or renewal.
+- **Longer-term business evidence:** repeated customer outcomes, retention, referrals and sustainable unit economics.
+
+Evidence that is strong for one question may be weak for another. Payment can support willingness to pay but does not by itself establish retention or scalable acquisition.
+
+## Look for disconfirming evidence
+
+For each major hypothesis, record:
+- What evidence would support it?
+- What evidence would contradict it?
+- Which customer types or situations do not fit?
+- What alternative explanation could account for the result?
+- What bias might affect the sample or interpretation?
+
+Actively preserve negative cases and contradictory findings. Do not selectively report only the evidence that supports the preferred idea.

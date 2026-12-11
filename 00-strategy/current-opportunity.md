@@ -57,3 +57,47 @@ Do not let a numerical score hide weak evidence. Keep assumptions visible.
 Move to ICP definition when you can describe a specific customer group and a plausible problem worth investigating. You do not need proof of product demand yet.
 
 If the opportunity cannot be stated without naming a feature, return to the customer and job-to-be-done.
+## Vision, strategy and testable hypotheses
+
+Write a short vision describing the customer or world change you want to create. Then state the current strategy: which customer segment, problem and approach you will focus on first. Do not confuse the vision with a fixed product specification.
+
+Create two explicit hypotheses:
+
+**Value hypothesis**
+
+> [Target customer] will find [proposed outcome / solution] valuable because it helps them [important job or outcome] better than [current alternative].
+
+**Growth hypothesis**
+
+> We believe we can reach and acquire [target customer] through [channel / mechanism] because [reason supported by evidence].
+
+These are hypotheses, not facts. Add the evidence that supports them and the evidence that could disprove them.
+
+## Find the riskiest assumption
+
+List the assumptions required for the opportunity to work. For each one, assess:
+- **Uncertainty:** how little reliable evidence do we have?
+- **Impact:** how damaging would it be if the assumption were wrong?
+- **Testability:** what is the smallest useful test?
+
+Prioritize assumptions that are both uncertain and consequential. A polished brand, detailed feature list or technical architecture cannot compensate for an untested assumption about customer pain or willingness to pay.
+
+## Observation before solution
+
+Use a go-and-see mindset: where possible, observe the customer doing the real work in its normal context. Watch handoffs, delays, workarounds, interruptions, tools and exceptions. Ask permission before observing or collecting artifacts, and protect confidential information.
+
+What people say they do may differ from what happens in practice. Treat direct observation as one evidence source, then compare it with customer explanations and records. Do not assume one observation represents an entire market.
+
+## Opportunity experiment
+
+- Riskiest assumption:
+- Why it matters:
+- Current evidence:
+- What would disprove it:
+- Smallest experiment:
+- Evidence to collect:
+- Decision date:
+- Result and learning:
+- Next action:
+
+Update the opportunity statement when learning changes the segment, problem or context. Preserve the previous version in the decision history rather than silently rewriting the original hypothesis.
