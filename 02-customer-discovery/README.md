@@ -49,3 +49,32 @@ Track prospects, replies, interviews booked, interviews completed, ICP-qualified
 ## Exit criteria
 
 You have enough detailed examples to identify recurring workflows, candidate problems, current alternatives and the most important unanswered questions. Do not use an arbitrary interview count as proof of validation.
+## Observe the work, not only the interview
+
+When practical, use a go-and-see approach (often called *Genchi Genbutsu*): learn from the place and process where the work actually happens. Ask the participant to walk through a real recent task. With permission, observe the workflow, handoffs, tools, waiting, rework and exceptions.
+
+Record separately:
+- What you directly observed.
+- What the customer reported.
+- What artifacts or records show.
+- Your interpretation.
+- What remains unknown.
+
+Do not treat an isolated observation as proof of a universal pattern. Compare multiple cases and look for both confirming and contradictory evidence. Respect privacy, confidentiality and consent.
+
+## Interview quality over interview volume
+
+A useful interview reconstructs a real event in enough detail to understand the trigger, sequence, workaround and consequence. A large number of shallow conversations can create false confidence. Track interview quality and relevance, not only the count.
+
+Avoid pitching the solution too early. If the participant asks about your idea, answer briefly, then return to understanding their current behavior. Record feature requests as clues to investigate, not as validated requirements.
+
+## Synthesis after each conversation
+
+Within a short time after each interview:
+1. Separate observations and customer statements from your interpretation.
+2. Capture exact short quotes only when consent and context allow.
+3. Update recurring problem patterns and counterexamples.
+4. Identify the assumption that remains most uncertain.
+5. Choose whether another interview, direct observation or a different experiment is needed.
+
+Discovery is not complete because a target number of interviews has been reached. It is useful when the team can explain the customer's current reality, the evidence quality and the important unknowns.

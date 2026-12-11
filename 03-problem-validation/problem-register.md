@@ -40,3 +40,33 @@ For each candidate, choose one:
 - Insufficient evidence
 
 Record why and link the decision in [13-decisions](../13-decisions/decision-log.md).
+## From problem evidence to a testable hypothesis
+
+For each promising problem, write:
+- **Customer / user:** who experiences it?
+- **Context / trigger:** when does it happen?
+- **Job:** what are they trying to accomplish?
+- **Current behavior:** what do they actually do?
+- **Consequence:** what time, money, risk or opportunity is affected?
+- **Frequency:** how often does it occur, and over what period?
+- **Priority:** what makes solving it important now?
+- **Buyer:** who can authorize spending or a change?
+- **Counterevidence:** who does not experience it, or what evidence challenges the claim?
+
+A problem hypothesis should be falsifiable. State what evidence would make you reject or narrow it.
+
+## Problem validation experiment
+
+| Field | Record |
+|---|---|
+| Hypothesis | [SPECIFIC CLAIM] |
+| Riskiest assumption | [ASSUMPTION] |
+| Participants / context | [WHO AND WHY] |
+| Method | [INTERVIEW / OBSERVATION / RECORD REVIEW / OTHER] |
+| Evidence sought | [BEHAVIOR / FREQUENCY / IMPACT / WORKAROUND] |
+| Result | [WHAT HAPPENED] |
+| Contradictory evidence | [WHAT DID NOT FIT] |
+| Learning | [WHAT CHANGED] |
+| Decision | [CONTINUE / REFRAME / REJECT / INVESTIGATE] |
+
+Do not promote a problem to validated merely because several people use similar words. Look for independent examples, real behavior, meaningful consequences and a clear reason the current alternative is inadequate.
